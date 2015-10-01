@@ -361,7 +361,7 @@ plot_distribution -k SEQ_LEN -t png -o plot.png -x
 
 And the plots look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/plot_length_distribution.png](http://biopieces.googlecode.com/svn/wiki/plot_length_distribution.png)
+[[plot_length_distribution.png]]
 
 ## Howto plot the nucleotide distribution of a data set
 
@@ -375,7 +375,7 @@ plot_nucleotide_distribution -t png -o plot.png -x
 
 And the plots look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/plot_nucleotide_distribution.png](http://biopieces.googlecode.com/svn/wiki/plot_nucleotide_distribution.png)
+[[plot_nucleotide_distribution.png]]
 
 ## Howto determine the GC content of a data set
 
@@ -406,7 +406,7 @@ plot_distribution -k GC%_BIN -o gc_dist_plot.png -t png -x
 
 To get the following plot:
 
-![http://biopieces.googlecode.com/svn/wiki/gc_dist_plot.png](http://biopieces.googlecode.com/svn/wiki/gc_dist_plot.png)
+[[gc_dist_plot.png]]
 
 ## Howto collect several sequence files
 
@@ -490,7 +490,7 @@ plot_scores -t png -o data_scores.png -x
 
 This will output a PNG file with the mean scores:
 
-![http://biopieces.googlecode.com/svn/wiki/plot_scores.png](http://biopieces.googlecode.com/svn/wiki/plot_scores.png)
+[[plot_scores.png]]
 
 ## Howto trim sequence ends
 

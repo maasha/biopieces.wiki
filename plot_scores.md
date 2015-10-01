@@ -86,7 +86,7 @@ read_sff -i GXS0P3T01.sff | plot_scores -t png -o plot_scores.png -x
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/plot_scores.png](http://biopieces.googlecode.com/svn/wiki/plot_scores.png)
+[[plot_scores.png]]
 
 To co-plot the relative count at each position use the `-c` switch:
 ```

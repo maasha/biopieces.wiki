@@ -47,7 +47,7 @@ read_fasta -i align.fna | plot_seqlogo -xo seqlogo.svg
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/seqlogo.png](http://biopieces.googlecode.com/svn/wiki/seqlogo.png)
+[[seqlogo.png]]
 
 ## See also
 

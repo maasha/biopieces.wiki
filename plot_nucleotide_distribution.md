@@ -48,7 +48,7 @@ read_fasta -i test.fna | plot_nucleotide_distribution -t png -o plot_nucleotide_
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/plot_nucleotide_distribution.png](http://biopieces.googlecode.com/svn/wiki/plot_nucleotide_distribution.png)
+[[plot_nucleotide_distribution.png]]
 
 To co-plot the relative count at each position use the `-c` switch:
 

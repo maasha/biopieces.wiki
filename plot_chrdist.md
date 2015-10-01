@@ -81,7 +81,7 @@ read_bed -i test.bed | plot_chrdist -t post -xo test.ps
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/chrdist.png](http://biopieces.googlecode.com/svn/wiki/chrdist.png)
+[[chrdist.png]]
 
 If you choose `-t svg` instead of `-t post` the output will be in SVG which is
 neat since it can easily be modified using e.g. Inkscape to apply labels and such.

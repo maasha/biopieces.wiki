@@ -83,7 +83,7 @@ read_bed -i snoRNA_ACA.bed.gz | plot_phastcons_profiles -xMg dm3 -t post -o phas
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/phastcons_profile.png](http://biopieces.googlecode.com/svn/wiki/phastcons_profile.png)
+[[phastcons_profile.png]]
 
 If you choose `-t svg` instead of `-t post` the output will be in SVG which is
 neat since it can easily be modified using e.g. Inkscape to apply labels and such.

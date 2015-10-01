@@ -81,7 +81,7 @@ read_fasta -i test.fna | plot_distribution -k SEQ_LEN -t png -o plot_distributio
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/plot_distribution.png](http://biopieces.googlecode.com/svn/wiki/plot_distribution.png)
+[[plot_distribution.png]]
 
 If you choose `-t svg` instead of `-t png` the output will be in SVG which is
 neat since it can easily be modified using e.g. Inkscape to apply labels and such.

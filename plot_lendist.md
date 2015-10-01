@@ -83,7 +83,7 @@ read_fasta -i test.fna | plot_lendist -xk SEQ_LEN -t post -o lendist.ps
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/lendist.png](http://biopieces.googlecode.com/svn/wiki/lendist.png)
+[[lendist.png]]
 
 If you choose `-t svg` instead of `-t post` the output will be in SVG which is
 neat since it can easily be modified using e.g. Inkscape to apply labels and such.

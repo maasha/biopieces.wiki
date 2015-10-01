@@ -48,7 +48,7 @@ read_fasta -i H.pyl_26695.fna,H.pyl_j99.fna | match_seq | plot_matches -xt post 
 
 And the result will look like this:
 
-![http://biopieces.googlecode.com/svn/wiki/dotplot.png](http://biopieces.googlecode.com/svn/wiki/dotplot.png)
+[[dotplot.png]]
 
 If you choose `-t svg` instead of `-t post` the output will be in SVG which is
 neat since it can easily be modified using e.g. Inkscape to apply labels and such.
