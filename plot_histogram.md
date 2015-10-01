@@ -84,6 +84,8 @@ read_psl -i test.psl | plot_histogram -xk SCORE -t post -o histogram.ps
 And the result will look like this:
 
 ![http://github.com/maasha/biopieces/wiki/histogram.png](http://github.com/maasha/biopieces/wiki/histogram.png)
+[[histogram.png]]
+[[image/histogram.png]]
 
 If you choose `-t svg` instead of `-t post` the output will be in SVG which is
 neat since it can easily be modified using e.g. Inkscape to apply labels and such.
