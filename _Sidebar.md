@@ -1,3 +1,5 @@
 ### Featured
-* HowTo
 * FAQ
+* HowTo
+* Installation
+* Introduction
