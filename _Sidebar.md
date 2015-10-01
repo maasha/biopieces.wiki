@@ -1,2 +1,3 @@
+### Featured
 * HowTo
 * FAQ
