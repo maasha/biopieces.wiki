@@ -4,10 +4,10 @@
 
 ## Description
 
-[write\_fastq\_files](write_fastq_files.md) writes sequences from the data stream to multiple FASTQ files given a specified key.
+[write\_fastq\_files] writes sequences from the data stream to multiple FASTQ files given a specified key.
 All FASTQ type records containing the specified key will be written to files according to the value of the key.
 
-[write\_fastq\_files](write_fastq_files.md) supports gzip/bzip2 output.
+[write\_fastq\_files] supports gzip/bzip2 output.
 
 For more about the FASTQ format:
 
@@ -58,10 +58,10 @@ ffffcfffffded^eddddddbdcdeedcefecfefdffecabccBB`b`
 ```
 
 We can seperate these sequences into different files based on the trailing
-`/1` and `/2` in the sequence name by using first [read\_fastq](read_fastq.md) to scoop in
-the data, followed by [split\_vals](split_vals.md) to obtain a key containing the values of
+`/1` and `/2` in the sequence name by using first [read\_fastq] to scoop in
+the data, followed by [split\_vals] to obtain a key containing the values of
 the trailing number - and then write files based on these by using
-[write\_fastq\_files](write_fastq_files.md):
+[write\_fastq\_files]:
 
 ```
 read_fastq -i test.fastq | split_vals -k SEQ_NAME -d '/' | write_fastq_files -d Test_dir -k SEQ_NAME_1 
@@ -125,13 +125,13 @@ Test_dir/
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
-[split\_vals](split_vals.md)
+[split\_vals]
 
-[write\_fastq](write_fastq.md)
+[write\_fastq]
 
-[write\_fastq\_files](write_fastq_files.md)
+[write\_fastq\_files]
 
 ## Author
 
@@ -149,6 +149,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_fastq\_files](write_fastq_files.md) is part of the Biopieces framework.
+[write\_fastq\_files] is part of the Biopieces framework.
 
 http://www.biopieces.org

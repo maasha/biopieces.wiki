@@ -4,13 +4,13 @@
 
 ## Description
 
-[read\_genbank](read_genbank.md) read in entries from Genbank files. A Genbank entry consists of three main parts:
+[read\_genbank] read in entries from Genbank files. A Genbank entry consists of three main parts:
 
   1. Generic info (such as accession number, species, references, taxonimy, version, etc.)
   1. Feature table (containing info on features within each Genbank entry)
   1. Sequence
 
-[read\_genbank](read_genbank.md) per default read all these informations, but it is possible to specify which
+[read\_genbank] per default read all these informations, but it is possible to specify which
 parts of the Generic info, Feature table, and Sequence that is read - which results in great
 speed improvements.
 
@@ -22,7 +22,7 @@ record.
 
 For each feature the qualifiers are seperated with semi-colon per qualifier.
 
-The Genbank format is notoriously evil to parse and [read\_genbank](read_genbank.md) uses a couple of compromises
+The Genbank format is notoriously evil to parse and [read\_genbank] uses a couple of compromises
 in order to focus on parsing information from the Feature table. E.g. the parsing of references
 from the Generic info section is crude.
 
@@ -55,7 +55,7 @@ http://www.ncbi.nlm.nih.gov/Sitemap/samplerecord.html
 
 If we have the sample record in the file `test.gb`:
 
-Now, reading in the entire entry with [read\_genbank](read_genbank.md) yields:
+Now, reading in the entire entry with [read\_genbank] yields:
 
 ```
 read_genbank -i test.gb
@@ -93,7 +93,7 @@ read_genbank -i test.gb -k AC -f CDS -q translation
 
 ## See also
 
-[read\_embl](read_embl.md)
+[read\_embl]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_genbank](read_genbank.md) is part of the Biopieces framework.
+[read\_genbank] is part of the Biopieces framework.
 
 http://www.biopieces.org

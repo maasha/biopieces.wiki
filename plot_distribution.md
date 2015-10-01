@@ -4,10 +4,10 @@
 
 ## Description
 
-[plot\_distribution](plot_distribution.md) create a distribution plot of the values for a specified key from all records in the stream.
+[plot\_distribution] create a distribution plot of the values for a specified key from all records in the stream.
 Plotting is done using GNUplot which allows for different types of output the default one being crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_distribution](plot_distribution.md) to work. Read more here:
+GNUplot must be installed for [plot\_distribution] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -92,11 +92,11 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[plot\_histogram](plot_histogram.md)
+[plot\_histogram]
 
-[plot\_lines](plot_lines.md)
+[plot\_lines]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_distribution](plot_distribution.md) is part of the Biopieces framework.
+[plot\_distribution] is part of the Biopieces framework.
 
 http://www.biopieces.org

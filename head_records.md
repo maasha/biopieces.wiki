@@ -2,7 +2,7 @@
 
 ## Description
 
-[head\_records](head_records.md) truncate the stream after a number of records (default 10), which is
+[head\_records] truncate the stream after a number of records (default 10), which is
 useful if you want to inspect the output of an analysis to check that your pipeline
 is working correctly before starting on the real thing. Note that the biopieces of
 the `read_*` type all have the `-n` switch which works similarly.
@@ -49,6 +49,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[head\_records](head_records.md) is part of the Biopieces framework.
+[head\_records] is part of the Biopieces framework.
 
 http://www.biopieces.org

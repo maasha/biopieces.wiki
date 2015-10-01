@@ -2,7 +2,7 @@
 
 ## Description
 
-Use [oligo\_freq](oligo_freq.md) if you want to determine the frequencies of subsequences or
+Use [oligo\_freq] if you want to determine the frequencies of subsequences or
 oligo of a sequence - or of all sequence in the stream. This is useful if you
 e.g. want to determine the di-nucleotide frequency or a codon usage frequence
 table.
@@ -35,7 +35,7 @@ AAATG
 TGAAA
 ```
 
-To read the sequence use [read\_fasta](read_fasta.md) and the pipe to [oligo\_freq](oligo_freq.md) using the `-w` switch to
+To read the sequence use [read\_fasta] using the `-w` switch to
 chose a word size of 3:
 
 ```
@@ -111,7 +111,7 @@ FREQ: 0.1667
 ---
 ```
 
-Or to get a nice table, first [grab](grab.md) the oligo records and then pipe to [write\_tab](write_tab.md):
+Or to get a nice table, first [grab]:
 
 ```
 read_fasta -i test.fna | oligo_freq -w 3 -a | grab -p OLIGO -K | write_tab -cx
@@ -126,11 +126,11 @@ TGA     1       0.1667
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[grab](grab.md)
+[grab]
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
 ## Author
 
@@ -148,6 +148,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[oligo\_freq](oligo_freq.md) is part of the Biopieces framework.
+[oligo\_freq] is part of the Biopieces framework.
 
 http://www.biopieces.org

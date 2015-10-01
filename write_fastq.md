@@ -4,7 +4,7 @@
 
 ## Description
 
-[write\_fastq](write_fastq.md) writes sequence from the data stream in FASTQ format if a Biopiece
+[write\_fastq] writes sequence from the data stream in FASTQ format if a Biopiece
 record contains a SEQ, SEQ\_NAME, and SCORES keys.
 
 It is possible to specify the quality score encoding base using the `-e` switch.
@@ -54,7 +54,7 @@ Write zipped entries to file 'test.fq.gz'.
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_fastq](write_fastq.md) is part of the Biopieces framework.
+[write\_fastq] is part of the Biopieces framework.
 
 http://www.biopieces.org

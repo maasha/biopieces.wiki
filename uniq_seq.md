@@ -4,10 +4,10 @@
 
 ## Description
 
-[uniq\_seq](uniq_seq.md) counts all unique sequences in the stream and emits these sequences and the sequence count as seperate
+[uniq\_seq] counts all unique sequences in the stream and emits these sequences and the sequence count as seperate
 records. Using the `-c` flag also checks uniqueness for reverse-complement sequences. This is useful for creating a non-redundant set of e.g. sequence reads.
 
-Note that [uniq\_seq](uniq_seq.md) is case sensitive, so use [uppercase\_seq](uppercase_seq.md) if necessary.
+Note that [uniq\_seq] if necessary.
 
 ## Usage
 
@@ -38,7 +38,7 @@ ATGC
 GCAT
 ```
 
-To locate all unique sequences we use [read\_fasta](read_fasta.md) and pipe the result to [uniq\_seq](uniq_seq.md):
+To locate all unique sequences we use [read\_fasta]:
 
 ```
 read_tab -i test.tab | uniq_seq
@@ -65,7 +65,7 @@ SEQ_COUNT: 3
 ```
 
 If you want to output these unique and counted sequences in FASTA format you need to add a header using
-[add\_ident](add_ident.md) and then [write\_fasta](write_fasta.md). In the below example we also use [merge\_vals](merge_vals.md) to append the count to the sequence name
+[add\_ident] to append the count to the sequence name
 since it would otherwise be lost:
 
 ```
@@ -78,15 +78,15 @@ GCAT
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[uniq\_vals](uniq_vals.md)
+[uniq\_vals]
 
-[uppercase\_seq](uppercase_seq.md)
+[uppercase\_seq]
 
-[merge\_vals](merge_vals.md)
+[merge\_vals]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
 ## Author
 
@@ -104,6 +104,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[uniq\_seq](uniq_seq.md) is part of the Biopieces framework.
+[uniq\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

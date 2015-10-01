@@ -2,8 +2,8 @@
 
 ## Description
 
-[vmatch\_seq](vmatch_seq.md) uses vmatch to match all sequences in the stream against a
-specified index created either with [create\_vmatch\_index](create_vmatch_index.md) or [format\_genome](format_genome.md).
+[vmatch\_seq] uses vmatch to match all sequences in the stream against a
+specified index created either with [create\_vmatch\_index].
 
 The Vmatch package must be installed in order for vmatch\_seq and create\_vmatch\_index
 to work.
@@ -47,13 +47,13 @@ or
 ... | vmatch_seq -g hg18 -e 10p  #  allowing for 10% mismatches or indels.
 ```
 
-**NB!** using the `-h` or `-e` switches significantly slows down [vmatch\_seq](vmatch_seq.md).
+**NB!** using the `-h` or `-e` switches significantly slows down [vmatch\_seq].
 
 ## See also
 
-[create\_vmatch\_index](create_vmatch_index.md)
+[create\_vmatch\_index]
 
-[format\_genome](format_genome.md)
+[format\_genome]
 
 ## Author
 
@@ -71,6 +71,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[vmatch\_seq](vmatch_seq.md) is part of the Biopieces framework.
+[vmatch\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

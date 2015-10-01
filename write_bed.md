@@ -2,7 +2,7 @@
 
 ## Description
 
-[write\_bed](write_bed.md) outputs BED (Browser Extensible Data) records from the stream.
+[write\_bed] outputs BED (Browser Extensible Data) records from the stream.
 The BED format consists of up to 12 columns, where the first three are mandatory.
 
   1. CHR - the name of the chromosome.
@@ -20,11 +20,11 @@ The BED format consists of up to 12 columns, where the first three are mandatory
 
 Records can be written to BED format if the REC\_TYPE is either:
 
-  * BED - from [read\_bed](read_bed.md)
-  * PSL - from [read\_psl](read_psl.md) or [blat\_seq](blat_seq.md)
-  * PATSCAN - from [patscan\_seq](patscan_seq.md)
-  * BLAST - from [read\_blast\_tab](read_blast_tab.md) or [blast\_seq](blast_seq.md)
-  * VMATCH - from [vmatch\_seq](vmatch_seq.md)
+  * BED - from [read\_bed]
+  * PSL - from [read\_psl]
+  * PATSCAN - from [patscan\_seq]
+  * BLAST - from [read\_blast\_tab]
+  * VMATCH - from [vmatch\_seq]
 
 ... and if S\_ID key begins with 'chr'.
 
@@ -78,19 +78,19 @@ have been modified:
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[read\_psl](read_psl.md)
+[read\_psl]
 
-[blat\_seq](blat_seq.md)
+[blat\_seq]
 
-[patscan\_seq](patscan_seq.md)
+[patscan\_seq]
 
-[read\_blast\_tab](read_blast_tab.md)
+[read\_blast\_tab]
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
-[vmatch\_seq](vmatch_seq.md)
+[vmatch\_seq]
 
 ## Author
 
@@ -108,6 +108,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_bed](write_bed.md) is part of the Biopieces framework.
+[write\_bed] is part of the Biopieces framework.
 
 http://www.biopieces.org

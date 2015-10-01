@@ -4,7 +4,7 @@
 
 ## Description
 
-[split\_pair\_seq](split_pair_seq.md) splits sequences in the stream previously merged with [merge\_pair\_seq](merge_pair_seq.md). Sequence names must be in
+[split\_pair\_seq]. Sequence names must be in
 either Illumina1.3/1.5 format trailing a `/1` or `/2` or Illumina1.8 containing ` 1:` or ` 2:`. A sequence split into
 two will be output as two records where the first will be named with `1` and the second with `2`.
 
@@ -25,7 +25,7 @@ two will be output as two records where the first will be named with `1` and the
 
 ## Examples
 
-Consider the following Biopiece records created with [merge\_pair\_seq](merge_pair_seq.md):
+Consider the following Biopiece records created with [merge\_pair\_seq]:
 
 ```
 SEQ_NAME: M01168:16:000000000-A1R9L:1:1101:14862:1868 1:N:0:14
@@ -51,7 +51,7 @@ SEQ_LEN_RIGHT: 20
 ---
 ```
 
-These can be split using [split\_pair\_seq](split_pair_seq.md):
+These can be split using [split\_pair\_seq]:
 
 ```
 ... merge_pair_seq | split_pair_seq 
@@ -90,11 +90,11 @@ SCORES: ??,<??B?BB?BBBBBFF?F
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
-[merge\_pair\_seq](merge_pair_seq.md)
+[merge\_pair\_seq]
 
-[join\_seq](join_seq.md)
+[join\_seq]
 
 ## Author
 
@@ -113,6 +113,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split\_pair\_seq](split_pair_seq.md) is part of the Biopieces framework.
+[split\_pair\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

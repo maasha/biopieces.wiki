@@ -2,10 +2,10 @@
 
 ## Description
 
-[get\_genome\_align](get_genome_align.md) extracts an alignment from multiple genome alignment either
+[get\_genome\_align] extracts an alignment from multiple genome alignment either
 explicitly or using BED/PSL/BLAST entries in the stream.
 
-[get\_genome\_align](get_genome_align.md) uses mafFrag from the UCSC Genome Browser toolset and requires
+[get\_genome\_align] uses mafFrag from the UCSC Genome Browser toolset and requires
 a local mirror of the UCSC Genome Browser to be installed.
 
 http://hgdownload.cse.ucsc.edu/downloads.html
@@ -45,9 +45,9 @@ get_genome_align -g hg18 -c chr1 -b 1 -l 10  #  Get the first 10 nucleotides mul
 
 ## See also
 
-[get\_genome\_seq](get_genome_seq.md)
+[get\_genome\_seq]
 
-[get\_genome\_phastcons](get_genome_phastcons.md)
+[get\_genome\_phastcons]
 
 ## Author
 
@@ -65,6 +65,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_genome\_align](get_genome_align.md) is part of the Biopieces framework.
+[get\_genome\_align] is part of the Biopieces framework.
 
 http://www.biopieces.org

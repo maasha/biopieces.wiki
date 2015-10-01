@@ -208,8 +208,8 @@ Run the Biopieces testing suite using the following command:
 bp_test
 ```
 
-If the testing suite breaks and will not run you are probably missing some of the Perl modules mentioned in the [prerequisites](Installation#Prerequisites.md). If the tests do
-run and any of them are failing, you probably are missing some of the [external tools](Installation#External_Tools.md) such as
+If the testing suite breaks and will not run you are probably missing some of the Perl modules mentioned in the [prerequisites]. If the tests do
+run and any of them are failing, you probably are missing some of the [external tools] such as
 BLAST - running `bp_test` should indicate these as warnings. Otherwise do report problems.
 
 
@@ -217,4 +217,4 @@ BLAST - running `bp_test` should indicate these as warnings. Otherwise do report
 
 For important messages, questions, discussion, and suggestions join the [Biopieces Google Group](http://groups.google.com/group/biopieces).
 
-Once your installation works you might want to head over to the [Biopieces Introduction](Introduction.md) for examples on how to get started analyzing data.
+Once your installation works you might want to head over to the [Biopieces Introduction] for examples on how to get started analyzing data.

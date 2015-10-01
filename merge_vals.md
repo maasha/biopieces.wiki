@@ -4,7 +4,7 @@
 
 ## Description
 
-[merge\_vals](merge_vals.md) merges the values of a list of keys using a delimiter and saves the new value
+[merge\_vals] merges the values of a list of keys using a delimiter and saves the new value
 as value of the first key.
 
 ## Usage
@@ -60,9 +60,9 @@ CHR: chr4
 
 ## See also
 
-[rename\_keys](rename_keys.md)
+[rename\_keys]
 
-[remove\_keys](remove_keys.md)
+[remove\_keys]
 
 ## Author
 
@@ -80,6 +80,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[merge\_vals](merge_vals.md) is part of the Biopieces framework.
+[merge\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

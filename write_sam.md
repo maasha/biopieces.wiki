@@ -4,7 +4,7 @@
 
 ## Description
 
-[write\_sam](write_sam.md) writes sequence from the data stream in SAM format if the stream
+[write\_sam] writes sequence from the data stream in SAM format if the stream
 contains the following keys:
 
   * Q\_ID
@@ -23,7 +23,7 @@ possibly including these optional keys:
   * NM
   * MD
 
-[write\_sam](write_sam.md) is provisional only - no header section is output.
+[write\_sam] is provisional only - no header section is output.
 
 For more about the SAM format:
 
@@ -63,7 +63,7 @@ Write zipped entries to file 'test.sam.gz'.
 
 ## See also
 
-[read\_sam](read_sam.md)
+[read\_sam]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_sam](write_sam.md) is part of the Biopieces framework.
+[write\_sam] is part of the Biopieces framework.
 
 http://www.biopieces.org

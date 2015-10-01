@@ -4,7 +4,7 @@
 
 ## Description
 
-List all MySQL databases available by using [list\_mysql\_databases](list_mysql_databases.md), which uses
+List all MySQL databases available by using [list\_mysql\_databases], which uses
 the system's ´mysqlshow´. Each database is output as a Biopiece record.
 
 See how to setup default MySQL username and password here:
@@ -28,7 +28,7 @@ list_genomes [options]
 
 ## Examples
 
-To list all MySQL databases use [list\_mysql\_databases](list_mysql_databases.md):
+To list all MySQL databases use [list\_mysql\_databases]:
 
 ```
 list_mysql_databases                                
@@ -43,13 +43,13 @@ DATABASE: test
 
 ## See also
 
-[list\_mysql\_databases](list_mysql_databases.md)
+[list\_mysql\_databases]
 
-[read\_mysql](read_mysql.md)
+[read\_mysql]
 
-[remove\_mysql\_tables](remove_mysql_tables.md)
+[remove\_mysql\_tables]
 
-[write\_mysql](write_mysql.md)
+[write\_mysql]
 
 ## Author
 
@@ -67,6 +67,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[list\_mysql\_databases](list_mysql_databases.md) is part of the Biopieces framework.
+[list\_mysql\_databases] is part of the Biopieces framework.
 
 http://www.biopieces.org

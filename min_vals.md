@@ -4,7 +4,7 @@
 
 ## Description
 
-[min\_vals](min_vals.md) find the minimum values for given keys outputting a
+[min\_vals] find the minimum values for given keys outputting a
 record with keys of the type `<key>_MIN` with the minimum as values.
 
 ## Usage
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To find the minimum value in the second column, read in the table with [read\_tab](read_tab.md) and then pipe
-to [min\_vals](min_vals.md):
+To find the minimum value in the second column, read in the table with [read\_tab] and then pipe
+to [min\_vals]:
 
 ```
 read_tab -i test.tab | min_vals -k V1 -x
@@ -85,15 +85,15 @@ V3_MIN: 9.00
 
 ## See also
 
-[sum\_vals](sum_vals.md)
+[sum\_vals]
 
-[max\_vals](max_vals.md)
+[max\_vals]
 
-[mean\_vals](mean_vals.md)
+[mean\_vals]
 
-[median\_vals](median_vals.md)
+[median\_vals]
 
-[analyze\_vals](analyze_vals.md)
+[analyze\_vals]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[min\_vals](min_vals.md) is part of the Biopieces framework.
+[min\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

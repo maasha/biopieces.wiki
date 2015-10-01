@@ -4,7 +4,7 @@
 
 ## Description
 
-[get\_fixedstep](get_fixedstep.md) can be used to get a subset of fixedstep values from an index made by [create\_fixedstep\_index](create_fixedstep_index.md).
+[get\_fixedstep].
 The subsets can be obtained explicitly or from BED/PSL/BLAST entries in the stream.
 
 ## Usage
@@ -46,7 +46,7 @@ fixedStep chrom=chrY start=6524 step=1
 0.752
 ```
 
-First, we need an index which we make with [create\_fixedstep\_index](create_fixedstep_index.md):
+First, we need an index which we make with [create\_fixedstep\_index]:
 
 ```
 read_fixedstep -i test.wig | create_fixedstep_index -d my_dir -i my_index -x
@@ -95,13 +95,13 @@ CHR: chrY
 
 ## See also
 
-[read\_fixedstep](read_fixedstep.md)
+[read\_fixedstep]
 
-[create\_fixedstep\_index](create_fixedstep_index.md)
+[create\_fixedstep\_index]
 
-[write\_fixedstep](write_fixedstep.md)
+[write\_fixedstep]
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
 ## Author
 
@@ -119,6 +119,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_fixedstep](get_fixedstep.md) is part of the Biopieces framework.
+[get\_fixedstep] is part of the Biopieces framework.
 
 http://www.biopieces.org

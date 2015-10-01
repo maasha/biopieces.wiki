@@ -4,7 +4,7 @@
 
 ## Description
 
-[read\_ace](read_ace.md) extracts reads from ACE files containing assembled reads. Padding information are currently not included, and reads overlapping the contig ends
+[read\_ace] extracts reads from ACE files containing assembled reads. Padding information are currently not included, and reads overlapping the contig ends
 are skipped. The resulting records look like this:
 
 ```
@@ -89,6 +89,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_ace](read_ace.md) is part of the Biopieces framework.
+[read\_ace] is part of the Biopieces framework.
 
 http://www.biopieces.org

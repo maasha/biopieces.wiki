@@ -2,7 +2,7 @@
 
 ## Description
 
-[write\_psl](write_psl.md) outputs PSL records from the stream.
+[write\_psl] outputs PSL records from the stream.
 The PSL format consists of up to 21 columns:
 
   1. MATCHES      -  Number of non-repeat matches.
@@ -28,7 +28,7 @@ The PSL format consists of up to 21 columns:
   1. S\_BEGS       -  Subject sequence blocks begins.
 
 Records can be written to BED format if the REC\_TYPE equals PSL.
-[read\_psl](read_psl.md) and [blat\_seq](blat_seq.md) results in Biopiece records of the PSL type.
+[read\_psl] results in Biopiece records of the PSL type.
 
 For more about the PSL format:
 
@@ -61,9 +61,9 @@ http://genome.ucsc.edu/FAQ/FAQformat#format2
 
 ## See also
 
-[read\_psl](read_psl.md)
+[read\_psl]
 
-[blat\_seq](blat_seq.md)
+[blat\_seq]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_psl](write_psl.md) is part of the Biopieces framework.
+[write\_psl] is part of the Biopieces framework.
 
 http://www.biopieces.org

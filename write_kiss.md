@@ -4,7 +4,7 @@
 
 ## Description
 
-KISS (Keep It Simple Stupid) entries can be read with [read\_kiss](read_kiss.md).
+KISS .
 
 The KISS format (Keep it Simple Stupid) is a text based data format for describing generic feature information in a simple format with one feature per line in 12 tab-separated columns:
 
@@ -64,7 +64,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 
 ## See also
 
-[read\_kiss](read_kiss.md)
+[read\_kiss]
 
 ## Author
 
@@ -82,6 +82,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_kiss](write_kiss.md) is part of the Biopieces framework.
+[write\_kiss] is part of the Biopieces framework.
 
 http://www.biopieces.org

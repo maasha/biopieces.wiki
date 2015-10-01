@@ -4,7 +4,7 @@
 
 ## Description
 
-[read\_fastq](read_fastq.md) read in sequence entries from FASTQ files. Each sequence entry consists of 4 lines:
+[read\_fastq] read in sequence entries from FASTQ files. Each sequence entry consists of 4 lines:
 
   1. sequence name after @
   1. sequence
@@ -17,7 +17,7 @@ sequences become interleaved in the stream.
 Quality scores are in the range of -5 to 41 encoded with ASCII characters 33 to 74 (! .. J) or
 59 to 104 (; .. h) for Phred/Sanger and Solexa/Illumina(<1.8), respectively.
 
-If no encoding is supplied (the -e switch) [read\_fastq](read_fastq.md) analyzes the first sequence entry
+If no encoding is supplied  analyzes the first sequence entry
 and tries to automagically determine what encoding was used, and validate that this encoding fits
 the following 1000 entries.
 
@@ -90,9 +90,9 @@ read_fastq -i exp_A_1.fq,exp_B_1,exp_C_1 -j exp_A_2.fq,exp_B_2,exp_C_2
 
 ## See also
 
-[mask\_seq](mask_seq.md)
+[mask\_seq]
 
-[scores\_to\_dec](scores_to_dec.md)
+[scores\_to\_dec]
 
 ## Author
 
@@ -110,6 +110,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_fastq](read_fastq.md) is part of the Biopieces framework.
+[read\_fastq] is part of the Biopieces framework.
 
 http://www.biopieces.org

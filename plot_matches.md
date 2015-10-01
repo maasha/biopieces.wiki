@@ -4,14 +4,14 @@
 
 ## Description
 
-[plot\_matches](plot_matches.md) is used to create dotplots of matches in the stream. The matches are found using
-[match\_seq](match_seq.md). Default graphics are crufty ASCII and you probably want high resolution postscript
+[plot\_matches] is used to create dotplots of matches in the stream. The matches are found using
+[match\_seq]. Default graphics are crufty ASCII and you probably want high resolution postscript
 or SVG output instead with is easy using the `-t` switch. Plotting is done using GNUplot which
 allows for different types of output the default one being crufty ASCII graphics.
 
-[plot\_matches](plot_matches.md) uses `Q_BEG`, `Q_END`, `S_BEG`, `S_END`, and `STRAND` keys from the stream.
+[plot\_matches] uses `Q_BEG`, `Q_END`, `S_BEG`, `S_END`, and `STRAND` keys from the stream.
 
-GNUplot must be installed for [plot\_chrdist](plot_chrdist.md) to work. Read more here:
+GNUplot must be installed for [plot\_chrdist] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -39,8 +39,8 @@ http://www.gnuplot.info/
 
 ## Examples
 
-To create a dotplot of two _Helicobactor_ _pylori_ genomes first read in the sequence with [read\_fasta](read_fasta.md),
-then find all matches between the genomes using [match\_seq](match_seq.md), and finally create the dotplot with [plot\_matches](plot_matches.md):
+To create a dotplot of two _Helicobactor_ _pylori_ genomes first read in the sequence with [read\_fasta],
+then find all matches between the genomes using [match\_seq]:
 
 ```
 read_fasta -i H.pyl_26695.fna,H.pyl_j99.fna | match_seq | plot_matches -xt post -o dotplot.ps
@@ -59,9 +59,9 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[match\_seq](match_seq.md)
+[match\_seq]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_matches](plot_matches.md) is part of the Biopieces framework.
+[plot\_matches] is part of the Biopieces framework.
 
 http://www.biopieces.org

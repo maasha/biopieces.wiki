@@ -4,7 +4,7 @@
 
 ## Description
 
-[sum\_vals](sum_vals.md) calculates the total sums for all values of given keys outputting a
+[sum\_vals] calculates the total sums for all values of given keys outputting a
 record with keys of the type `<key>_SUM` with the sum as values.
 
 ## Usage
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To obtain a sum of the second column, read in the table with [read\_tab](read_tab.md) and then pipe
-to [sum\_vals](sum_vals.md):
+To obtain a sum of the second column, read in the table with [read\_tab] and then pipe
+to [sum\_vals]:
 
 ```
 read_tab -i test.tab | sum_vals -k V1 -x
@@ -85,15 +85,15 @@ V1: 6
 
 ## See also
 
-[min\_vals](min_vals.md)
+[min\_vals]
 
-[max\_vals](max_vals.md)
+[max\_vals]
 
-[mean\_vals](mean_vals.md)
+[mean\_vals]
 
-[median\_vals](median_vals.md)
+[median\_vals]
 
-[analyze\_vals](analyze_vals.md)
+[analyze\_vals]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[sum\_vals](sum_vals.md) is part of the Biopieces framework.
+[sum\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

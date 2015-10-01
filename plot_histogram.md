@@ -4,12 +4,12 @@
 
 ## Description
 
-[plot\_histogram](plot_histogram.md) uses a specified key to plot a histogram where each column is the
+[plot\_histogram] uses a specified key to plot a histogram where each column is the
 value of the key, and the height of the column indicates the number of records with this value.
 Plotting is done using GNUplot which allows for different types of output the default one being
 crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_histogram](plot_histogram.md) to work. Read more here:
+GNUplot must be installed for [plot\_histogram] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -40,7 +40,7 @@ http://www.gnuplot.info/
 ## Examples
 
 To generate a ASCII graphics distrubution you merely need to pipe the stream
-through [plot\_histogram](plot_histogram.md):
+through [plot\_histogram]:
 
 ```
 read_psl -i test.psl | plot_histogram -xk SCORE
@@ -94,9 +94,9 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_psl](read_psl.md)
+[read\_psl]
 
-[plot\_lendist](plot_lendist.md)
+[plot\_lendist]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_histogram](plot_histogram.md) is part of the Biopieces framework.
+[plot\_histogram] is part of the Biopieces framework.
 
 http://www.biopieces.org

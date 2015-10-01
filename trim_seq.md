@@ -4,7 +4,7 @@
 
 ## Description
 
-[trim\_seq](trim_seq.md) removes subquality residues from the ends of sequences in the stream based on
+[trim\_seq] removes subquality residues from the ends of sequences in the stream based on
 quality SCORES in a FASTQ type quality score string. Trimming progresses until a stretch,
 specified with the `--min_len` switch, is found thus preventing premature termination of
 the trimming by e.g. a single good quality residue at the end. It is possible, using the
@@ -91,7 +91,7 @@ SCORES: TUVWXYZ[\]^_`abcdefghhgfedcba`_^]\[ZYXWVUT
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
 ## Author
 
@@ -109,6 +109,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[trim\_seq](trim_seq.md) is part of the Biopieces framework.
+[trim\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

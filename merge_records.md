@@ -2,7 +2,7 @@
 
 ## Description
 
-[merge\_records](merge_records.md) merges records in the stream based on two specified keys with
+[merge\_records] merges records in the stream based on two specified keys with
 values that are used as identifiers. Merging is done by splitting the stream and saving
 all records with identifier `A` to one file and all records with identifier `B` to another file. These
 files are then sorted based on the `A` and `B` values and merged according to the chosen merging scheme
@@ -55,7 +55,7 @@ test2:2 2
 test2:3 3
 ```
 
-We read in the first table from `test1.tab` using [read\_tab](read_tab.md) with the `-k` switch to name the first column `A` and
+We read in the first table from `test1.tab` using [read\_tab] with the `-k` switch to name the first column `A` and
 the second column `V1` remembering that it is _important_ that there is _no_ collisions between any column keys!:
 
 ```
@@ -73,7 +73,7 @@ V1: test1:4
 ```
 
 The resulting stream shows a number of table records with a key `A` and a key `V1`.
-Now we read in the next table with another round of [read\_tab](read_tab.md) using the `-k` switch
+Now we read in the next table with another round of [read\_tab] using the `-k` switch
 to name the first column `V0` and second column `B` like this:
 
 ```
@@ -99,7 +99,7 @@ B: 3
 ---
 ```
 
-Now we can use [merge\_records](merge_records.md) to merge the records on key `A` and key `B` using the default merge scheme `AandB` that
+Now we can use [merge\_records] to merge the records on key `A` and key `B` using the default merge scheme `AandB` that
 outputs only merged records:
 
 ```
@@ -152,7 +152,7 @@ V1: test1:3
 ---
 ```
 
-(If you don't like that the identifier now is a mixture of `A` and `B`, [rename\_keys](rename_keys.md) is your friend.)
+ is your friend.)
 
 Finally, we can get all records that are in `test1.tab` but not in `test2.tab` by using AnotB with the -m switch:
 
@@ -177,11 +177,11 @@ B: 1
 
 ## See also
 
-[read\_tab](read_tab.md)
+[read\_tab]
 
-[rename\_keys](rename_keys.md)
+[rename\_keys]
 
-[add\_ident](add_ident.md)
+[add\_ident]
 
 ## Author
 
@@ -199,6 +199,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[merge\_records](merge_records.md) is part of the Biopieces framework.
+[merge\_records] is part of the Biopieces framework.
 
 http://www.biopieces.org

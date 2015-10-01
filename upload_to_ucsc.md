@@ -4,28 +4,28 @@
 
 ## Description
 
-[upload\_to\_ucsc](upload_to_ucsc.md) handles uploading data to the UCSC Genome Browser Database as custom tracks of
+[upload\_to\_ucsc] handles uploading data to the UCSC Genome Browser Database as custom tracks of
 BED, PSL, or Wiggle type. A variety of different data formats can be read with the appropriate
 Biopieces or the result from a number or other Biopieces can be used directly.
-[upload\_to\_ucsc](upload_to_ucsc.md) creates a table in the MySQL database and appends an entry in the `~/ucsc/my_tracks.ra` file.
+[upload\_to\_ucsc] creates a table in the MySQL database and appends an entry in the `~/ucsc/my_tracks.ra` file.
 
 The following data formats are supported:
 
-  * BED [read\_bed](read_bed.md)
-  * PSL [read\_psl](read_psl.md)
-  * BLAST [read\_blast\_tab](read_blast_tab.md)
-  * fixedStep [read\_fixedstep](read_fixedstep.md) (creates a Wiggle track)
+  * BED [read\_bed]
+  * PSL [read\_psl]
+  * BLAST [read\_blast\_tab]
+  * fixedStep [read\_fixedstep] (creates a Wiggle track)
 
 Results from the following Biopieces can be uploaded directly to the UCSC Genome Browser:
 
-  * [patscan\_seq](patscan_seq.md)
-  * [blat\_seq](blat_seq.md)
-  * [blast\_seq](blast_seq.md)
-  * [bowtie\_seq](bowtie_seq.md)
-  * [vmatch\_seq](vmatch_seq.md)
-  * [fold\_seq](fold_seq.md)
+  * [patscan\_seq]
+  * [blat\_seq]
+  * [blast\_seq]
+  * [bowtie\_seq]
+  * [vmatch\_seq]
+  * [fold\_seq]
 
-[upload\_to\_ucsc](upload_to_ucsc.md) requires a local mirror of the UCSC Genome Browser to be installed.
+[upload\_to\_ucsc] requires a local mirror of the UCSC Genome Browser to be installed.
 
 http://hgdownload.cse.ucsc.edu/downloads.html
 
@@ -57,7 +57,7 @@ http://hgdownload.cse.ucsc.edu/downloads.html
 
 ## Examples
 
-To read in a BED file, first read it with [read\_bed](read_bed.md) and the pipe to [upload\_to\_ucsc](upload_to_ucsc.md):
+To read in a BED file, first read it with [read\_bed]:
 
 ```
 read_bed -i test.bed | upload_to_ucsc -d danRer4 -t mah_test -x
@@ -100,7 +100,7 @@ fixedStep chrom=chr2L start=1 step=1
 1.863323
 ```
 
-To create a Wiggle track from this file, read it with [read\_fixedstep](read_fixedstep.md) and then pipe it to [upload\_to\_ucsc](upload_to_ucsc.md):
+To create a Wiggle track from this file, read it with [read\_fixedstep]:
 
 ```
 read_fixedstep -i test.fixedstep | upload_to_ucsc -d <database> -t <table> -x
@@ -111,27 +111,27 @@ Read more about Wiggle format here:
 http://genome.ucsc.edu/goldenPath/help/wiggle.html
 
 If you want to visualize RNA secondary structure the table name must include `rnaSecStr`.
-See [fold\_seq](fold_seq.md) for more information.
+See [fold\_seq] for more information.
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[read\_psl](read_psl.md)
+[read\_psl]
 
-[read\_blast\_tab](read_blast_tab.md)
+[read\_blast\_tab]
 
-[read\_fixedstep](read_fixedstep.md)
+[read\_fixedstep]
 
-[patscan\_seq](patscan_seq.md)
+[patscan\_seq]
 
-[blat\_seq](blat_seq.md)
+[blat\_seq]
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
-[vmatch\_seq](vmatch_seq.md)
+[vmatch\_seq]
 
-[fold\_seq](fold_seq.md)
+[fold\_seq]
 
 ## Author
 
@@ -149,6 +149,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[upload\_to\_ucsc](upload_to_ucsc.md) is part of the Biopieces framework.
+[upload\_to\_ucsc] is part of the Biopieces framework.
 
 http://www.biopieces.org

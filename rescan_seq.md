@@ -881,9 +881,9 @@ RE_MATCHES: 14;40
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[patscan\_seq](patscan_seq.md)
+[patscan\_seq]
 
 ## Author
 
@@ -901,6 +901,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[rescan\_seq](rescan_seq.md) is part of the Biopieces framework.
+[rescan\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

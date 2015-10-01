@@ -4,7 +4,7 @@
 
 ## Description
 
-Tabular input can be read with [read\_tab](read_tab.md) which will read in chosen rows and
+Tabular input can be read with [read\_tab] which will read in chosen rows and
 chosen columns (separated by a given delimiter) from a table in ASCII text format.
 
 If no `--keys` are given and there is a comment line beginning with `#` the fields
@@ -196,7 +196,7 @@ Sequence: AAATGCA
 
 ## See also
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
 ## Author
 
@@ -214,6 +214,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_tab](read_tab.md) is part of the Biopieces framework.
+[read\_tab] is part of the Biopieces framework.
 
 http://www.biopieces.org

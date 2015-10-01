@@ -2,8 +2,8 @@
 
 ## Description
 
-[read\_blast\_tab](read_blast_tab.md) read tabular BLAST format created with [blast\_seq](blast_seq.md) and written
-to file with [write\_blast](write_blast.md) - or with `blastall` and the `-m 8` or `-m 9` switch.
+[read\_blast\_tab] and written
+to file with [write\_blast] - or with `blastall` and the `-m 8` or `-m 9` switch.
 Each column in the table corresponds to the following keys:
 
   1. Q\_ID        -  Query ID.
@@ -70,11 +70,11 @@ read_blast_tab -i '*.blast'
 
 ## See also
 
-[create\_blast\_index](create_blast_index.md)
+[create\_blast\_index]
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
-[write\_blast](write_blast.md)
+[write\_blast]
 
 ## Author
 
@@ -92,6 +92,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_blast\_tab](read_blast_tab.md) is part of the Biopieces framework.
+[read\_blast\_tab] is part of the Biopieces framework.
 
 http://www.biopieces.org

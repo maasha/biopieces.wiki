@@ -4,7 +4,7 @@
 
 ## Description
 
-[scores\_to\_dec](scores_to_dec.md) converts ASCII encoded quality scores to decimal values depending on a specifed ASCII base value.
+[scores\_to\_dec] converts ASCII encoded quality scores to decimal values depending on a specifed ASCII base value.
 The SCORES are encoded as ranges of ASCII characters from '!' to 'I' for base 33 or from '@' to 'h' for base 64,
 both ranges indicating scores from 0 to 40. The semi-colon seperated decimal values are used to substitute the value to SCORES.
 
@@ -38,8 +38,8 @@ TTGGTCGCTCGCTCCGCGACCTCAGATCAGACGTGGGCGAT
 @ABCDEFGHIJKLMNOPQRSTUVWhgfedcba`_^]\[ZYX
 ```
 
-We can read in these sequence using [read\_fastq](read_fastq.md) and then
-soft mask the sequence with [scores\_to\_dec](scores_to_dec.md) like this:
+We can read in these sequence using [read\_fastq] and then
+soft mask the sequence with [scores\_to\_dec] like this:
 
 ```
 read_fastq -i test.fq | scores_to_dec 
@@ -53,9 +53,9 @@ SEQ_NAME: HWI-EAS157_20FFGAAXX:2:1:888:434
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
-[mask\_seq](mask_seq.md)
+[mask\_seq]
 
 ## Author
 
@@ -73,6 +73,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[scores\_to\_dec](scores_to_dec.md) is part of the Biopieces framework.
+[scores\_to\_dec] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,7 +2,7 @@
 
 ## Description
 
-[translate\_seq](translate_seq.md) translate DNA sequence in the stream to protein in specified reading frames.
+[translate\_seq] translate DNA sequence in the stream to protein in specified reading frames.
 Stop codons are indicated by `*`.
 
 ## Usage
@@ -30,7 +30,7 @@ Consider the following FASTA entry in the file `test.fna`:
 ATGCACATTCGACTAGCATCGACGACGCGAGCGACGACGACGATGCGACTAGCTTA
 ```
 
-Use [read\_fasta](read_fasta.md) to read in the entry, and [translate\_seq](translate_seq.md) to obtain the translated sequence
+Use [read\_fasta] to obtain the translated sequence
 in all six reading frames:
 read_fasta -i test.fna | translate_seq 
 

@@ -4,11 +4,11 @@
 
 ## Description
 
-[get\_embl\_entry](get_embl_entry.md) lookup EMBL entries in a MySQL database and flatfiles from ids given in the stream
+[get\_embl\_entry] lookup EMBL entries in a MySQL database and flatfiles from ids given in the stream
 as `ID` keys or using the `-i` switch. The output is parsed into Biopieces records. Per default all
 of the EMBL record is parsed, but this can be limited using the ´-k´, ´-f´, and ´-q´ switches.
 
-For parsing EMBL files direcly use [read\_embl](read_embl.md).
+For parsing EMBL files direcly use [read\_embl].
 
 See how to setup default MySQL username and password here:
 http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username_and_password
@@ -38,7 +38,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username
 
 ## Examples
 
-See [read\_embl](read_embl.md) for examples on how to modify the parsing of EMBL records.
+See [read\_embl] for examples on how to modify the parsing of EMBL records.
 
 To obtain all EMBL records from Biopiece records in the stream, where the key `ID` holds the
 EMBL ID as value, simply do:
@@ -55,15 +55,15 @@ get_embl_entry -i DS179687
 
 ## See also
 
-[read\_embl](read_embl.md)
+[read\_embl]
 
-[read\_mysql](read_mysql.md)
+[read\_mysql]
 
-[write\_mysql](write_mysql.md)
+[write\_mysql]
 
-[list\_mysql\_databases](list_mysql_databases.md)
+[list\_mysql\_databases]
 
-[remove\_mysql\_tables](remove_mysql_tables.md)
+[remove\_mysql\_tables]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_embl\_entry](get_embl_entry.md) is part of the Biopieces framework.
+[get\_embl\_entry] is part of the Biopieces framework.
 
 http://www.biopieces.org

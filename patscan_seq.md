@@ -4,8 +4,8 @@
 
 ## Description
 
-[patscan\_seq](patscan_seq.md) is a wrapper around the sequence pattern scanner patscan (or scan\_for\_matches) and can
-be used to scan for patterns in sequences from the stream. There are two different modes to run [patscan\_seq](patscan_seq.md):
+[patscan\_seq] is a wrapper around the sequence pattern scanner patscan (or scan\_for\_matches) and can
+be used to scan for patterns in sequences from the stream. There are two different modes to run [patscan\_seq]:
 the default mode where all pattern matches are output as seperate records following each sequence, or the inline
 mode where the pattern matches are output along with the sequence record. The default mode is good for searching
 large sequences (like genomes) and the inline mode is handy for searching for single mathes in short sequence reads.
@@ -42,7 +42,7 @@ MATCH_LEN: 4
 ---
 ```
 
-[patscan\_seq](patscan_seq.md) requires scan\_for\_matches to be installed.
+[patscan\_seq] requires scan\_for\_matches to be installed.
 Read more here:
 
 http://blog.theseed.org/servers/2010/07/scan-for-matches.html
@@ -156,7 +156,7 @@ MATCH_LEN: 4
 ---
 ```
 
-To also scan the complementary strand in nucleotide sequences ([patscan\_seq](patscan_seq.md) automagically determines the sequence type) you need to add the `-c` switch:
+To also scan the complementary strand in nucleotide sequences  automagically determines the sequence type) you need to add the `-c` switch:
 
 ```
 ... | patscan_seq -p <pattern> -c
@@ -164,7 +164,7 @@ To also scan the complementary strand in nucleotide sequences ([patscan\_seq](pa
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
 ## Author
 
@@ -182,6 +182,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[patscan\_seq](patscan_seq.md) is part of the Biopieces framework.
+[patscan\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

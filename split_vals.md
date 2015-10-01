@@ -2,7 +2,7 @@
 
 ## Description
 
-[split\_vals](split_vals.md) splits the value of a given key into multiple values that are added to the
+[split\_vals] splits the value of a given key into multiple values that are added to the
 record. The keys used for the values are per default based on the given key with an added
 index, but using the `-K` switch allows specifying a list of keys to use instead.
 
@@ -35,7 +35,7 @@ SEQ_NAME: test_chr4_24477_24515_+
 ---
 ```
 
-To split the SEQ\_NAME into multiple key/value pairs use [split\_vals](split_vals.md) like this:
+To split the SEQ\_NAME into multiple key/value pairs use [split\_vals] like this:
 
 ```
 ... | split_vals -k SEQ_NAME
@@ -86,7 +86,7 @@ STRAND: +
 
 ## See also
 
-[merge\_vals](merge_vals.md)
+[merge\_vals]
 
 ## Author
 
@@ -104,6 +104,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split\_vals](split_vals.md) is part of the Biopieces framework.
+[split\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

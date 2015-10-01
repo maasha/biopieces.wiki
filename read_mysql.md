@@ -4,7 +4,7 @@
 
 ## Description
 
-[read\_mysql](read_mysql.md) can submit a query to a MySQL database and the results will be converted
+[read\_mysql] can submit a query to a MySQL database and the results will be converted
 to Biopiece records where the table column name is used as record key and each table row
 is converted to one Biopiece record.
 
@@ -43,13 +43,13 @@ read_mysql -d dm3 -q 'SELECT * FROM table WHERE Score < 100'  #  Retreive select
 
 ## See also
 
-[list\_mysql\_databases](list_mysql_databases.md)
+[list\_mysql\_databases]
 
-[read\_mysql](read_mysql.md)
+[read\_mysql]
 
-[remove\_mysql\_tables](remove_mysql_tables.md)
+[remove\_mysql\_tables]
 
-[write\_mysql](write_mysql.md)
+[write\_mysql]
 
 ## Author
 
@@ -67,6 +67,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_mysql](read_mysql.md) is part of the Biopieces framework.
+[read\_mysql] is part of the Biopieces framework.
 
 http://www.biopieces.org

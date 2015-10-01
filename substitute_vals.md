@@ -4,7 +4,7 @@
 
 ## Description
 
-[substitute\_vals](substitute_vals.md) can be used to search and replace values to keys in the stream using Perl Regex (see Examples).
+[substitute\_vals] can be used to search and replace values to keys in the stream using Perl Regex (see Examples).
 Flags are available for case insensitive and global search.
 
 ## Usage
@@ -40,7 +40,7 @@ TGGGCGTTNNNNNGCAGGTAAATAGGCTTCTGTNNGACGTACTATAACGT
 NNNNATAGTACTACAGTAACGAAAGTCNNGGATTTTTCTGAAGAGCTTTA
 ```
 
-To remove all numbers use [substitute\_vals](substitute_vals.md) like this:
+To remove all numbers use [substitute\_vals] like this:
 
 ```
 read_fasta -i test.fna | substitute_vals -s '\d' -r '' -g
@@ -59,7 +59,7 @@ SEQ_NAME: test
 ---
 ```
 
-We can use [substitute\_vals](substitute_vals.md) to remove all N's like this:
+We can use [substitute\_vals] to remove all N's like this:
 
 ```
 read_fasta -i test.fna | substitute_vals -k SEQ -s 'N' -r '' -g
@@ -100,7 +100,7 @@ SEQ_NAME: test3
 
 ## See also
 
-[transliterate\_vals](transliterate_vals.md)
+[transliterate\_vals]
 
 ## Author
 
@@ -118,6 +118,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[substitute\_vals](substitute_vals.md) is part of the Biopieces framework.
+[substitute\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

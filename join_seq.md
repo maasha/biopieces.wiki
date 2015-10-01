@@ -4,7 +4,7 @@
 
 ## Description
 
-[join\_seq](join_seq.md) joins sequences in the stream. This is done by locating all records with a `SEQ` key and concatenate the
+[join\_seq] joins sequences in the stream. This is done by locating all records with a `SEQ` key and concatenate the
 values of these into a new record with `REC_TYPE: JOIN`. The `SEQ_NAME` of this record is the first `SEQ_NAME` encountered
 (if encountered).
 
@@ -39,7 +39,7 @@ cccc
 gggg
 ```
 
-To join the sequences use [read\_fasta](read_fasta.md) and then [join\_seq](join_seq.md):
+To join the sequences use [read\_fasta]:
 
 ```
 read_fasta -i test.fna | join_seq
@@ -97,7 +97,7 @@ REC_TYPE: JOIN
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
 ## Author
 
@@ -115,6 +115,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[join\_seq](join_seq.md) is part of the Biopieces framework.
+[join\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

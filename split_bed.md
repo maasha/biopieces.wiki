@@ -2,7 +2,7 @@
 
 ## Description
 
-[split\_bed](split_bed.md) splits big BED entries into series of smaller ones,
+[split\_bed] splits big BED entries into series of smaller ones,
 which may be practical for intersections to obtain higher resolution.
 The starting position of each window (0-based) is added to each Q\_ID.
 
@@ -34,8 +34,8 @@ chr1    10      100     name    12
 ```
 
 To split the BED entry into a windows size of 30 and step size 10 first
-read the entry using [read\_bed](read_bed.md), pipe to [split\_bed](split_bed.md), and write the resulting
-BED entries using [write\_bed](write_bed.md):
+read the entry using [read\_bed], and write the resulting
+BED entries using [write\_bed]:
 
 ```
 read_bed -i test.bed | split_bed -w 30 -s 10 | write_bed -x
@@ -51,9 +51,9 @@ chr1    10      100     name    12
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[write\_bed](write_bed.md)
+[write\_bed]
 
 ## Author
 
@@ -71,6 +71,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split\_bed](split_bed.md) is part of the Biopieces framework.
+[split\_bed] is part of the Biopieces framework.
 
 http://www.biopieces.org

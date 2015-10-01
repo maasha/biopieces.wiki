@@ -33,7 +33,7 @@ To rename all record key Q\_ID to SEQ\_NAME do:
 ... | rename_keys -k Q_ID,SEQ_NAME
 ```
 
-If you need to rename more than one key, then pipe the stream though [rename\_keys](rename_keys.md) twice:
+If you need to rename more than one key, then pipe the stream though [rename\_keys] twice:
 
 ```
 ... | rename_keys -k Q_ID,SEQ_NAME | rename_keys -k  Q_SEQ,SEQ
@@ -41,7 +41,7 @@ If you need to rename more than one key, then pipe the stream though [rename\_ke
 
 ## See also
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
 ## Author
 
@@ -59,6 +59,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[rename\_keys](rename_keys.md) is part of the Biopieces framework.
+[rename\_keys] is part of the Biopieces framework.
 
 http://www.biopieces.org

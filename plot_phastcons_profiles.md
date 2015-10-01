@@ -4,14 +4,14 @@
 
 ## Description
 
-[plot\_phastcons\_profiles](plot_phastcons_profiles.md) is used to plot conservation profiles based on PhastCons scores from an
-index created with [format\_genome](format_genome.md). For each Biopiece record in the stream containing chromosome
+[plot\_phastcons\_profiles] is used to plot conservation profiles based on PhastCons scores from an
+index created with [format\_genome]. For each Biopiece record in the stream containing chromosome
 coordinates, these are used to lookup the PhastCons score for this loci in the specified genome.
 Default graphics are crufty ASCII, but you can get high resolution postscript or SVG output instead
 using the `-t` switch. Plotting is done using GNUplot which allows for different types of output
 the default one being crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_chrdist](plot_chrdist.md) to work. Read more here:
+GNUplot must be installed for [plot\_chrdist] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -44,7 +44,7 @@ http://www.gnuplot.info/
 ## Examples
 
 To plot the distinctive four humped camel profile of H/ACA snoRNAs from the Drosophila genome,
-we read in the H/ACA snoRNAs BED entries using [read\_bed](read_bed.md) and then we pipe this to [plot\_phastcons\_profiles](plot_phastcons_profiles.md)
+we read in the H/ACA snoRNAs BED entries using [read\_bed]
 using the `-M` switch to get the median:
 
 ```
@@ -94,9 +94,9 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[format\_genome](format_genome.md)
+[format\_genome]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_phastcons\_profiles](plot_phastcons_profiles.md) is part of the Biopieces framework.
+[plot\_phastcons\_profiles] is part of the Biopieces framework.
 
 http://www.biopieces.org

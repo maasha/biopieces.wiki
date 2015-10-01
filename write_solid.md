@@ -2,9 +2,9 @@
 
 ## Description
 
-[write\_solid](write_solid.md) writes sequence from the data stream in SOLID format which is a
+[write\_solid] writes sequence from the data stream in SOLID format which is a
 color space model where each color can be one of two residues. Otherwise the
-format is identical to FASTA format (see [write\_fasta](write_fasta.md)).
+format is identical to FASTA format ).
 
 For more about the SOLID:
 
@@ -38,7 +38,7 @@ Consider the following FASTA entry in the file `test.fna`:
 AAATGACTGCTAGTC
 ```
 
-To read the entry we use [read\_fasta](read_fasta.md) and to write as SOLID we use [write\_solid](write_solid.md):
+To read the entry we use [read\_fasta]:
 
 ```
 read_fasta -i test.fna | write_solid -x
@@ -49,11 +49,11 @@ A00312121323212
 
 ## See also
 
-[read\_solid](read_solid.md)
+[read\_solid]
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
 ## Author
 
@@ -71,6 +71,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_solid](write_solid.md) is part of the Biopieces framework.
+[write\_solid] is part of the Biopieces framework.
 
 http://www.biopieces.org

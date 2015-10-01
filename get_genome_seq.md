@@ -2,11 +2,11 @@
 
 ## Description
 
-[get\_genome\_seq](get_genome_seq.md) can be used to get subsequences from a specified genome that have been
-indexed with [format\_genome](format_genome.md). The subsequence can be obtained explicitly or from
+[get\_genome\_seq] can be used to get subsequences from a specified genome that have been
+indexed with [format\_genome]. The subsequence can be obtained explicitly or from
 BED/PSL/BLAST entries in the stream.
 
-Use [list\_genomes](list_genomes.md) to see available genome sequences.
+Use [list\_genomes] to see available genome sequences.
 
 ## Usage
 
@@ -51,7 +51,7 @@ CHR: chrX
 ```
 
 If you have a stream with BED, PSL or BLAST records, you obtain the subsequence
-simple by piping the stream through [get\_genome\_seq](get_genome_seq.md) and the sequence will be
+simple by piping the stream through [get\_genome\_seq] and the sequence will be
 added to the record. Below is an example for a BED entry:
 
 ```
@@ -114,15 +114,15 @@ AAAAAACATAAGGGGTTGCCTCTAAATGACGCAAACT
 
 ## See also
 
-[format\_genome](format_genome.md)
+[format\_genome]
 
-[list\_genomes](list_genomes.md)
+[list\_genomes]
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[extract\_seq](extract_seq.md)
+[extract\_seq]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
 ## Author
 
@@ -140,6 +140,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_genome\_seq](get_genome_seq.md) is part of the Biopieces framework.
+[get\_genome\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

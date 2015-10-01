@@ -2,9 +2,9 @@
 
 ## Description
 
-[uniq\_vals](uniq_vals.md) selects records from the stream by checking values of a given key. If a duplicate
-record exists based on the given key, it will only output one record (the first). Thus, [uniq\_vals](uniq_vals.md) does _not_ locate records
-where the value to the specified key is located only once (see [count\_vals](count_vals.md)). If the `-i` switch
+[uniq\_vals] selects records from the stream by checking values of a given key. If a duplicate
+record exists based on the given key, it will only output one record  does _not_ locate records
+where the value to the specified key is located only once ). If the `-i` switch
 is used, then non-unique records are located.
 
 ## Usage
@@ -37,7 +37,7 @@ Dog     D2
 Mouse   M1
 ```
 
-To locate all unique values of the first columen we use [read\_tab](read_tab.md) and pipe the result to [uniq\_vals](uniq_vals.md):
+To locate all unique values of the first columen we use [read\_tab]:
 
 ```
 read_tab -i test.tab | uniq_vals -k V0
@@ -55,7 +55,7 @@ V1: M1
 
 The result is three records, one _unique_ for each V0.
 
-If we instead want the non-unique records we use the `-i` switch with [uniq\_vals](uniq_vals.md):
+If we instead want the non-unique records we use the `-i` switch with [uniq\_vals]:
 
 ```
 read_tab -i test.tab | uniq_vals -k V0 -i
@@ -74,7 +74,7 @@ V1: D2
 ... and the result shows those records which duplicate values to V0.
 
 So, how do we get the non-duplicated record with the `Mouse`? That is in fact not a job
-for [uniq\_vals](uniq_vals.md), but rather for [count\_vals](count_vals.md) and [grab](grab.md).
+for [uniq\_vals].
 
 ```
 read_tab -i test.tab | count_vals -k V0 | grab -e 'V0_COUNT=1'
@@ -85,7 +85,7 @@ V0_COUNT: 1
 ---
 ```
 
-However, if we use both [count\_vals](count_vals.md) and [uniq\_vals](uniq_vals.md) we can obtain a list of how many times
+However, if we use both [count\_vals] we can obtain a list of how many times
 each of the records were duplicated based on the first column:
 
 ```
@@ -107,11 +107,11 @@ V0_COUNT: 1
 
 ## See also
 
-[read\_tab](read_tab.md)
+[read\_tab]
 
-[count\_vals](count_vals.md)
+[count\_vals]
 
-[grab](grab.md)
+[grab]
 
 ## Author
 
@@ -129,6 +129,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[uniq\_vals](uniq_vals.md) is part of the Biopieces framework.
+[uniq\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

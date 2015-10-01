@@ -2,7 +2,7 @@
 
 ## Description
 
-[invert\_align](invert_align.md) is useful to locate mismatches or other differences in an alignment
+[invert\_align] is useful to locate mismatches or other differences in an alignment
 between the reference sequence (the first sequence in the alignment) and the remaining
 sequences. Invertion can be 'hard' where matching residues are shown as `-` or 'soft'
 where matching residues are shown in lower case. In both cases, mismatches are shown as
@@ -41,7 +41,7 @@ CTAGC-TTCGACT
 --AG--TTCGAC-
 ```
 
-Reading the alignment using [read\_fasta](read_fasta.md) and writing it using [write\_align](write_align.md) results in:
+Reading the alignment using [read\_fasta] results in:
 
 ```
 read_fasta -i aln.fna | write_align -x
@@ -55,7 +55,7 @@ test5            --AG--TTCGAC-
 Consensus: 50%   --AG--TTCGA--
 ```
 
-However, if we insert an instance of [invert\_align](invert_align.md) it is clear where the sequence differences are:
+However, if we insert an instance of [invert\_align] it is clear where the sequence differences are:
 
 ```
 read_fasta -i aln.fna | invert_align | write_align -x
@@ -69,7 +69,7 @@ test5            __--_-------_
 Consensus: 50%   -------------
 ```
 
-And if we instead of hard inverting the sequence uses the `-s` switch of [invert\_align](invert_align.md) to obtain soft
+And if we instead of hard inverting the sequence uses the `-s` switch of [invert\_align] to obtain soft
 inverted alignment, where the matching residues are in lower case letters instead of represented as `-`, we get:
 
 ```
@@ -86,9 +86,9 @@ Consensus: 50%   --AG--TTCGA--
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[write\_align](write_align.md)
+[write\_align]
 
 ## Author
 
@@ -106,6 +106,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[invert\_align](invert_align.md) is part of the Biopieces framework.
+[invert\_align] is part of the Biopieces framework.
 
 http://www.biopieces.org

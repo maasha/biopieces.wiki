@@ -4,15 +4,15 @@
 
 ## Description
 
-[order\_pairs](order_pairs.md) order records with pair end sequence data where the sequence names are
+[order\_pairs] order records with pair end sequence data where the sequence names are
 either using the Illuina 1.5 scheme where names end on /1 or /2 or the Illumina 1.8 scheme
 where The names contain a space followed by `1` or `2` and then a `:`. The records are
 output in inter leaved order - which is required for pair-end aware assembly programs.
-[order\_pairs](order_pairs.md) uses a hashing scheme for this and does not sort according to sequence name.
+[order\_pairs] uses a hashing scheme for this and does not sort according to sequence name.
 
-Using [order\_pairs](order_pairs.md) is important after filtering steps where one record of a pair may have been
+Using [order\_pairs] is important after filtering steps where one record of a pair may have been
 discarded. For each record the value to the `ORDER` key denotes if the record was **paired**
-or the record was **orphan** and you can use [grab](grab.md) to filter the records accordingly.
+or the record was **orphan** and you can use [grab] to filter the records accordingly.
 
 ```
 SEQ_NAME: HWI-ST575:107:C0HE6ACXX:5:1101:1832:2218 1:N:0:TAGCTG
@@ -59,14 +59,14 @@ ORDER: orphan 2
 ## Examples
 
 If you have two pair-end sequence files with the Illumina 1.5 or 1.8 scheme of naming pairs
-then you can order these with [order\_pairs](order_pairs.md) simply by doing:
+then you can order these with [order\_pairs] simply by doing:
 
 ```
 read_fastq -i test1.fq,test2.fq | order_pairs | write_fastq -o combi.fq -x
 ```
 
 If you filter your sequences and discard a member of a pairs, you can run
-the data through [order\_pairs](order_pairs.md) to discard any unmatched records:
+the data through [order\_pairs] to discard any unmatched records:
 
 ```
 read_fastq -i combi.fq |            # Read in Illumina data
@@ -79,17 +79,17 @@ write_fastq -o combi_trimmed.fq -x  # Write to new file
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
-[write\_fastq](write_fastq.md)
+[write\_fastq]
 
-[trim\_seq](trim_seq.md)
+[trim\_seq]
 
-[grab](grab.md)
+[grab]
 
-[assemble\_seq\_idba](assemble_seq_idba.md)
+[assemble\_seq\_idba]
 
-[assemble\_seq\_velvet](assemble_seq_velvet.md)
+[assemble\_seq\_velvet]
 
 ## Author
 
@@ -107,6 +107,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[order\_pairs](order_pairs.md) is part of the Biopieces framework.
+[order\_pairs] is part of the Biopieces framework.
 
 http://www.biopieces.org

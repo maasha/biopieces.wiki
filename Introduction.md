@@ -69,7 +69,7 @@ All of the Biopieces are able to read and write a data stream to and from file a
 are in the Biopieces format. This means that if you are undertaking a lengthy analysis where one of
 the steps is time consuming, you may save the stream after this step, and subsequently start one or
 more analysis from that last step
-(see [How to write the data stream to file](HowTo#How_to_write_the_data_stream_to_file.md)).
+).
 
 If you are running a lengthy analysis, it is highly recommended that you create a small test sample of the
 data and run that through the pipeline --- and once you are satisfied with the result proceed with the full
@@ -88,7 +88,7 @@ http://www.ee.surrey.ac.uk/Teaching/Unix/
 
 And when you are ready to move on - move on:
 
-The Biopiece [list\_biopieces](list_biopieces.md) lists all the Biopieces along with a summary:
+The Biopiece [list\_biopieces] lists all the Biopieces along with a summary:
 
 ```
 list_biopieces
@@ -120,7 +120,7 @@ write_tab             Write records from stream as tab separated table.
 ```
 
 In order to find out how a specific Biopiece works, you just type the program name without any
-arguments and press return and the usage of the Biopiece will be displayed. E.g. [read\_fasta](read_fasta.md)
+arguments and press return and the usage of the Biopiece will be displayed. E.g. [read\_fasta]
 `<return>`:
 
 ```
@@ -234,7 +234,7 @@ read_fasta is part of the Biopieces framework.
 http://www.biopieces.org
 ```
 
-Or you can go the the appropriate wiki page [read\_fasta](read_fasta.md) at
+Or you can go the the appropriate wiki page [read\_fasta] at
 
 http://www.biopieces.org/
 
@@ -248,8 +248,8 @@ http://code.google.com/p/biopieces/wiki/read_fasta
 Since Biopieces work by passing data records from Biopiece to Biopiece you always need more than one Biopiece (execpt
 special cases). Typically, one Biopiece to parse data from some format, and one Biopiece to perform some analysis like
 counting or plotting - or writing the data in a new format. Data in different formats can be read with the appropriate
-Biopiece for that format. The Biopieces are typically named **`read_<data type>`** such as [read\_fasta](read_fasta.md), [read\_bed](read_bed.md),
-[read\_tab](read_tab.md), etc., and all behave in a similar manner. Data can be read by supplying the `--data_in` switch and a file name
+Biopiece for that format. The Biopieces are typically named **`read_<data type>`** such as [read\_fasta],
+[read\_tab], etc., and all behave in a similar manner. Data can be read by supplying the `--data_in` switch and a file name
 to the file containing the data:
 
 ```
@@ -267,7 +267,7 @@ ACGTATTCGCGGGACAACACTTTCTGAACT
 ATTGTAACGAACACCAGATCCCTGCTTGTG
 ```
 
-In order to read these we use [read\_fasta](read_fasta.md) like this:
+In order to read these we use [read\_fasta] like this:
 
 ```
 read_fasta --data_in=test.fna                                    
@@ -288,7 +288,7 @@ SEQ_LEN: 30
 
 and _et viola_, the sequences are emitted in the data stream as Biopiece records - and displayed in
 the terminal window. Now we perform the most basic analysis - we count the records using
-[count\_records](count_records.md):
+[count\_records]:
 
 ```
 read_fasta --data_in=test.fna | count_records 
@@ -314,7 +314,7 @@ have millions of sequences, that these are all displayed. This is because the da
 to save the stream or by applying the `--no_stream` switch that will terminate the stream. The `--no_stream` switch only
 works with those Biopieces where it makes sense that the user might want to terminate the data stream, i.e. after an
 analysis step where the user wants to output the result, but not the data stream. Thus if we use the `--no_stream` with
-[count\_records](count_records.md) we get:
+[count\_records] we get:
 
 ```
 read_fasta --data_in=test.fna | count_records --no_stream
@@ -323,9 +323,9 @@ RECORDS_COUNT: 3
 ---
 ```
 
-Which has the desired effect. Notice that the output from [count\_records](count_records.md) is a Biopiece record, but it was not part of the data stream.
+Which has the desired effect. Notice that the output from [count\_records] is a Biopiece record, but it was not part of the data stream.
 
-If we want to save the sequence data in a new FASTA file we have to use [write\_fasta](write_fasta.md):
+If we want to save the sequence data in a new FASTA file we have to use [write\_fasta]:
 
 ```
 read_fasta --data_in=test.fna | count_records --no_stream | write_fasta
@@ -334,10 +334,10 @@ RECORDS_COUNT: 3
 ---
 ```
 
-But **this is wrong?** - there are no FASTA entries. The output from [count\_records](count_records.md) is a Biopiece record with the
-`RECORD_COUNT` and that record is passed to [write\_fasta](write_fasta.md), and since [write\_fasta](write_fasta.md) don't detect any sequence type records
-(records with both `SEQ_NAME` and `SEQ` keys) the record is simple passed through [write\_fasta](write_fasta.md). Of cause we need to remove
-the `--no_stream` switch to [count\_records](count_records.md):
+But **this is wrong?** - there are no FASTA entries. The output from [count\_records] is a Biopiece record with the
+`RECORD_COUNT` and that record is passed to [write\_fasta] don't detect any sequence type records
+. Of cause we need to remove
+the `--no_stream` switch to [count\_records]:
 
 ```
 read_fasta --data_in=test.fna | count_records | write_fasta
@@ -377,9 +377,9 @@ ACGTATTCGCGGGACAACACTTTCTGAACT
 ATTGTAACGAACACCAGATCCCTGCTTGTG
 ```
 
-Now the sequences are output nicely in FASTA format, but where did the `RECORD_COUNT` go? That was passed to [write\_fasta](write_fasta.md),
+Now the sequences are output nicely in FASTA format, but where did the `RECORD_COUNT` go? That was passed to [write\_fasta],
 which still does not react to records without `SEQ_NAME` and `SEQ` keys - thus this record was simply dropped. The trick is
-to save the output of [count\_records](count_records.md) to a file:
+to save the output of [count\_records] to a file:
 
 ```
 read_fasta --data_in=test.fna | count_records --data_out=count.txt                          
@@ -408,7 +408,7 @@ RECORDS_COUNT: 3
 ---
 ```
 
-Of cause we could still use `--no_stream` with [count\_records](count_records.md) while at the same time saving the output to file:
+Of cause we could still use `--no_stream` with [count\_records] while at the same time saving the output to file:
 
 ```
 read_fasta --data_in=test.fna | count_records --data_out=count.txt --no_stream
@@ -447,7 +447,7 @@ ACGTATTCGCGGGACAACACTTTCTGAACT
 ATTGTAACGAACACCAGATCCCTGCTTGTG
 ```
 
-The final touch is to use `--no_stream` with [write\_fasta](write_fasta.md) to terminate the stream:
+The final touch is to use `--no_stream` with [write\_fasta] to terminate the stream:
 
 ```
 read_fasta --data_in=test.fna | count_records --data_out=count.txt | write_fasta --data_out=test2.fna --no_stream
@@ -459,4 +459,4 @@ Which is identical to the below short-hand command using the short switches:
 read_fasta -i test.fna | count_records -o count.txt | write_fasta -xo test2.fna
 ```
 
-This is **the end** of the introduction. Now it is a good time to head over to the [HowTo](HowTo.md) for inspiration.
+This is **the end** of the introduction. Now it is a good time to head over to the [HowTo] for inspiration.

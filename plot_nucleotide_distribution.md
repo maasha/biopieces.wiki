@@ -4,13 +4,13 @@
 
 ## Description
 
-[plot\_nucleotide\_distribution](plot_nucleotide_distribution.md) creates a nucleotide distribution plot per sequence position of sequences in the stream.
+[plot\_nucleotide\_distribution] creates a nucleotide distribution plot per sequence position of sequences in the stream.
 Plotting is done using GNUplot which allows for different types of output the default one being crufty ASCII graphics.
 
 If plotting distributions from sequences of variable length you can use the `-c` swith to co-plot the relative
 count at each base position. This allow you to explain areas with a scewed distribution.
 
-GNUplot must be installed for [plot\_nucleotide\_distribution](plot_nucleotide_distribution.md) to work. Read more here:
+GNUplot must be installed for [plot\_nucleotide\_distribution] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -69,11 +69,11 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[plot\_distribution](plot_distribution.md)
+[plot\_distribution]
 
-[plot\_lines](plot_lines.md)
+[plot\_lines]
 
 ## Author
 
@@ -91,6 +91,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_nucleotide\_distribution](plot_nucleotide_distribution.md) is part of the Biopieces framework.
+[plot\_nucleotide\_distribution] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,7 +2,7 @@
 
 ## Description
 
-[read\_solid](read_solid.md) reads and converts SOLID entries in color space to
+[read\_solid] reads and converts SOLID entries in color space to
 nucleotide space.
 
 SOLID format consits of files with lines like the below one:
@@ -67,7 +67,7 @@ read_solid -i test.solid -q 10         #  Change quality score threshold to 10.
 
 ## See also
 
-[write\_solid](write_solid.md)
+[write\_solid]
 
 ## Author
 
@@ -85,6 +85,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_solid](read_solid.md) is part of the Biopieces framework.
+[read\_solid] is part of the Biopieces framework.
 
 http://www.biopieces.org

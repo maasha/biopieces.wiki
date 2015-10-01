@@ -5,7 +5,7 @@
 ## Description
 
 If you need to replace the values for a given key in all records to e.g. replace an ID with
-a description, you can use [replace\_vals](replace_vals.md). To replace a single value use the switches `-s` and `-r`
+a description, you can use [replace\_vals]. To replace a single value use the switches `-s` and `-r`
 but to replace many diffrent values you need to specify these in a table file that is given as
 argument to the `-f` switch. This table file is read - skipping lines starting with `#` - into a
 hash where the search strings are used as keys and the replace strings are values. It is also
@@ -102,9 +102,9 @@ SEQ_LEN: 24
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[merge\_records](merge_records.md)
+[merge\_records]
 
 ## Author
 
@@ -122,6 +122,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[replace\_vals](replace_vals.md) is part of the Biopieces framework.
+[replace\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

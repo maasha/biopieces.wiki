@@ -4,7 +4,7 @@
 
 ## Description
 
-[read\_sam](read_sam.md) read in alignment entries from SAM files.
+[read\_sam] read in alignment entries from SAM files.
 
 Currently only single end alignments can be parsed.
 
@@ -94,6 +94,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_sam](read_sam.md) is part of the Biopieces framework.
+[read\_sam] is part of the Biopieces framework.
 
 http://www.biopieces.org

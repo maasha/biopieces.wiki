@@ -2,7 +2,7 @@
 
 ## Description
 
-[read\_fixedstep](read_fixedstep.md) reads the fixedStep format, which is one of three formats of
+[read\_fixedstep] reads the fixedStep format, which is one of three formats of
 the wiggle type in the UCSC Genome Browser. The format consists of entries like
 this:
 
@@ -80,7 +80,7 @@ read_fixedstep -i '*.wig'
 
 ## See also
 
-[write\_fixedstep](write_fixedstep.md)
+[write\_fixedstep]
 
 ## Author
 
@@ -98,6 +98,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_fixedstep](read_fixedstep.md) is part of the Biopieces framework.
+[read\_fixedstep] is part of the Biopieces framework.
 
 http://www.biopieces.org

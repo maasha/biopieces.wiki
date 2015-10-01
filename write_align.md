@@ -2,7 +2,7 @@
 
 ## Description
 
-[write\_align](write_align.md) writes _aligned_ sequence from the data stream as a pretty alignment
+[write\_align] writes _aligned_ sequence from the data stream as a pretty alignment
 with a ruler to indicate alignment position and a consensus sequence.
 
 The ruler uses these symbols:
@@ -50,7 +50,7 @@ SEQ_NAME: test1
 ---
 ```
 
-To output these as a pretty alignment just pipe the stream to [write\_align](write_align.md):
+To output these as a pretty alignment just pipe the stream to [write\_align]:
 
 ```
 ... | write_align -x
@@ -62,7 +62,7 @@ test1            ACATCGACAGCACGTAC----CGACGACG
 Consensus: 50%   ACAT-G-CAGCACGTAC--GACGACGACG
 ```
 
-If the first sequence in the alignment is a reference sequence you can use [invert\_align](invert_align.md) to
+If the first sequence in the alignment is a reference sequence you can use [invert\_align] to
 emphasize the changes (and disable the consensus with the `-C` since it is nonsense in this context):
 
 ```
@@ -89,13 +89,13 @@ test3       ACATCGTCAGCACGTACGGGACGACGACG
 
 ## See also
 
-[invert\_align](invert_align.md)
+[invert\_align]
 
-[head\_records](head_records.md)
+[head\_records]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
-[tile\_seq](tile_seq.md)
+[tile\_seq]
 
 ## Author
 
@@ -113,6 +113,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_align](write_align.md) is part of the Biopieces framework.
+[write\_align] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,7 +2,7 @@
 
 ## Description
 
-[read\_fasta](read_fasta.md) read in sequence entries from FASTA files. Each sequence entry consists of a
+[read\_fasta] read in sequence entries from FASTA files. Each sequence entry consists of a
 sequence name prefixed by a '>' followed by the sequence name on a line of its own, followed
 by one or my lines of sequence until the next entry or the end of the file. The resulting
 biopiece record consists of the following record type:
@@ -66,9 +66,9 @@ read_fasta -i '*.fna'
 
 ## See also
 
-[read\_align](read_align.md)
+[read\_align]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
 ## Author
 
@@ -86,6 +86,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_fasta](read_fasta.md) is part of the Biopieces framework.
+[read\_fasta] is part of the Biopieces framework.
 
 http://www.biopieces.org

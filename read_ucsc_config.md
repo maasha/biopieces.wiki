@@ -2,7 +2,7 @@
 
 ## Description
 
-[read\_ucsc\_config](read_ucsc_config.md) read in UCSC Genome Browser track configuration from one or more `.ra` files.
+[read\_ucsc\_config] read in UCSC Genome Browser track configuration from one or more `.ra` files.
 Each track is converted to a Biopiece records and emitted in the stream and will looks something
 like this:
 
@@ -65,11 +65,11 @@ read_ucsc_config -i '*.ra'
 
 ## See also
 
-[write\_ucsc\_config](write_ucsc_config.md)
+[write\_ucsc\_config]
 
-[remove\_ucsc\_track](remove_ucsc_track.md)
+[remove\_ucsc\_track]
 
-[upload\_to\_ucsc](upload_to_ucsc.md)
+[upload\_to\_ucsc]
 
 ## Author
 
@@ -87,6 +87,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_ucsc\_config](read_ucsc_config.md) is part of the Biopieces framework.
+[read\_ucsc\_config] is part of the Biopieces framework.
 
 http://www.biopieces.org

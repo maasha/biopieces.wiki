@@ -39,6 +39,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[list\_biopieces](list_biopieces.md) is part of the Biopieces framework.
+[list\_biopieces] is part of the Biopieces framework.
 
 http://www.biopieces.org

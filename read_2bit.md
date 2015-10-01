@@ -2,7 +2,7 @@
 
 ## Description
 
-[read\_2bit](read_2bit.md) read in nucleotide sequence entries from 2bit files. The sequence is compressed
+[read\_2bit] read in nucleotide sequence entries from 2bit files. The sequence is compressed
 using two bits per base and a table of content containing information about soft and hard masking
 is located at the beginning of the file.
 
@@ -65,7 +65,7 @@ read_2bit -i '*.2bit'
 
 ## See also
 
-[write\_2bit](write_2bit.md)
+[write\_2bit]
 
 ## Author
 
@@ -83,6 +83,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_2bit](read_2bit.md) is part of the Biopieces framework.
+[read\_2bit] is part of the Biopieces framework.
 
 http://www.biopieces.org

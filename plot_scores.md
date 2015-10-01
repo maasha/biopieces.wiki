@@ -4,7 +4,7 @@
 
 ## Description
 
-[plot\_scores](plot_scores.md) create a histogram of the mean values per base of the quality scores from sequence data.
+[plot\_scores] create a histogram of the mean values per base of the quality scores from sequence data.
 
 Plotting is done using GNUplot which allows for different types of output the default one being
 crufty ASCII graphics.
@@ -13,7 +13,7 @@ If plotting scores from sequences of variable length you can use the `-c` swith 
 count at each base position. This allow you to detect areas with a low relative count showing a high mean
 score.
 
-GNUplot must be installed for [plot\_scores](plot_scores.md) to work. Read more here:
+GNUplot must be installed for [plot\_scores] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -106,15 +106,15 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_sff](read_sff.md)
+[read\_sff]
 
-[plot\_distribution](plot_distribution.md)
+[plot\_distribution]
 
-[plot\_histogram](plot_histogram.md)
+[plot\_histogram]
 
-[plot\_lines](plot_lines.md)
+[plot\_lines]
 
-[plot\_lendist](plot_lendist.md)
+[plot\_lendist]
 
 ## Author
 
@@ -132,6 +132,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_scores](plot_scores.md) is part of the Biopieces framework.
+[plot\_scores] is part of the Biopieces framework.
 
 http://www.biopieces.org

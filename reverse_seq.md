@@ -4,8 +4,8 @@
 
 ## Description
 
-[reverse\_seq](reverse_seq.md) reverses sequences in the stream which is useful for extracting subsequences
-[extract\_seq](extract_seq.md) or reverse complementing sequence [complement\_seq](complement_seq.md). [reverse\_seq](reverse_seq.md) also reverses
+[reverse\_seq] reverses sequences in the stream which is useful for extracting subsequences
+[extract\_seq] also reverses
 quality scores if a SCORES key is found.
 
 ## Usage
@@ -25,21 +25,21 @@ quality scores if a SCORES key is found.
 
 ## Examples
 
-To reverse sequences simply pipe the stream through [reverse\_seq](reverse_seq.md):
+To reverse sequences simply pipe the stream through [reverse\_seq]:
 
 ```
 ... | reverse_seq
 ```
 
-To reverse complement sequence first reverse the sequence with [reverse\_seq](reverse_seq.md) and then
-complement it using [complement\_seq](complement_seq.md) (or visa versa):
+To reverse complement sequence first reverse the sequence with [reverse\_seq] and then
+complement it using [complement\_seq] (or visa versa):
 
 ```
 ... | reverse_seq | complement_seq
 ```
 
-To obtain the last  e.g. five residues from all sequences, first use [reverse\_seq](reverse_seq.md), then [extract\_seq](extract_seq.md),
-and then re-reverse with [reverse\_seq](reverse_seq.md):
+To obtain the last  e.g. five residues from all sequences, first use [reverse\_seq],
+and then re-reverse with [reverse\_seq]:
 
 ```
 ... | reverse_seq | extract_seq -l 5 | reverse_seq
@@ -47,9 +47,9 @@ and then re-reverse with [reverse\_seq](reverse_seq.md):
 
 ## See also
 
-[complement\_seq](complement_seq.md)
+[complement\_seq]
 
-[extract\_seq](extract_seq.md)
+[extract\_seq]
 
 ## Author
 
@@ -67,6 +67,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[reverse\_seq](reverse_seq.md) is part of the Biopieces framework.
+[reverse\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

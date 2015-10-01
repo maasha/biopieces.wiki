@@ -4,7 +4,7 @@
 
 ## Description
 
-[mean\_vals](mean_vals.md) find the mean values for given keys outputting a
+[mean\_vals] find the mean values for given keys outputting a
 record with keys of the type `<key>_MEAN` with the mean as values.
 
 ## Usage
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To find the mean value in the second column, read in the table with [read\_tab](read_tab.md) and then pipe
-to [mean\_vals](mean_vals.md):
+To find the mean value in the second column, read in the table with [read\_tab] and then pipe
+to [mean\_vals]:
 
 ```
 read_tab -i test.tab | mean_vals -k V1 -x
@@ -86,15 +86,15 @@ V1: 6
 
 ## See also
 
-[sum\_vals](sum_vals.md)
+[sum\_vals]
 
-[min\_vals](min_vals.md)
+[min\_vals]
 
-[max\_vals](max_vals.md)
+[max\_vals]
 
-[median\_vals](median_vals.md)
+[median\_vals]
 
-[analyze\_vals](analyze_vals.md)
+[analyze\_vals]
 
 ## Author
 
@@ -112,6 +112,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[mean\_vals](mean_vals.md) is part of the Biopieces framework.
+[mean\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

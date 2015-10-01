@@ -2,10 +2,10 @@
 
 ## Description
 
-[get\_genome\_phastcons](get_genome_phastcons.md) extracts phastcons scores from a specified genome that has
-been preformatted with [format\_genome](format_genome.md). Ths phastcons scores can be extracted either
+[get\_genome\_phastcons] extracts phastcons scores from a specified genome that has
+been preformatted with [format\_genome]. Ths phastcons scores can be extracted either
 explicitly or using BED/PSL/BLAST entries in the stream. Formatted genomes can be
-listed using [list\_genomes](list_genomes.md).
+listed using [list\_genomes].
 
 ## Usage
 
@@ -42,9 +42,9 @@ get_genome_phastcons -g hg18 -c chr1 -b 1 -l 10  #  Get the first 10 phastcons s
 
 ## See also
 
-[get\_genome\_seq](get_genome_seq.md)
+[get\_genome\_seq]
 
-[get\_genome\_align](get_genome_align.md)
+[get\_genome\_align]
 
 ## Author
 
@@ -62,6 +62,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_genome\_phastcons](get_genome_phastcons.md) is part of the Biopieces framework.
+[get\_genome\_phastcons] is part of the Biopieces framework.
 
 http://www.biopieces.org

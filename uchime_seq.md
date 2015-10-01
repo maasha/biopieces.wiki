@@ -4,7 +4,7 @@
 
 ## Description
 
-Chimeric amplicon sequences can be indentfied using [uchime\_seq](uchime_seq.md) which uses a reference database.
+Chimeric amplicon sequences can be indentfied using [uchime\_seq] which uses a reference database.
 If a record contains `SEQ_NAME` and `SEQ` the sequence will be used to search the database to
 determine if the sequence is chimeric. A `CHIMERIC` key is added to each of these
 records denoting if the sequence was found to be chimeric or not with the values `YES` and `NO`:
@@ -17,11 +17,11 @@ CHIMERIC: YES
 ---
 ```
 
-The recommended GOLD database for [uchime\_seq](uchime_seq.md) and 16S amplicon sequences can be found here:
+The recommended GOLD database for [uchime\_seq] and 16S amplicon sequences can be found here:
 
 http://drive5.com/uchime/gold.fa
 
-Usearch must be installed in order for [uchime\_seq](uchime_seq.md) to work.
+Usearch must be installed in order for [uchime\_seq] to work.
 
 Read more here:
 
@@ -55,13 +55,13 @@ grab -e 'CHIMERIC == NO'
 
 ## See also
 
-[read\_sff](read_sff.md)
+[read\_sff]
 
-[grab](grab.md)
+[grab]
 
-[usearch\_seq](usearch_seq.md)
+[usearch\_seq]
 
-[uclust\_seq](uclust_seq.md)
+[uclust\_seq]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[uchime\_seq](uchime_seq.md) is part of the Biopieces framework.
+[uchime\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

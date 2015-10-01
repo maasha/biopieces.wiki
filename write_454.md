@@ -56,9 +56,9 @@ cat test.qual
 
 ## See also
 
-[read\_454](read_454.md)
+[read\_454]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
 ## Author
 
@@ -76,6 +76,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_454](write_454.md) is part of the Biopieces framework.
+[write\_454] is part of the Biopieces framework.
 
 http://www.biopieces.org

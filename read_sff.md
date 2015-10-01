@@ -4,7 +4,7 @@
 
 ## Description
 
-[read\_sff](read_sff.md) read in sequence entries from SFF files. Quality scores will be converted
+[read\_sff] read in sequence entries from SFF files. Quality scores will be converted
 to base 64 phred type scores (like Illumina). The resulting recods look
 like this:
 
@@ -24,7 +24,7 @@ Y_POS: 1923
 
 Negative values for any of the `CLIP_ADAPTOR_` keys indicates that no adaptor was found.
 
-[read\_sff](read_sff.md) don't work on gzipped files.
+[read\_sff] don't work on gzipped files.
 
 For more about the SFF format:
 
@@ -52,7 +52,7 @@ read_sff [options] -i <SFF file(s)>
 
 ## Examples
 
-To read in 1 entry from a SFF file use [read\_sff](read_sff.md) with the `-n` switch:
+To read in 1 entry from a SFF file use [read\_sff] with the `-n` switch:
 (`SEQ` and `SCORES` truncated for brievity)
 
 ```
@@ -109,11 +109,11 @@ Y_POS: 1923
 
 ## See also
 
-[scores\_to\_dec](scores_to_dec.md)
+[scores\_to\_dec]
 
-[read\_454](read_454.md)
+[read\_454]
 
-[write\_454](write_454.md)
+[write\_454]
 
 ## Author
 
@@ -131,6 +131,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_sff](read_sff.md) is part of the Biopieces framework.
+[read\_sff] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,7 +4,7 @@
 
 ## Description
 
-[median\_vals](median_vals.md) find the median values for given keys outputting a
+[median\_vals] find the median values for given keys outputting a
 record with keys of the type `<key>_MEDIAN` with the median as values.
 Finding the median of a given key involves sorting of all records based
 on that key which may cause problems for large datasets.
@@ -42,8 +42,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To find the median value in the second column, read in the table with [read\_tab](read_tab.md) and then pipe
-to [median\_vals](median_vals.md):
+To find the median value in the second column, read in the table with [read\_tab] and then pipe
+to [median\_vals]:
 
 ```
 read_tab -i test.tab | median_vals -k V1 -x
@@ -92,15 +92,15 @@ V1: 6
 
 ## See also
 
-[sum\_vals](sum_vals.md)
+[sum\_vals]
 
-[min\_vals](min_vals.md)
+[min\_vals]
 
-[max\_vals](max_vals.md)
+[max\_vals]
 
-[mean\_vals](mean_vals.md)
+[mean\_vals]
 
-[analyze\_vals](analyze_vals.md)
+[analyze\_vals]
 
 ## Author
 
@@ -118,6 +118,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[median\_vals](median_vals.md) is part of the Biopieces framework.
+[median\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

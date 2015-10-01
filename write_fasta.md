@@ -4,7 +4,7 @@
 
 ## Description
 
-[write\_fasta](write_fasta.md) writes sequence from the data stream in FASTA format. However,
+[write\_fasta] writes sequence from the data stream in FASTA format. However,
 a FASTA entry will only be written if a SEQ key and a SEQ\_NAME key is present.
 If a SEQ key is present and not SEQ\_NAME, then the Q\_ID key will be used as
 SEQ\_NAME - if such a key is found.
@@ -54,7 +54,7 @@ Write zipped entries to file 'test.fna.gz'.
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_fasta](write_fasta.md) is part of the Biopieces framework.
+[write\_fasta] is part of the Biopieces framework.
 
 http://www.biopieces.org

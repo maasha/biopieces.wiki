@@ -4,7 +4,7 @@
 
 ## Description
 
-[mutate\_seq](mutate_seq.md) introduces mutations into sequences in the stream based on either an exact
+[mutate\_seq] introduces mutations into sequences in the stream based on either an exact
 number of mutations, or a percentage of the sequence length. The type of sequence is
 guessed and mutations are introduced at random in such a way that no two mutations can
 occur at the same position.
@@ -36,7 +36,7 @@ Consider the following entry in the FASTA file `test.fna`:
 ATGTGCACATTCGACTAGCA
 ```
 
-Now, we can read this sequence with [read\_fasta](read_fasta.md) and pipe it to [mutate\_seq](mutate_seq.md) and specify a number
+Now, we can read this sequence with [read\_fasta] and specify a number
 of mutations to be introduced via the `-n` switch:
 
 ```
@@ -48,7 +48,7 @@ SEQ_LEN: 20
 ---
 ```
 
-We can also illustrate this by re-reading the sequence and compare the original with a sequence with 10% (using the `-p` switch) mutated residues using [align\_seq](align_seq.md):
+We can also illustrate this by re-reading the sequence and compare the original with a sequence with 10% :
 
 ```
 read_fasta -i test.fna | mutate_seq -p 10 | read_fasta -i test.fna | write_align -x
@@ -62,9 +62,9 @@ test        ATGTGCACATTCGACTAGCA
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[write\_align](write_align.md)
+[write\_align]
 
 ## Author
 
@@ -82,6 +82,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[mutate\_seq](mutate_seq.md) is part of the Biopieces framework.
+[mutate\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

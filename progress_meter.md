@@ -4,7 +4,7 @@
 
 ## Description
 
-[progress\_meter](progress_meter.md) count the number of records in the stream and outputs a dot to STDERR
+[progress\_meter] count the number of records in the stream and outputs a dot to STDERR
 for a fixed number of records that can be specified with the `-c` switch. For each 100
 dots the number of processed records is output on a new line.
 
@@ -27,7 +27,7 @@ dots the number of processed records is output on a new line.
 
 ## Examples
 
-To monitor the progress of records processed we use [progress\_meter](progress_meter.md) like this:
+To monitor the progress of records processed we use [progress\_meter] like this:
 
 ```
 ... | progress_meter
@@ -39,7 +39,7 @@ To monitor the progress of records processed we use [progress\_meter](progress_m
 
 ## See also
 
-[count\_records](count_records.md)
+[count\_records]
 
 ## Author
 
@@ -57,6 +57,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[progress\_meter](progress_meter.md) is part of the Biopieces framework.
+[progress\_meter] is part of the Biopieces framework.
 
 http://www.biopieces.org

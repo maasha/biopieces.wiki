@@ -4,8 +4,8 @@
 
 ## Description
 
-[pcr\_seq](pcr_seq.md) runs virtual PCR on all sequences in the stream given a forward and a reverse primer pattern.
-[pcr\_seq](pcr_seq.md) uses scan\_for\_matches as pattern search engine. Ambiguity codes can be used in the primer sequences
+[pcr\_seq] runs virtual PCR on all sequences in the stream given a forward and a reverse primer pattern.
+[pcr\_seq] uses scan\_for\_matches as pattern search engine. Ambiguity codes can be used in the primer sequences
 as well as mismatches, insertions, and deletions can be allowed by appending this information like this:
 
 ```
@@ -15,10 +15,10 @@ ATCGCAGTCA[3,2,1]
 Which allows 3 mismatches, 2 deletions, and 1 insertion. Other more fine grained patterns can be used. Consult
 the documentation for scan\_for\_matches (see below).
 
-[pcr\_seq](pcr_seq.md) checks all primer pattern combinations and possible PCR products will have a `TYPE` key that indicates
+[pcr\_seq] checks all primer pattern combinations and possible PCR products will have a `TYPE` key that indicates
 what primers gave rise to the product.
 
-scan\_for\_matches needs to be installed for [pcr\_seq](pcr_seq.md) to work:
+scan\_for\_matches needs to be installed for [pcr\_seq] to work:
 
 http://blog.theseed.org/servers/2010/07/scan-for-matches.html
 
@@ -51,7 +51,7 @@ Consider the following sequence in the file `test.fna`:
 tgCGATCGAGCTactagctagctatcatcgatctgAGTCAGTCATct
 ```
 
-We can run virtual PCR using [pcr\_seq](pcr_seq.md) using the following primers:
+We can run virtual PCR using [pcr\_seq] using the following primers:
 
 ```
 Forward: 5' CGATCGAGCT 3'
@@ -78,7 +78,7 @@ PCR_END: 45
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
 ## Author
 
@@ -96,6 +96,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[pcr\_seq](pcr_seq.md) is part of the Biopieces framework.
+[pcr\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org
