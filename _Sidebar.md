@@ -1,5 +1,5 @@
 ### Featured
-* [FAQ](FAQ.md)
+* [[FAQ]]
 * [[HowTo]]
-* [Installation](Installation.md)
-* [Introduction](Introduction.md)
+* [[Installation]]
+* [[Introduction]]
