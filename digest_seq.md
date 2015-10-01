@@ -4,8 +4,8 @@
 
 ## Description
 
-[digest\_seq](digest_seq.md) split sequences in the stream at a given restriction enzyme's cleavage sites. For each digestion product
-a new record is created and output to the stream. [digest\_seq](digest_seq.md) requires two arguments:
+[digest\_seq] split sequences in the stream at a given restriction enzyme's cleavage sites. For each digestion product
+a new record is created and output to the stream. [digest\_seq] requires two arguments:
 
   1. The restriction enzyme recognition pattern
   1. Cut position relative to the above match
@@ -25,7 +25,7 @@ Records with digestion products have a `REC_TYPE: DIGEST` key/value pair added.
 Furthermore, the sequence coordinates are appended to the sequence name in brackets (0-based) and as
 `S_BEG` and `S_END` keys.
 
-To obtain the reverse-complement products use [reverse\_seq](reverse_seq.md) and [complement\_seq](complement_seq.md) before [digest\_seq](digest_seq.md).
+To obtain the reverse-complement products use [reverse\_seq].
 
 ## Usage
 
@@ -97,7 +97,7 @@ REC_TYPE: DIGEST
 ```
 
 It is also possible to do restriction enzyme digestion with multipe enzymes simply by
-piping the result through [digest\_seq](digest_seq.md) multiple times. Here we first digest with
+piping the result through [digest\_seq] multiple times. Here we first digest with
 BamHI (pattern: GGATCC, cut\_pos: 1) and then with EcoRI (pattern: GAATTC, cut\_pos: 1):
 
 ```
@@ -128,13 +128,13 @@ REC_TYPE: DIGEST
 
 ## See also
 
-[rescan\_seq](rescan_seq.md)
+[rescan\_seq]
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[reverse\_seq](reverse_seq.md)
+[reverse\_seq]
 
-[complement\_seq](complement_seq.md)
+[complement\_seq]
 
 ## Author
 
@@ -152,6 +152,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[digest\_seq](digest_seq.md) is part of the Biopieces framework.
+[digest\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

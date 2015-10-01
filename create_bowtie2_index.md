@@ -4,9 +4,9 @@
 
 ## Description
 
-[create\_bowtie2\_index](create_bowtie2_index.md) creates a Bowtie index for the use of [bowtie2\_seq](bowtie2_seq.md) using sequences found in the stream.
+[create\_bowtie2\_index] using sequences found in the stream.
 
-Bowtie must be installed in order for [create\_bowtie2\_index](create_bowtie2_index.md) to work. Read more here:
+Bowtie must be installed in order for [create\_bowtie2\_index] to work. Read more here:
 
 http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 
@@ -47,7 +47,7 @@ You will then get the following files:
 ~/my_dir/my_index.rev.2.bt2
 ```
 
-And finally to use this new index with [bowtie\_seq2](bowtie_seq2.md), simply do:
+And finally to use this new index with [bowtie\_seq2], simply do:
 
 ```
 read_fasta -i <FASTA file(s)> | bowtie2_seq -i ~/my_dir/my_index
@@ -55,13 +55,13 @@ read_fasta -i <FASTA file(s)> | bowtie2_seq -i ~/my_dir/my_index
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[bowtie2\_seq](bowtie2_seq.md)
+[bowtie2\_seq]
 
-[bowtie\_seq](bowtie_seq.md)
+[bowtie\_seq]
 
-[create\_bowtie\_index](create_bowtie_index.md)
+[create\_bowtie\_index]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create\_bowtie2\_index](create_bowtie2_index.md) is part of the Biopieces framework.
+[create\_bowtie2\_index] is part of the Biopieces framework.
 
 http://www.biopieces.org

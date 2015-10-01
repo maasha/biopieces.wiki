@@ -1,13 +1,13 @@
-﻿#summary Create a Vmatch index from sequences in stream for use with [vmatch\_seq](vmatch_seq.md).
+﻿#summary Create a Vmatch index from sequences in stream for use with [vmatch\_seq].
 
 # Biopiece: create\_vmatch\_index
 
 ## Description
 
-[create\_vmatch\_index](create_vmatch_index.md) creates a Vmatch index using mkvtree from the Vmatch packaged
+[create\_vmatch\_index] creates a Vmatch index using mkvtree from the Vmatch packaged
 using sequences found in the stream.
 
-The Vmatch package must be installed in order for [create\_vmatch\_seq](create_vmatch_seq.md) to work.
+The Vmatch package must be installed in order for [create\_vmatch\_seq] to work.
 
 Read more here:
 
@@ -53,7 +53,7 @@ You will then get the following files:
 ~/my_vmatch_dir/my_vmatch_index.tis
 ```
 
-And finally to use this new index with [vmatch\_seq](vmatch_seq.md), simply do:
+And finally to use this new index with [vmatch\_seq], simply do:
 
 ```
 read_fasta -i <FASTA file(s)> | vmatch_seq -i ~/my_vmatch_dir/my_vmatch_index
@@ -61,9 +61,9 @@ read_fasta -i <FASTA file(s)> | vmatch_seq -i ~/my_vmatch_dir/my_vmatch_index
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[vmatch\_seq](vmatch_seq.md)
+[vmatch\_seq]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create\_vmatch\_index](create_vmatch_index.md) is part of the Biopieces framework.
+[create\_vmatch\_index] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -5,7 +5,7 @@
 
 ## How to get help?
 
-After you have carefully read the appropriate wiki pages: [FAQ](FAQ.md), HowTo, [Installation](Installation.md), and [Introduction](Introduction.md) you can ask questions at the [Biopieces Google Group](https://groups.google.com/forum/?fromgroups=#!forum/biopieces).
+After you have carefully read the appropriate wiki pages: [FAQ] you can ask questions at the [Biopieces Google Group](https://groups.google.com/forum/?fromgroups=#!forum/biopieces).
 
 Remember to state a reason for signing up to the group, since Google Groups are plagued by spam-bots.
 
@@ -37,7 +37,7 @@ Now, if you get the following error:
 ```
 sudo gem install RubyInline
 ERROR:  Error installing RubyInline:
-    ZenTest requires RubyGems version ~> 1.8. Try 'gem update --system' to update 
+    ZenTest requires RubyGems version ~> 1.8. Try 'gem update --system' to update
 ```
 
 This indicates that your version of gem is too old. This has been observed on Debian, and Ubuntu.
@@ -83,5 +83,5 @@ of required auxiliary programs [here](http://code.google.com/p/biopieces/wiki/In
 
 Now, to get rid of the warnings (and some of the errors) you need to find out what third-party
 software is missing. Locate the Biopieces that when tested results in ERROR and run that Biopiece with the `-?` switch. The **Description** section should tell what
-third-party programs are needed. So, to get e.g. [create\_blast\_index](create_blast_index.md) and [blast\_seq](blast_seq.md) to work you need to install BLAST. [patscan\_seq](patscan_seq.md), [pcr\_seq](pcr_seq.md), and [find\_adaptor](find_adaptor.md)
+third-party programs are needed. So, to get e.g. [create\_blast\_index]
 requires scan\_for\_matches which is found [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).

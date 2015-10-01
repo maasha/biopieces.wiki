@@ -4,10 +4,10 @@
 
 ## Description
 
-[format\_genome](format_genome.md) uses sequences in the stream to create genome indexes for specified tools.
+[format\_genome] uses sequences in the stream to create genome indexes for specified tools.
 The indexes are kept on disk in the genome directory `~/BP_DATA/genomes/`.
 
-The resulting directory tree of [format\_genome](format_genome.md) is:
+The resulting directory tree of [format\_genome] is:
 
 ```
 BP_DATA/+-- genomes/
@@ -75,19 +75,19 @@ perl -e 'map { $old = $_; $new = $old; $new =~ s/h_sapiens/hg18/; rename( $old, 
 
 ## Examples
 
-Formatting a genome creating a FASTA index for fast lookups with [get\_genome\_seq](get_genome_seq.md):
+Formatting a genome creating a FASTA index for fast lookups with [get\_genome\_seq]:
 
 ```
 read_2bit -i human.2bit | format_genome -g human -f fasta -x
 ```
 
-And to create a nucleotide BLAST index for use with [blast\_seq](blast_seq.md):
+And to create a nucleotide BLAST index for use with [blast\_seq]:
 
 ```
 read_fasta -i human.fna | format_genome -g human -f blast -x
 ```
 
-And to create the Vmatch index for use with [vmatch\_seq](vmatch_seq.md):
+And to create the Vmatch index for use with [vmatch\_seq]:
 
 ```
 read_2bit -i human.2bit | format_genome -g human -f vmatch -x
@@ -95,17 +95,17 @@ read_2bit -i human.2bit | format_genome -g human -f vmatch -x
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[read\_2bit](read_2bit.md)
+[read\_2bit]
 
-[list\_genomes](list_genomes.md)
+[list\_genomes]
 
-[get\_genome\_seq](get_genome_seq.md)
+[get\_genome\_seq]
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
-[vmatch\_seq](vmatch_seq.md)
+[vmatch\_seq]
 
 ## Author
 
@@ -123,6 +123,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[format\_genome](format_genome.md) is part of the Biopieces framework.
+[format\_genome] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,15 +4,15 @@
 
 ## Description
 
-[find\_barcodes](find_barcodes.md) can be used to find and remove barcodes in the stream. Barcodes are DNA tags of 6-11
+[find\_barcodes] can be used to find and remove barcodes in the stream. Barcodes are DNA tags of 6-11
 bases that are added to experiements allowing for simultaniously sequencing of multiple
 experiments, which can then be seperated after sequencing based on the barcodes.
 
 For the Roche 454 platform the barcodes are called MID tags and begin after the sequencing key
-(which is 4 nt), but [find\_barcodes](find_barcodes.md) can search from a given position (default=0). [find\_barcodes](find_barcodes.md)
+
 have build-in barcodes for the Roche Genome Sequencing MIDs (GSMID) and Rapid Library MIDs (RLMID).
 
-[find\_barcodes](find_barcodes.md) allow for up to 2 mismatches in the barcode sequence.
+[find\_barcodes] allow for up to 2 mismatches in the barcode sequence.
 
 It is possible to supply a list of names/barcodes in an external file using the `-b` switch.
 The external file should be formatted with one name/barcode per line seperated by whitespace like
@@ -78,7 +78,7 @@ atcgCTGTtCATACgtagtagtagt
 atcgCTGTtCAgACgtagtagtagt
 ```
 
-Barcodes (or MID tags) are located from position 5 and we can find these using [read\_fastq](read_fastq.md) and [find\_barcodes](find_barcodes.md) like this:
+Barcodes  like this:
 
 ```
 read_fasta -i test.fna | find_barcodes -p 4 -rg
@@ -243,9 +243,9 @@ BARCODE_MISMATCHES: 2
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[write\_fasta\_files](write_fasta_files.md)
+[write\_fasta\_files]
 
 ## Author
 
@@ -263,6 +263,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_barcodes](find_barcodes.md) is part of the Biopieces framework.
+[find\_barcodes] is part of the Biopieces framework.
 
 http://www.biopieces.org

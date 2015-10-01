@@ -2,7 +2,7 @@
 
 ## Description
 
-[complement\_seq](complement_seq.md) complements nucleotide sequences in the stream which along with [reverse\_seq](reverse_seq.md)
+[complement\_seq]
 results in reverse/complemented sequence.
 
 ## Usage
@@ -22,8 +22,8 @@ results in reverse/complemented sequence.
 
 ## Examples
 
-To reverse complement sequence first reverse the sequence with [reverse\_seq](reverse_seq.md) and then
-complement it using [complement\_seq](complement_seq.md) (or visa versa):
+To reverse complement sequence first reverse the sequence with [reverse\_seq] and then
+complement it using [complement\_seq] (or visa versa):
 
 ```
 ... | complement_seq | reverse_seq
@@ -31,7 +31,7 @@ complement it using [complement\_seq](complement_seq.md) (or visa versa):
 
 ## See also
 
-[reverse\_seq](reverse_seq.md)
+[reverse\_seq]
 
 ## Author
 
@@ -49,6 +49,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[complement\_seq](complement_seq.md) is part of the Biopieces framework.
+[complement\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

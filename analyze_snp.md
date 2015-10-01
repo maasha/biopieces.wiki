@@ -4,16 +4,16 @@
 
 ## Description
 
-[analyze\_snp](analyze_snp.md) can be used to analyze the number of Single Nucleotide Polymophisms or
+[analyze\_snp] can be used to analyze the number of Single Nucleotide Polymophisms or
 mismatches and insertions. This is done by mapping a stack of query sequences to one or
-more subject sequences using e.g. [bwa\_seq](bwa_seq.md) and subsequently analyze the alignment
+more subject sequences using e.g. [bwa\_seq] and subsequently analyze the alignment
 descriptors in the result.
 
-For more about alignment descriptors see [read\_kiss](read_kiss.md) or
+For more about alignment descriptors see [read\_kiss] or
 
 http://code.google.com/p/biopieces/wiki/KissFormat
 
-The records output from [analyze\_snp](analyze_snp.md) looks like this:
+The records output from [analyze\_snp] looks like this:
 
 ```
 SRC: C
@@ -51,13 +51,13 @@ S_POS: 1368
 
 ## Examples
 
-First we create a BWA index of a reference genome (subject sequence) using [create\_bwa\_index](create_bwa_index.md) like this:
+First we create a BWA index of a reference genome  like this:
 
 ```
 read_fasta -i genome.fna | create_bwa_index -d ~my_dir/ -i my_index -x
 ```
 
-Next we map a stack of reads (query sequences) against the reference index using [bwa\_seq](bwa_seq.md):
+Next we map a stack of reads :
 
 ```
 read_solexa -i reads.fq | bwa_seq -i ~my_dir/my_index | write_kiss -xo out.kiss
@@ -83,17 +83,17 @@ contig00001     5100    T       G       10      MISMATCH
 
 ## See also
 
-[read\_kiss](read_kiss.md)
+[read\_kiss]
 
-[write\_kiss](write_kiss.md)
+[write\_kiss]
 
-[create\_bwa\_index](create_bwa_index.md)
+[create\_bwa\_index]
 
-[bwa\_seq](bwa_seq.md)
+[bwa\_seq]
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
-[grab](grab.md)
+[grab]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_snp](analyze_snp.md) is part of the Biopieces framework.
+[analyze\_snp] is part of the Biopieces framework.
 
 http://www.biopieces.org

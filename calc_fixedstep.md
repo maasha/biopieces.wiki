@@ -4,10 +4,10 @@
 
 ## Description
 
-[calc\_fixedstep](calc_fixedstep.md) uses BED, PSL, or other entries in the data stream containing
+[calc\_fixedstep] uses BED, PSL, or other entries in the data stream containing
 chromosome coordinates to create fixedstep entries from the SCORE field. The entries can
-be output with [write\_fixedstep](write_fixedstep.md) or used for the creation of Wiggle tracks in the
-UCSC genome browser with [upload\_to\_ucsc](upload_to_ucsc.md).
+be output with [write\_fixedstep] or used for the creation of Wiggle tracks in the
+UCSC genome browser with [upload\_to\_ucsc].
 
 The fixedstep scores are calculated as the sum of the SCOREs of overlapping entries:
 
@@ -63,10 +63,10 @@ chr1   11   21
 chr1   12   22
 ```
 
-To calculate fixedstep entries first read them in with [read\_bed](read_bed.md) and then pipe them to [calc\_fixedstep](calc_fixedstep.md):
+To calculate fixedstep entries first read them in with [read\_bed]:
 
 ```
-read_bed -i test.bed | calc_fixedstep 
+read_bed -i test.bed | calc_fixedstep
 
 STEP: 1
 CHR_BEG: 10
@@ -86,7 +86,7 @@ chr1   12   22   idC   3
 ```
 
 ```
-read_bed -i test.bed | calc_fixedstep 
+read_bed -i test.bed | calc_fixedstep
 
 STEP: 1
 CHR_BEG: 10
@@ -96,19 +96,19 @@ REC_TYPE: fixed_step
 ---
 ```
 
-To output the fixedstep entries use [write\_fixedstep](write_fixedstep.md).
+To output the fixedstep entries use [write\_fixedstep].
 
-To create a Wiggle track in the UCSC genome browser use [upload\_to\_ucsc](upload_to_ucsc.md).
+To create a Wiggle track in the UCSC genome browser use [upload\_to\_ucsc].
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[read\_fixedstep](read_fixedstep.md)
+[read\_fixedstep]
 
-[write\_fixedstep](write_fixedstep.md)
+[write\_fixedstep]
 
-[upload\_to\_ucsc](upload_to_ucsc.md)
+[upload\_to\_ucsc]
 
 ## Author
 
@@ -126,6 +126,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[calc\_fixedstep](calc_fixedstep.md) is part of the Biopieces framework.
+[calc\_fixedstep] is part of the Biopieces framework.
 
 http://www.biopieces.org

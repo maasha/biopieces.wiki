@@ -1,13 +1,13 @@
-﻿#summary Create a BLAST index from sequences in stream for use with [blast\_seq](blast_seq.md).
+﻿#summary Create a BLAST index from sequences in stream for use with [blast\_seq].
 
 # Biopiece: create\_blast\_index
 
 ## Description
 
-[create\_blast\_index](create_blast_index.md) creates a BLAST index from sequences found in the stream
+[create\_blast\_index] creates a BLAST index from sequences found in the stream
 using formatdb from NCBI's BLAST. The sequence type is determined automagically.
 
-NCBI BLAST/formatdb must be installed in order for [create\_blast\_index](create_blast_index.md) to work.
+NCBI BLAST/formatdb must be installed in order for [create\_blast\_index] to work.
 
 Read more here:
 
@@ -57,7 +57,7 @@ For nucleotide sequences:
 ~/my_blast_dir/my_blast_index.nsq
 ```
 
-And finally to use this new index with [blast\_seq](blast_seq.md), simply do:
+And finally to use this new index with [blast\_seq], simply do:
 
 ```
 read_fasta -i <FASTA file(s)> | blast_seq -d ~/my_blast_dir/my_blast_index
@@ -65,13 +65,13 @@ read_fasta -i <FASTA file(s)> | blast_seq -d ~/my_blast_dir/my_blast_index
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
-[write\_blast](write_blast.md)
+[write\_blast]
 
-[read\_blast\_tab](read_blast_tab.md)
+[read\_blast\_tab]
 
 ## Author
 
@@ -89,6 +89,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create\_blast\_index](create_blast_index.md) is part of the Biopieces framework.
+[create\_blast\_index] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -21,16 +21,16 @@ In BGB the addition of new genomes and manipulation of custom tracks are done us
 
 # Features
 
-  * Simple installation of new genomes using [BGB\_upload](BGB_upload.md).
-  * Simple addition of custom tracks using [BGB\_upload](BGB_upload.md).
-  * Simple removal of custom trakc using [BGB\_delete\_track](BGB_delete_track.md).
-  * Intersection of custom tracks using [BGB\_intersect](BGB_intersect.md).
-  * All tracks can be listed with [BGB\_list](BGB_list.md).
+  * Simple installation of new genomes using [BGB\_upload].
+  * Simple addition of custom tracks using [BGB\_upload].
+  * Simple removal of custom trakc using [BGB\_delete\_track].
+  * Intersection of custom tracks using [BGB\_intersect].
+  * All tracks can be listed with [BGB\_list].
   * Simple Browser interface allowing moving, zooming, and centering.
   * Export of features as DNA sequence.
   * Searching for features using REGEXP.
   * No database. The data is located in a file tree allowing the use of UNIX filesystem permission control.
-  * Features are stored in [KISS format](KissFormat.md) or in bytearrays for wiggle type tracks.
+  * Features are stored in [KISS format] or in bytearrays for wiggle type tracks.
   * No index. Indexing data is reserved for future enhancements -> speed is OK for now.
 
 # Screenshot
@@ -82,7 +82,7 @@ read_sam -i data.sam | BGB_upload -u maasha -c Bacteria -g my_genome -a 2010-03-
 
 ## Requirements
 
-  * A working Biopieces installation (see [Installation](Installation.md)).
+  * A working Biopieces installation ).
   * An Apache2 httpd server with SSL.
 
 Edit `$BP_DIR/bp_conf/bp_httpd.conf` and change according to your system setup.

@@ -1,10 +1,10 @@
-﻿#summary Create an index from sequences in stream for use with [get\_seq](get_seq.md).
+﻿#summary Create an index from sequences in stream for use with [get\_seq].
 
 # Biopiece: create\_seq\_index
 
 ## Description
 
-[create\_seq\_index](create_seq_index.md) creates a sequence index using sequences in the stream.
+[create\_seq\_index] creates a sequence index using sequences in the stream.
 
 Identical sequence names will raise an error.
 
@@ -50,11 +50,11 @@ You will then get the following files:
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[get\_seq](get_seq.md)
+[get\_seq]
 
-[get\_genome\_seq](get_genome_seq.md)
+[get\_genome\_seq]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create\_seq\_index](create_seq_index.md) is part of the Biopieces framework.
+[create\_seq\_index] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,14 +4,14 @@
 
 ## Description
 
-[assemble\_seq\_idba](assemble_seq_idba.md) assembles sequence in the stream using IDBA-UD and outputs the contig sequences.
+[assemble\_seq\_idba] assembles sequence in the stream using IDBA-UD and outputs the contig sequences.
 
-An assembly directory must be specified, and [assemble\_seq\_idba](assemble_seq_idba.md) leaves the original assembly
+An assembly directory must be specified, and [assemble\_seq\_idba] leaves the original assembly
 files in this directory.
 
 Consult the IDBA-UD documentation for more information.
 
-IDBA-UD must be installed in order for [assemble\_seq\_idba](assemble_seq_idba.md) to work.
+IDBA-UD must be installed in order for [assemble\_seq\_idba] to work.
 
 Read more here:
 
@@ -43,10 +43,10 @@ http://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
 ## Examples
 
 In the below example illustrates a de-novo assembly of a Lactococcus lactus strain.
-The sequences are read with [read\_fastq](read_fastq.md) and subsequently trimmed with [trim\_seq](trim_seq.md) before
-being piped to [assemble\_seq\_idba](assemble_seq_idba.md). Following the assembly, the contigs are written to
-file in FASTA format with [write\_fasta](write_fasta.md) and finally the contig sequences are analyzed
-with [analyze\_assembly](analyze_assembly.md):
+The sequences are read with [read\_fastq] before
+being piped to [assemble\_seq\_idba]. Following the assembly, the contigs are written to
+file in FASTA format with [write\_fasta] and finally the contig sequences are analyzed
+with [analyze\_assembly]:
 
 ```
 read_fastq -i Lactococcus_NCDO0505.fq |
@@ -64,21 +64,21 @@ COUNT: 5308
 ---
 ```
 
-Note that verbose output from [assemble\_seq\_idba](assemble_seq_idba.md) is enabled with the `-v` switch.
+Note that verbose output from [assemble\_seq\_idba] is enabled with the `-v` switch.
 
 ## See also
 
-[read\_fastq](read_fastq.md)
+[read\_fastq]
 
-[trim\_seq](trim_seq.md)
+[trim\_seq]
 
-[write\_fasta](write_fasta.md)
+[write\_fasta]
 
-[analyze\_assembly](analyze_assembly.md)
+[analyze\_assembly]
 
-[assemble\_seq\_velvet](assemble_seq_velvet.md)
+[assemble\_seq\_velvet]
 
-[assemble\_seq\_ray](assemble_seq_ray.md)
+[assemble\_seq\_ray]
 
 ## Author
 
@@ -96,6 +96,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble\_seq\_idba](assemble_seq_idba.md) is part of the Biopieces framework.
+[assemble\_seq\_idba] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,7 +4,7 @@
 
 ## Description
 
-You can monitor the status of all Biopieces running using [biostat](biostat.md). The status will refresh every 5 seconds
+You can monitor the status of all Biopieces running using [biostat]. The status will refresh every 5 seconds
 (default).
 
 ```
@@ -51,6 +51,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[biostat](biostat.md) is part of the Biopieces framework.
+[biostat] is part of the Biopieces framework.
 
 http://www.biopieces.org

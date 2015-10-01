@@ -4,7 +4,7 @@
 
 ## Description
 
-[find\_homopolymers](find_homopolymers.md) locates the stretches of homopolymeric redidues in DNA sequences
+[find\_homopolymers] locates the stretches of homopolymeric redidues in DNA sequences
 in the stream.
 
 ```
@@ -50,7 +50,7 @@ a
 aA
 ```
 
-We read the file with [read\_fasta](read_fasta.md) and locate homopolymers with [find\_homopolymers](find_homopolymers.md):
+We read the file with [read\_fasta]:
 
 ```
 read_fasta -i test.fna | find_homopolymers
@@ -260,7 +260,7 @@ SEQ_LEN: 2
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
 ## Author
 
@@ -278,6 +278,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_homopolymers](find_homopolymers.md) is part of the Biopieces framework.
+[find\_homopolymers] is part of the Biopieces framework.
 
 http://www.biopieces.org

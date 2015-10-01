@@ -4,7 +4,7 @@
 
 ## Description
 
-[clip\_adaptor](clip_adaptor.md) clips - or removes - sequences from the end of sequences in the stream based on
+[clip\_adaptor] clips - or removes - sequences from the end of sequences in the stream based on
 `ADAPTOR_POS_RIGHT`, `ADAPTOR_POS_LEFT`, and `ADAPTOR_LEN_LEFT` keys in the sequence records.
 Quality scores are clipped as well if present.
 
@@ -41,7 +41,7 @@ ADAPTOR_PAT_RIGHT: tgctagctag
 ---
 ```
 
-When run through [clip\_adaptor](clip_adaptor.md) the following entry is the result:
+When run through [clip\_adaptor] the following entry is the result:
 
 ```
 clip_adaptor -I test.stream
@@ -61,11 +61,11 @@ ADAPTOR_PAT_RIGHT: tgctagctag
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[find\_adaptor](find_adaptor.md)
+[find\_adaptor]
 
-[trim\_seq](trim_seq.md)
+[trim\_seq]
 
 ## Author
 
@@ -83,6 +83,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[clip\_adaptor](clip_adaptor.md) is part of the Biopieces framework.
+[clip\_adaptor] is part of the Biopieces framework.
 
 http://www.biopieces.org

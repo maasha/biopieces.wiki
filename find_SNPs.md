@@ -4,9 +4,9 @@
 
 ## Description
 
-[find\_SNPs](find_SNPs.md) locates single nucleotide polymophisms (SNP) and
+[find\_SNPs] locates single nucleotide polymophisms (SNP) and
 deletion/insertion polymorphisms (DIP) in SAM type records in
-the stream. The approach used by [find\_SNPs](find_SNPs.md) is to parse the
+the stream. The approach used by [find\_SNPs] is to parse the
 `ALIGN` field and for each event emit a record like this:
 
 ```
@@ -48,10 +48,10 @@ CGCACGGGCGACATCTGGCAGGCTTCATTCACGCCTGCTATTCCCGTCAGCCTGAGCTTGCCGCGAAGCTGATGAAAGAT
 X0:i:1  X1:i:0  XM:i:XO:i:0   XG:i:0  MD:Z:97C1G0
 ```
 
-To locate SNPs in this file use [read\_sam](read_sam.md) and [find\_SNPs](find_SNPs.md) like this:
+To locate SNPs in this file use [read\_sam] like this:
 
 ```
-read_sam -i test.sam | find_SNPs 
+read_sam -i test.sam | find_SNPs
 
 REC_TYPE: SAM
 Q_ID: ID00081401
@@ -81,7 +81,7 @@ TYPE: MISMATCH
 
 ## See also
 
-[read\_sam](read_sam.md)
+[read\_sam]
 
 ## Author
 
@@ -99,6 +99,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_SNPs](find_SNPs.md) is part of the Biopieces framework.
+[find\_SNPs] is part of the Biopieces framework.
 
 http://www.biopieces.org

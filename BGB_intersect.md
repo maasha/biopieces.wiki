@@ -4,7 +4,7 @@
 
 ## Description
 
-[BGB\_intersect](BGB_intersect.md) locates overlapping or non-overlapping records from two Biopieces Genome Browser (BGB) tracks.
+[BGB\_intersect] locates overlapping or non-overlapping records from two Biopieces Genome Browser (BGB) tracks.
 
 ## Usage
 
@@ -26,9 +26,9 @@
 
 ## See also
 
-[BGB\_list](BGB_list.md)
+[BGB\_list]
 
-[BGB\_upload](BGB_upload.md)
+[BGB\_upload]
 
 ## Author
 
@@ -46,6 +46,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[BGB\_intersect](BGB_intersect.md) is part of the Biopieces framework.
+[BGB\_intersect] is part of the Biopieces framework.
 
 http://www.biopieces.org

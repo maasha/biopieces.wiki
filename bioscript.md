@@ -2,7 +2,7 @@
 
 ## Description
 
-[bioscript](bioscript.md) allows a Perl one-liner to be eval'ed. From the `Maaaha::Biopieces` module the two subroutines
+[bioscript] allows a Perl one-liner to be eval'ed. From the `Maaaha::Biopieces` module the two subroutines
 `get_record()` and `put_record()` are available which are the record parser and emitter, respectively.
 
 And also available are the two variables `$in` and `$out` that are filehandles to the stream in and out, respectively.
@@ -32,7 +32,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_to_use_complex_Biopiece_reco
 
 ## Examples
 
-The most simple [bioscript](bioscript.md) that reads all records from the stream and emits these to the stream looks like this:
+The most simple [bioscript] that reads all records from the stream and emits these to the stream looks like this:
 
 ```
 ... | bioscript -e 'while( $r = get_record( $in ) ){ put_record( $r ) }'
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[bioscript](bioscript.md) is part of the Biopieces framework.
+[bioscript] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,7 +4,7 @@
 
 ## Description
 
-[assemble\_tag\_contigs](assemble_tag_contigs.md) assembles overlapping BED type entries into tag contigs if the
+[assemble\_tag\_contigs] assembles overlapping BED type entries into tag contigs if the
 clone count (assumed to be appended to the Q\_ID field) of each entry is higher than
 the times the entry was mapped to the genome (this information is assumed to be the
 SCORE field). A tag contig score is calculated as the highest density of overlapping
@@ -61,9 +61,9 @@ chr1   149524797   149524853   ID_982 593   +
 chr1   149524798   149524854   ID_982 593   +
 ```
 
-We can read in these entries with [read\_bed](read_bed.md) and then assembles these to
-tag contigs with [assemble\_tag\_contigs](assemble_tag_contigs.md) and output the tag contigs in
-BED format with [write\_bed](write_bed.md):
+We can read in these entries with [read\_bed] and then assembles these to
+tag contigs with [assemble\_tag\_contigs] and output the tag contigs in
+BED format with [write\_bed]:
 
 ```
 read_bed -i test.bed | assemble_tag_contigs | write_bed -x
@@ -75,9 +75,9 @@ chr1   173041573   173041617   TC00000002   14    +
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[write\_bed](write_bed.md)
+[write\_bed]
 
 ## Author
 
@@ -95,6 +95,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble\_tag\_contigs](assemble_tag_contigs.md) is part of the Biopieces framework.
+[assemble\_tag\_contigs] is part of the Biopieces framework.
 
 http://www.biopieces.org

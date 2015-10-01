@@ -4,7 +4,7 @@
 
 ## Description
 
-If you want to find adaptor sequences in sequences in the stream you can use [find\_adaptor](find_adaptor.md). Adaptors are
+If you want to find adaptor sequences in sequences in the stream you can use [find\_adaptor]. Adaptors are
 located by scanning each sequence from left to right allowing for ambiguity codes as well as mismatches,
 insertions, and deletions.
 
@@ -45,7 +45,7 @@ ADAPTOR_PAT_RIGHT: TCG
 ---
 ```
 
-Once adaptors are locted with [find\_adaptor](find_adaptor.md) use [clip\_adaptor](clip_adaptor.md) to remove adaptor sequence.
+Once adaptors are locted with [find\_adaptor] to remove adaptor sequence.
 
 ## Usage
 
@@ -115,7 +115,7 @@ adaptors to check if they are found at the expected positions:
 ```
 read_sff -i test.sff |
 find_adaptor -L 1 -f CGTATCGCCTCCCTCGCGCCATCAG -R CTATGCGCCTTGCCAGCCGCCAG |
-plot_distribution -k ADAPTOR_POS_LEFT -o /dev/tty | 
+plot_distribution -k ADAPTOR_POS_LEFT -o /dev/tty |
 plot_distribution -k ADAPTOR_POS_RIGHT -x
 ```
 
@@ -131,11 +131,11 @@ plot_distribution -k ADAPTOR_LEN_RIGTH -x
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[read\_sff](read_sff.md)
+[read\_sff]
 
-[clip\_adaptor](clip_adaptor.md)
+[clip\_adaptor]
 
 ## Author
 
@@ -153,6 +153,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_adaptor](find_adaptor.md) is part of the Biopieces framework.
+[find\_adaptor] is part of the Biopieces framework.
 
 http://www.biopieces.org

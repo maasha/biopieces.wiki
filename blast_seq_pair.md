@@ -4,14 +4,14 @@
 
 ## Description
 
-[blast\_seq\_pair](blast_seq_pair.md) uses NCBI's _bl2seq_ to BLAST the pairs of sequences found in the stream
+[blast\_seq\_pair] uses NCBI's _bl2seq_ to BLAST the pairs of sequences found in the stream
 against each other. The sequence type of the sequences is guessed automagically, but can
 be specified using the `-p` switch (only necessary for _tblastx_).
 
 Note that for _blastx_ the first sequence should be nucleotide, and for _tblastn_ the second
 sequence nucleotide.
 
-[blast\_seq\_pair](blast_seq_pair.md) emit records like the below example:
+[blast\_seq\_pair] emit records like the below example:
 
 ```
 REC_TYPE: BLAST
@@ -67,7 +67,7 @@ CAGCACTAGCATCGACGACAGCACGCATAC
 CAGCgggAGCATCGACGACAGCACGCA
 ```
 
-In order to BLAST these against each other use [blast\_seq\_pair](blast_seq_pair.md):
+In order to BLAST these against each other use [blast\_seq\_pair]:
 
 ```
 read_fasta -i test.fna | blast_seq_pair         
@@ -99,15 +99,15 @@ STRAND: +
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[create\_blast\_index](create_blast_index.md)
+[create\_blast\_index]
 
-[blast\_seq](blast_seq.md)
+[blast\_seq]
 
-[write\_blast](write_blast.md)
+[write\_blast]
 
-[read\_blast\_tab](read_blast_tab.md)
+[read\_blast\_tab]
 
 ## Author
 
@@ -125,6 +125,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[blast\_seq\_pair](blast_seq_pair.md) is part of the Biopieces framework.
+[blast\_seq\_pair] is part of the Biopieces framework.
 
 http://www.biopieces.org

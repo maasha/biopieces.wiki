@@ -4,7 +4,7 @@
 
 ## Description
 
-[analyze\_vals](analyze_vals.md) analyzes all records in the stream and outputs a single record in the form:
+[analyze\_vals] analyzes all records in the stream and outputs a single record in the form:
 
 ```
 KEY: SCORES
@@ -17,7 +17,7 @@ MEAN: 50.0
 ---
 ```
 
-[analyze\_vals](analyze_vals.md) works great with [write\_tab](write_tab.md) in pretty print mode.
+[analyze\_vals] in pretty print mode.
 
 ## Usage
 
@@ -48,8 +48,8 @@ Dog     45
 Mouse   6
 ```
 
-To analyze the values of all columns, read in the table with [read\_tab](read_tab.md) and then pipe
-to [analyze\_vals](analyze_vals.md) and then to [write\_tab](write_tab.md):
+To analyze the values of all columns, read in the table with [read\_tab] and then pipe
+to [analyze\_vals]:
 
 ```
 read_tab -i test.tab | analyze_vals -x | write_tab -cpx
@@ -62,7 +62,7 @@ read_tab -i test.tab | analyze_vals -x | write_tab -cpx
 +-----+------------+-------+-----+-----+-----+------+
 ```
 
-To save the output of [analyze\_vals](analyze_vals.md) in a file use the `-o` switch. This allows further analysis of records in
+To save the output of [analyze\_vals] in a file use the `-o` switch. This allows further analysis of records in
 the stream if you also omit the `-x` switch:
 
 ```
@@ -77,7 +77,7 @@ read_tab -i test.tab | analyze_vals -o analysis.txt | write_tab -cpx
 +-------+-----+
 ```
 
-And the output of `analysis.txt` is a list of Biopiece records that can be read and pretty printed with [write\_tab](write_tab.md):
+And the output of `analysis.txt` is a list of Biopiece records that can be read and pretty printed with [write\_tab]:
 
 ```
 write_tab -I analysis.txt -cpx
@@ -117,19 +117,19 @@ read_tab -i test.tab | analyze_vals -K V0 -x | write_tab -cpx
 
 ## See also
 
-[read\_tab](read_tab.md)
+[read\_tab]
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
-[sum\_vals](sum_vals.md)
+[sum\_vals]
 
-[min\_vals](min_vals.md)
+[min\_vals]
 
-[max\_vals](max_vals.md)
+[max\_vals]
 
-[mean\_vals](mean_vals.md)
+[mean\_vals]
 
-[length\_vals](length_vals.md)
+[length\_vals]
 
 ## Author
 
@@ -147,6 +147,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_vals](analyze_vals.md) is part of the Biopieces framework.
+[analyze\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,7 +2,7 @@
 
 ## Description
 
-[analyze\_tags](analyze_tags.md) creates a sequence tag length and clone count distribution.
+[analyze\_tags] creates a sequence tag length and clone count distribution.
 The distribution consists of three columns or record keys:
 
   * TAG\_LEN
@@ -56,8 +56,8 @@ TCACTGGGCTTTGTTTATCTCA
 TATCACAGCCAGCTTTGATGAGCT
 ```
 
-To read the sequences use [read\_fasta](read_fasta.md) and analyze by piping through [analyze\_tags](analyze_tags.md) and
-write the output with [write\_tab](write_tab.md):
+To read the sequences use [read\_fasta] and
+write the output with [write\_tab]:
 
 ```
 read_fasta -i test.fna | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONES
@@ -86,8 +86,8 @@ chr2L   8594716 8594743 GPL6817_GSM286603_19_2  145     +
 chr2L   16160570        16160597        GPL6817_GSM286603_19_2  145     +
 ```
 
-To read the BED entries use [read\_bed](read_bed.md) and analyze by piping through [analyze\_tags](analyze_tags.md) and
-write the output with [write\_tab](write_tab.md);
+To read the BED entries use [read\_bed] and
+write the output with [write\_tab];
 
 ```
 read_bed -i test.bed | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONES
@@ -102,11 +102,11 @@ read_bed -i test.bed | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONE
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
 ## Author
 
@@ -124,6 +124,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_tags](analyze_tags.md) is part of the Biopieces framework.
+[analyze\_tags] is part of the Biopieces framework.
 
 http://www.biopieces.org

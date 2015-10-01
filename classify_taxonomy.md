@@ -4,15 +4,15 @@
 
 ## Description
 
-Warning: [classify\_taxonomy](classify_taxonomy.md) is under active development and testing.
+Warning: [classify\_taxonomy] is under active development and testing.
 
-[classify\_taxonomy](classify_taxonomy.md) parses taxonomy string from the Q\_ID of records in the stream. For each Q\_ID a taxonomy tree
+[classify\_taxonomy] parses taxonomy string from the Q\_ID of records in the stream. For each Q\_ID a taxonomy tree
 is created with nodes for each level (kingdom, phylum, class, etc) containing the taxonomic information at each
 node as well as the count and mean identity score. Using the `-l` switch will trim the taxonomic trees so that
 the lowest common ancester is output. Using the `-s` switch will add to the size the include cluster
 size from the Q\_ID where this may be suffixed with `_<cluster count>`.
 
-[classify\_taxonomy](classify_taxonomy.md) only works on headers of the GreenGenes format where the sequence name contains a
+[classify\_taxonomy] only works on headers of the GreenGenes format where the sequence name contains a
 taxonomy string of the format:
 
 ```
@@ -68,9 +68,9 @@ write_tab -ck COUNT,SCORE,LEVEL,NAME -o result.tab -x
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[findsim\_seq](findsim_seq.md)
+[findsim\_seq]
 
 ## Author
 
@@ -88,6 +88,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[classify\_taxonomy](classify_taxonomy.md) is part of the Biopieces framework.
+[classify\_taxonomy] is part of the Biopieces framework.
 
 http://www.biopieces.org

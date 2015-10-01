@@ -22,8 +22,8 @@ software to be able to read the table.
 
 ## Examples
 
-To flip a table in a file, first read in the table with [read\_tab](read_tab.md), then flip with [flip\_tab](flip_tab.md),
-and finally write it again using [write\_tab](write_tab.md):
+To flip a table in a file, first read in the table with [read\_tab],
+and finally write it again using [write\_tab]:
 
 ```
 read_tab -i test.tab | flip_tab | write_tab -o flipped.tab -x
@@ -31,9 +31,9 @@ read_tab -i test.tab | flip_tab | write_tab -o flipped.tab -x
 
 ## See also
 
-[read\_tab](read_tab.md)
+[read\_tab]
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
 ## Author
 
@@ -51,6 +51,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[flip\_tab](flip_tab.md) is part of the Biopieces framework.
+[flip\_tab] is part of the Biopieces framework.
 
 http://www.biopieces.org

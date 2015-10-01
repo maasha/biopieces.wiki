@@ -4,7 +4,7 @@
 
 ## Description
 
-[bin\_vals](bin_vals.md) bins values to a specified key from records in the stream into bins of a specified bin size. A
+[bin\_vals] bins values to a specified key from records in the stream into bins of a specified bin size. A
 record key suffixed with `_BIN` and the binned value is added to each record.
 
 The bins are calculated like this:
@@ -47,7 +47,7 @@ Consider the following values in the file `test.tab`:
 10
 ```
 
-We can read in these values using [read\_tab](read_tab.md) and then bin the values with [bin\_vals](bin_vals.md) like this:
+We can read in these values using [read\_tab] like this:
 
 ```
 V0: 1
@@ -85,7 +85,7 @@ V0_BIN: 10
 
 ## See also
 
-[read\_tab](read_tab.md)
+[read\_tab]
 
 ## Author
 
@@ -103,6 +103,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[bin\_vals](bin_vals.md) is part of the Biopieces framework.
+[bin\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

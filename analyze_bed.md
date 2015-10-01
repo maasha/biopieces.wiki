@@ -2,8 +2,8 @@
 
 ## Description
 
-[analyze\_bed](analyze_bed.md) analyzes all BED entries in the stream and add the follow keys to
-each record which is practical for filtering BED records using [grab](grab.md).
+[analyze\_bed] analyzes all BED entries in the stream and add the follow keys to
+each record which is practical for filtering BED records using [grab].
 
   * EXONS - The number of exons in the current record.
   * EXON\_LEN\_0 - The length of the first exon in the current record.
@@ -19,7 +19,7 @@ each record which is practical for filtering BED records using [grab](grab.md).
   * INTRON\_MIN\_LEN - The minimum intron length in the stream.
   * INTRON\_MEAN\_LEN - The mean intron length in the stream._
 
-See [read\_bed](read_bed.md) for more information about BED records.
+See [read\_bed] for more information about BED records.
 
 ## Usage
 
@@ -48,7 +48,7 @@ chr4    57489   57808   AA142091        0       -       57489   57808   0       
 chr4    59352   59778   AA695812        0       -       59352   59778   0       1       426,    0,
 ```
 
-To analyze these entries read the BED file with [read\_bed](read_bed.md) and pipe the stream through [analyze\_bed](analyze_bed.md):
+To analyze these entries read the BED file with [read\_bed]:
 
 ```
 read_bed -i test.bed | analyze_bed
@@ -184,11 +184,11 @@ EXON_LEN_0: 426
 
 ## See also
 
-[read\_bed](read_bed.md)
+[read\_bed]
 
-[grab](grab.md)
+[grab]
 
-[write\_bed](write_bed.md)
+[write\_bed]
 
 ## Author
 
@@ -206,6 +206,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_bed](analyze_bed.md) is part of the Biopieces framework.
+[analyze\_bed] is part of the Biopieces framework.
 
 http://www.biopieces.org

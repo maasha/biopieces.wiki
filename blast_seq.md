@@ -4,15 +4,15 @@
 
 ## Description
 
-[blast\_seq](blast_seq.md) uses NCBI's BLAST to BLAST all sequences in the stream against a
-specified database created either with [create\_blast\_index](create_blast_index.md) or [format\_genome](format_genome.md).
+[blast\_seq] uses NCBI's BLAST to BLAST all sequences in the stream against a
+specified database created either with [create\_blast\_index].
 The sequence type of the query sequence is guessed automagically and the
 sequences type of the BLAST database is determined based on the suffix
 (`.n*` equals nucleotide while `.p*` equals protein). Based on the query
 sequence type and the index sequence type the BLAST program is guessed, but can
 be overridden using the `-p` switch (only necessary for tblastx).
 
-[blast\_seq](blast_seq.md) emit records like the below example:
+[blast\_seq] emit records like the below example:
 
 ```
 STRAND: -
@@ -32,7 +32,7 @@ S_END: 37239
 ---
 ```
 
-NCBI BLAST/formatdb must be installed in order for [blast\_seq](blast_seq.md) to work.
+NCBI BLAST/formatdb must be installed in order for [blast\_seq] to work.
 
 Read more here:
 
@@ -62,7 +62,7 @@ or
 [-G           | --no_gaps]                 #  Disable gapped BLAST.
 [-E <uint>    | --extend_threshold=<uint>] #  Threshold for extending hits             -  Default=0
 [-W <uint>    | --word_size=<uint>]        #  Use words of the specified size          -  Default=0
-[-s           | --single_hit]              #  Single-hit mode (vs. multiple-hit mode) 
+[-s           | --single_hit]              #  Single-hit mode (vs. multiple-hit mode)
 [-I <file!>   | --stream_in=<file!>]       #  Read input from stream file              -  Default=STDIN
 [-O <file>    | --stream_out=<file>]       #  Write output to stream file              -  Default=STDOUT
 [-v           | --verbose]                 #  Verbose output.
@@ -71,33 +71,33 @@ or
 ## Examples
 
 To BLAST sequence in a FASTA file against a BLAST index previously created
-with [create\_blast\_index](create_blast_index.md), do:
+with [create\_blast\_index], do:
 
 ```
 read_fasta -i <FASTA file(s)> | blast_seq -d ~/my_blast_dir/my_blast_index
 ```
 
-To BLAST sequences against a genome previously formatted with [format\_genome](format_genome.md), do:
+To BLAST sequences against a genome previously formatted with [format\_genome], do:
 
 ```
 read_fasta -i <FASTA file(s)> | blast_seq -g <genome>
 ```
 
-To list avalible genomes use [list\_genomes](list_genomes.md).
+To list avalible genomes use [list\_genomes].
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[create\_blast\_index](create_blast_index.md)
+[create\_blast\_index]
 
-[format\_genome](format_genome.md)
+[format\_genome]
 
-[list\_genomes](list_genomes.md)
+[list\_genomes]
 
-[write\_blast](write_blast.md)
+[write\_blast]
 
-[read\_blast\_tab](read_blast_tab.md)
+[read\_blast\_tab]
 
 ## Author
 
@@ -115,6 +115,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[blast\_seq](blast_seq.md) is part of the Biopieces framework.
+[blast\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

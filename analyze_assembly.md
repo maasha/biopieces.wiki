@@ -4,7 +4,7 @@
 
 ## Description
 
-[analyze\_assembly](analyze_assembly.md) can be used to analyze a sequence assembly given as contig sequences in the
+[analyze\_assembly] can be used to analyze a sequence assembly given as contig sequences in the
 stream and output some basic stats:
 
 ```
@@ -71,10 +71,10 @@ ATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ATGCACATTGATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ```
 
-To find the N50 read in the sequences with [read\_fasta](read_fasta.md) and then pipe to [analyze\_assembly](analyze_assembly.md):
+To find the N50 read in the sequences with [read\_fasta]:
 
 ```
-read_fasta -i test.fna | analyze_assembly 
+read_fasta -i test.fna | analyze_assembly
 
 SEQ_NAME: test1
 SEQ: ATGCACATTG
@@ -127,13 +127,13 @@ read_fasta -i test.fna | analyze_assembly -o stats.txt -x
 
 ## See also
 
-[mean\_vals](mean_vals.md)
+[mean\_vals]
 
-[median\_vals](median_vals.md)
+[median\_vals]
 
-[analyze\_vals](analyze_vals.md)
+[analyze\_vals]
 
-[calc\_N50](calc_N50.md)
+[calc\_N50]
 
 ## Author
 
@@ -151,6 +151,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_assembly](analyze_assembly.md) is part of the Biopieces framework.
+[analyze\_assembly] is part of the Biopieces framework.
 
 http://www.biopieces.org

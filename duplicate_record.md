@@ -4,7 +4,7 @@
 
 ## Description
 
-[duplicate\_record](duplicate_record.md) uses the value to a spliced key to duplicate the record. This is useful
+[duplicate\_record] uses the value to a spliced key to duplicate the record. This is useful
 to de-collapse sequence type records.
 
 ## Usage
@@ -37,8 +37,8 @@ ATCATTRARCCRCA
 ```
 
 If the value following the `_` in the sequence name represents the number of times this
-sequences was found, and we want to expand these we can achieve this using [split\_vals](split_vals.md)
-and [duplicate\_record](duplicate_record.md) like this:
+sequences was found, and we want to expand these we can achieve this using [split\_vals]
+and [duplicate\_record] like this:
 
 ```
 read_fasta -i test.fna | split_vals -k SEQ_NAME -K SEQ_NAME,COUNT | duplicate_record -k COUNT
@@ -77,9 +77,9 @@ COUNT: 3
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[split\_vals](split_vals.md)
+[split\_vals]
 
 ## Author
 
@@ -97,6 +97,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[duplicate\_record](duplicate_record.md) is part of the Biopieces framework.
+[duplicate\_record] is part of the Biopieces framework.
 
 http://www.biopieces.org

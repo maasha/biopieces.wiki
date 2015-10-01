@@ -2,9 +2,9 @@
 
 ## Description
 
-Given a comma seperated list of keys [count\_vals](count_vals.md) for each of these keys counts the
+Given a comma seperated list of keys [count\_vals] for each of these keys counts the
 number of identical values. Since the count basically is dependant on one hash per key,
-[count\_vals](count_vals.md) have the potential to blow the memory quite easily. This is countered by
+[count\_vals] have the potential to blow the memory quite easily. This is countered by
 caching the count to disk for every 5 million records, however, the disk caching may be slow.
 
 ## Usage
@@ -36,7 +36,7 @@ Dog     D2
 Mouse   M1
 ```
 
-To count the values of both columns we first read the table with [read\_tab](read_tab.md) and then pipe the result to [count\_vals](count_vals.md):
+To count the values of both columns we first read the table with [read\_tab]:
 
 ```
 read_tab -i test.tab | count_vals -k V0,V1
@@ -74,7 +74,7 @@ V0_COUNT: 1
 ```
 
 The result is that for each of the specified keys (V0 and V1) a new key with the suffix _COUNT
-is added where the value is the global count. The result is better displayed after piping through [write\_tab](write_tab.md):_
+is added where the value is the global count. The result is better displayed after piping through [write\_tab]:_
 
 ```
 read_tab -i test.tab | count_vals -k V0,V1 | write_tab -xck V0,V0_COUNT,V1,V1_COUNT
@@ -90,13 +90,13 @@ Mouse   1           M1      1
 
 ## See also
 
-[read\_tab](read_tab.md)
+[read\_tab]
 
-[write\_tab](write_tab.md)
+[write\_tab]
 
-[uniq\_vals](uniq_vals.md)
+[uniq\_vals]
 
-[grab](grab.md)
+[grab]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[count\_vals](count_vals.md) is part of the Biopieces framework.
+[count\_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

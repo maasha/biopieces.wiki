@@ -4,8 +4,8 @@
 
 ## Description
 
-[blat\_seq](blat_seq.md) uses the UCSC Genome Browser's BLAT to search all sequences in the stream for
-matches in a specified database (FASTA file) or genome formatted with [format\_genome](format_genome.md).
+[blat\_seq] uses the UCSC Genome Browser's BLAT to search all sequences in the stream for
+matches in a specified database .
 The sequence type of the query sequences is guessed automagically.
 
 Resulting records look like this:
@@ -38,7 +38,7 @@ S_END: 83789
 ---
 ```
 
-BLAT must be installed in order for [blat\_seq](blat_seq.md) to work.
+BLAT must be installed in order for [blat\_seq] to work.
 
 Read more here:
 
@@ -77,25 +77,25 @@ To BLAT sequences against a FASTA file do:
 read_fasta -i query_sequences.fna | blat_seq -d subject_sequences.fna
 ```
 
-To BLAT sequences against a genome previously formatted with [format\_genome](format_genome.md), do:
+To BLAT sequences against a genome previously formatted with [format\_genome], do:
 
 ```
 read_fasta -i query_sequences.fna | blat_seq -g <genome>
 ```
 
-Use [write\_psl](write_psl.md) to output data in BLATs native format.
+Use [write\_psl] to output data in BLATs native format.
 
-To list avalible genomes use [list\_genomes](list_genomes.md).
+To list avalible genomes use [list\_genomes].
 
 ## See also
 
-[read\_fasta](read_fasta.md)
+[read\_fasta]
 
-[format\_genome](format_genome.md)
+[format\_genome]
 
-[write\_psl](write_psl.md)
+[write\_psl]
 
-[list\_genomes](list_genomes.md)
+[list\_genomes]
 
 ## Author
 
@@ -113,6 +113,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[blat\_seq](blat_seq.md) is part of the Biopieces framework.
+[blat\_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org
