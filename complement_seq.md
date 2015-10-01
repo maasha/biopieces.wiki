@@ -2,13 +2,13 @@
 
 ## Description
 
-[complement_seq]
+[[complement_seq]]
 results in reverse/complemented sequence.
 
 ## Usage
 
 ```
-... | complement_seq [options]
+... | complement_seq [[options]]
 ```
 
 ## Options
@@ -22,8 +22,8 @@ results in reverse/complemented sequence.
 
 ## Examples
 
-To reverse complement sequence first reverse the sequence with [reverse_seq] and then
-complement it using [complement_seq] (or visa versa):
+To reverse complement sequence first reverse the sequence with [[reverse_seq]] and then
+complement it using [[complement_seq]] (or visa versa):
 
 ```
 ... | complement_seq | reverse_seq
@@ -31,7 +31,7 @@ complement it using [complement_seq] (or visa versa):
 
 ## See also
 
-[reverse_seq]
+[[reverse_seq]]
 
 ## Author
 
@@ -49,6 +49,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[complement_seq] is part of the Biopieces framework.
+[[complement_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

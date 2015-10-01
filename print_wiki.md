@@ -6,7 +6,7 @@ Biopiece usage is kept in seperate wiki files, one for each biopiece.
 The usage files are written in Google's wiki format, and are thus
 independent of programming language. So if a developer in e.g. Python
 creates a Biopiece - he just have to copy an existing wiki file and
-modify it - and then use [print_wiki] to render the usage information.
+modify it - and then use [[print_wiki]] to render the usage information.
 
 The usage files are kept in `~/biopieces/bp_usage/`.
 
@@ -17,7 +17,7 @@ http://code.google.com/p/support/wiki/WikiSyntax
 ## Usage
 
 ```
-print_usage [options] -i <wiki file>
+print_usage [[options]] -i <wiki file>
 ```
 
 ## Options
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[print_wiki] is part of the Biopieces framework.
+[[print_wiki]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -41,7 +41,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 ## Usage
 
 ```
-read_kiss [options] -i <KISS file(s)>
+read_kiss [[options]] -i <KISS file(s)>
 ```
 
 ## Options
@@ -84,7 +84,7 @@ read_kiss -i '*.kiss'
 
 ## See also
 
-[write_kiss]
+[[write_kiss]]
 
 ## Author
 
@@ -102,6 +102,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_kiss] is part of the Biopieces framework.
+[[read_kiss]] is part of the Biopieces framework.
 
 http://www.biopieces.org

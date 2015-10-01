@@ -4,10 +4,10 @@
 
 ## Description
 
-[plot_distribution] create a distribution plot of the values for a specified key from all records in the stream.
+[[plot_distribution]] create a distribution plot of the values for a specified key from all records in the stream.
 Plotting is done using GNUplot which allows for different types of output the default one being crufty ASCII graphics.
 
-GNUplot must be installed for [plot_distribution] to work. Read more here:
+GNUplot must be installed for [[plot_distribution]] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -16,7 +16,7 @@ Also, the GNUplot gem for Ruby is required - run: `gem install gnuplot`
 ## Usage
 
 ```
-... | plot_distribution -k <key> [options]
+... | plot_distribution -k <key> [[options]]
 ```
 
 ## Options
@@ -92,11 +92,11 @@ http://www.inkscape.org/
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[plot_histogram]
+[[plot_histogram]]
 
-[plot_lines]
+[[plot_lines]]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot_distribution] is part of the Biopieces framework.
+[[plot_distribution]] is part of the Biopieces framework.
 
 http://www.biopieces.org

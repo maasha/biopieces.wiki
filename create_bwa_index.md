@@ -1,19 +1,19 @@
-﻿#summary Create a BWA index from sequences in stream for use with [bwa_seq].
+﻿#summary Create a BWA index from sequences in stream for use with [[bwa_seq]].
 
 # Biopiece: create_bwa_index
 
 ## Description
 
-[create_bwa_index] creates a BWA index using ´bwa index´ on sequences found in the stream.
+[[create_bwa_index]] creates a BWA index using ´bwa index´ on sequences found in the stream.
 
-BWA must be installed in order for [create_bwa_index] to work. Read more here:
+BWA must be installed in order for [[create_bwa_index]] to work. Read more here:
 
 http://maq.sourceforge.net/bwa-man.shtml
 
 ## Usage
 
 ```
-... | create_bwa_index [options]
+... | create_bwa_index [[options]]
 ```
 
 ## Options
@@ -48,7 +48,7 @@ You will then get the following files:
 ~/my_dir/my_index.sa
 ```
 
-And finally to use this new index with [bwa_seq], simply do:
+And finally to use this new index with [[bwa_seq]], simply do:
 
 ```
 read_fasta -i <FASTA file(s)> | bwa_seq -i ~/my_dir/my_index
@@ -56,9 +56,9 @@ read_fasta -i <FASTA file(s)> | bwa_seq -i ~/my_dir/my_index
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[bwa_seq]
+[[bwa_seq]]
 
 ## Author
 
@@ -76,6 +76,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create_bwa_index] is part of the Biopieces framework.
+[[create_bwa_index]] is part of the Biopieces framework.
 
 http://www.biopieces.org

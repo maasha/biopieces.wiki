@@ -4,7 +4,7 @@
 
 ## Description
 
-[write_gff] write features from the data stream in GFF format (Generic Feature Format ver 3).
+[[write_gff]] write features from the data stream in GFF format (Generic Feature Format ver 3).
 
 Biopiece records containing the 9 keys required in the GFF format will be output:
 
@@ -42,7 +42,7 @@ http://www.sequenceontology.org/resources/gff3.html
 ## Usage
 
 ```
-... | write_gff [options]
+... | write_gff [[options]]
 ```
 
 ## Options
@@ -61,7 +61,7 @@ http://www.sequenceontology.org/resources/gff3.html
 
 ## See also
 
-[read_gff]
+[[read_gff]]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_gff] is part of the Biopieces framework.
+[[write_gff]] is part of the Biopieces framework.
 
 http://www.biopieces.org

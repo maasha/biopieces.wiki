@@ -4,13 +4,13 @@
 
 ## Description
 
-[BGB_list] lists Biopieces Genome Browser (BGB) tracks in a local installation of
+[[BGB_list]] lists Biopieces Genome Browser (BGB) tracks in a local installation of
 the BGB for a given user.
 
 ## Usage
 
 ```
-... | BGB_list <-u user> [options]
+... | BGB_list <-u user> [[options]]
 ```
 
 ## Options
@@ -38,11 +38,11 @@ USER: maasha
 
 ## See also
 
-[BGB_upload]
+[[BGB_upload]]
 
-[BGB_intersect]
+[[BGB_intersect]]
 
-[BGB_read_track]
+[[BGB_read_track]]
 
 ## Author
 
@@ -60,6 +60,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[BGB_list] is part of the Biopieces framework.
+[[BGB_list]] is part of the Biopieces framework.
 
 http://www.biopieces.org

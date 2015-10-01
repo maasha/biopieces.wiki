@@ -2,12 +2,12 @@
 
 ## Description
 
-[upppercase_seq] changes all lowercase letter in sequences to uppercase letters.
+[[upppercase_seq]] changes all lowercase letter in sequences to uppercase letters.
 
 ## Usage
 
 ```
-... | uppercase_seq [options]
+... | uppercase_seq [[options]]
 ```
 
 ## Options
@@ -28,7 +28,7 @@ Consider the following sequence entry in FASTA format in the file `test.fna`:
 ACGACGCATNNNNNNactgatcga
 ```
 
-To read in this sequence use [read_fasta] to uppercase all letters:
+To read in this sequence use [[read_fasta]] to uppercase all letters:
 
 ```
 read_fasta -i test.fna | uppercase_seq 
@@ -41,15 +41,15 @@ SEQ_LEN: 24
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[lowercase_seq]
+[[lowercase_seq]]
 
-[swapcase_seq]
+[[swapcase_seq]]
 
-[transliterate_seq]
+[[transliterate_seq]]
 
-[transliterate_vals]
+[[transliterate_vals]]
 
 ## Author
 
@@ -67,6 +67,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[uppercase_seq] is part of the Biopieces framework.
+[[uppercase_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

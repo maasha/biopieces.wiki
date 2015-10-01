@@ -4,7 +4,7 @@
 
 ## Description
 
-EMBL files can be indexes with [embl_index] that for each EMBL entry
+EMBL files can be indexes with [[embl_index]] that for each EMBL entry
 output Biopiece records with the entry ID, file OFFSET position and LEN or
 the EMBL entry as well as the full file path:
 
@@ -16,7 +16,7 @@ LEN: 6647452
 ---
 ```
 
-This can be used with [write_mysql] to create a database for fast lookups
+This can be used with [[write_mysql]] to create a database for fast lookups
 of EMBL entries.
 
 Note that EMBL files cannot be gzipped because gzipped files does not allow
@@ -25,7 +25,7 @@ random access.
 ## Usage
 
 ```
-embl_index [options] -i <EMBL file(s)>
+embl_index [[options]] -i <EMBL file(s)>
 ```
 
 ## Options
@@ -58,9 +58,9 @@ embl_index -i rel_ann_pro_01_r100.dat | write_mysql -d EMBL -r Release_100 -x
 
 ## See also
 
-[read_embl]
+[[read_embl]]
 
-[write_mysql]
+[[write_mysql]]
 
 ## Author
 
@@ -78,6 +78,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[embl_index] is part of the Biopieces framework.
+[[embl_index]] is part of the Biopieces framework.
 
 http://www.biopieces.org

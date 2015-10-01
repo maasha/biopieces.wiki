@@ -9,7 +9,7 @@ http://code.google.com/p/biopieces/w/list
 ## Usage
 
 ```
-list_biopieces [options]
+list_biopieces [[options]]
 ```
 
 ## Options
@@ -39,6 +39,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[list_biopieces] is part of the Biopieces framework.
+[[list_biopieces]] is part of the Biopieces framework.
 
 http://www.biopieces.org

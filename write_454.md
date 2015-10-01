@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-... | write_454 [options] -o <FASTA file> -q <QUAL file>
+... | write_454 [[options]] -o <FASTA file> -q <QUAL file>
 ```
 
 ## Options
@@ -58,7 +58,7 @@ cat test.qual
 
 [read_454]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 

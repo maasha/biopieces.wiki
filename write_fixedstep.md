@@ -4,7 +4,7 @@
 
 ## Description
 
-[write_fixedstep] outputs fixedStep format, which is one of three
+[[write_fixedstep]] outputs fixedStep format, which is one of three
 formats of the wiggle type in the UCSC Genome Browser. The format consists of
 entries like this:
 
@@ -44,7 +44,7 @@ http://genome.ucsc.edu/goldenPath/help/wiggle.html
 ## Usage
 
 ```
-... | write_fixedstep [options]
+... | write_fixedstep [[options]]
 ```
 
 ## Options
@@ -75,7 +75,7 @@ Or using speficied values:
 
 ## See also
 
-[read_fixedstep]
+[[read_fixedstep]]
 
 ## Author
 
@@ -93,6 +93,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_fixedstep] is part of the Biopieces framework.
+[[write_fixedstep]] is part of the Biopieces framework.
 
 http://www.biopieces.org

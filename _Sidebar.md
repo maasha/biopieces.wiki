@@ -1,5 +1,5 @@
 ### Featured
-* [[FAQ]]
-* [[HowTo]]
-* [[Installation]]
-* [[Introduction]]
+* [[[FAQ]]]
+* [[[HowTo]]]
+* [[[Installation]]]
+* [[[Introduction]]]

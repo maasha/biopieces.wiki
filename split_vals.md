@@ -2,14 +2,14 @@
 
 ## Description
 
-[split_vals] splits the value of a given key into multiple values that are added to the
+[[split_vals]] splits the value of a given key into multiple values that are added to the
 record. The keys used for the values are per default based on the given key with an added
 index, but using the `-K` switch allows specifying a list of keys to use instead.
 
 ## Usage
 
 ```
-... | split_vals [options]
+... | split_vals [[options]]
 ```
 
 ## Options
@@ -35,7 +35,7 @@ SEQ_NAME: test_chr4_24477_24515_+
 ---
 ```
 
-To split the SEQ_NAME into multiple key/value pairs use [split_vals] like this:
+To split the SEQ_NAME into multiple key/value pairs use [[split_vals]] like this:
 
 ```
 ... | split_vals -k SEQ_NAME
@@ -86,7 +86,7 @@ STRAND: +
 
 ## See also
 
-[merge_vals]
+[[merge_vals]]
 
 ## Author
 
@@ -104,6 +104,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split_vals] is part of the Biopieces framework.
+[[split_vals]] is part of the Biopieces framework.
 
 http://www.biopieces.org

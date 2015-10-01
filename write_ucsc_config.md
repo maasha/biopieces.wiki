@@ -2,7 +2,7 @@
 
 ## Description
 
-[write_ucsc_config] writes track configuration records in the UCSC Genome Browser
+[[write_ucsc_config]] writes track configuration records in the UCSC Genome Browser
 track configuration format. The resulting entries will look like this:
 
 ```
@@ -24,7 +24,7 @@ http://genome.ucsc.edu/goldenPath/help/customTrack.html
 ## Usage
 
 ```
-... | write_ucsc_config [options]
+... | write_ucsc_config [[options]]
 ```
 
 ## Options
@@ -49,11 +49,11 @@ Writing entries to file 'test.ra'.
 
 ## See also
 
-[read_ucsc_config]
+[[read_ucsc_config]]
 
-[remove_ucsc_track]
+[[remove_ucsc_track]]
 
-[upload_to_ucsc]
+[[upload_to_ucsc]]
 
 ## Author
 
@@ -71,6 +71,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_ucsc_config] is part of the Biopieces framework.
+[[write_ucsc_config]] is part of the Biopieces framework.
 
 http://www.biopieces.org

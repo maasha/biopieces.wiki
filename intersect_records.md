@@ -4,7 +4,7 @@
 
 ## Description
 
-[intersect_records] intersect records in the stream based on overlapping intervals. Intersection is done by
+[[intersect_records]] intersect records in the stream based on overlapping intervals. Intersection is done by
 splitting the stream and intersect all records with a specific key with all records without a specific key.
 Intersection are done by locating overlapping intervals of S_BEG and S_END positions with the same S_ID and optionally
 the same STRAND. If a overlap is found the record without the specific key is emitted to the stream, unless the `--inverse`
@@ -13,7 +13,7 @@ switch is set which results in non-intersecting records being emitted.
 ## Usage
 
 ```
-... | intersect_records <-k key> [options]
+... | intersect_records <-k key> [[options]]
 ```
 
 ## Options
@@ -47,7 +47,7 @@ ID000001        600     700     -
 ```
 
 In order to intersect `foo.tab` with `bar.tab` so that records from `bar.tab` are emitted if they intersect
-with records in `foo.tab` we use [read_tab] like this:
+with records in `foo.tab` we use [[read_tab]] like this:
 
 ```
 read_tab -i foo.tab | add_ident -k INTERSECT | read_tab -i bar.tab | intersect_records -k INTERSECT
@@ -90,9 +90,9 @@ S_END: 700
 
 ## See also
 
-[read_tab]
+[[read_tab]]
 
-[add_ident]
+[[add_ident]]
 
 ## Author
 
@@ -110,6 +110,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[intersect_records] is part of the Biopieces framework.
+[[intersect_records]] is part of the Biopieces framework.
 
 http://www.biopieces.org

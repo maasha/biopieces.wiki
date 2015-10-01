@@ -9,7 +9,7 @@ soft-masked sequence to hard-masked.
 ## Usage
 
 ```
-... | transliterate_seq [options]
+... | transliterate_seq [[options]]
 ```
 
 ## Options
@@ -52,9 +52,9 @@ transliterate_seq -s nN -d
 
 ## See also
 
-[transliterate_vals]
+[[transliterate_vals]]
 
-[uppercase_seq]
+[[uppercase_seq]]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[transliterate_seq] is part of the Biopieces framework.
+[[transliterate_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

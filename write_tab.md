@@ -2,13 +2,13 @@
 
 ## Description
 
-Outputting the data stream as a table can be done with [write_tab]
+Outputting the data stream as a table can be done with [[write_tab]]
 which will write generate one row per record with the values as columns.
 
 ## Usage
 
 ```
-... | write_tab [options]
+... | write_tab [[options]]
 ```
 
 ## Options
@@ -99,7 +99,7 @@ GACTG	234
 AAATGCA	2342
 ```
 
-Keys from e.g. [read_tab] V0, V1, V2 ... Vn, is automagically sorted numerically.
+Keys from e.g. [[read_tab]] V0, V1, V2 ... Vn, is automagically sorted numerically.
 
 Alternatively, if you have some keys that you don't want in the tabular output,
 use the `-K` switch. So to print all keys except SEQ and SEQ_TYPE do:
@@ -131,9 +131,9 @@ if you want commified numbers.
 
 ## See also
 
-[read_tab]
+[[read_tab]]
 
-[grab]
+[[grab]]
 
 ## Author
 
@@ -151,6 +151,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_tab] is part of the Biopieces framework.
+[[write_tab]] is part of the Biopieces framework.
 
 http://www.biopieces.org

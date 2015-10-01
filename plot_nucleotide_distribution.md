@@ -4,13 +4,13 @@
 
 ## Description
 
-[plot_nucleotide_distribution] creates a nucleotide distribution plot per sequence position of sequences in the stream.
+[[plot_nucleotide_distribution]] creates a nucleotide distribution plot per sequence position of sequences in the stream.
 Plotting is done using GNUplot which allows for different types of output the default one being crufty ASCII graphics.
 
 If plotting distributions from sequences of variable length you can use the `-c` swith to co-plot the relative
 count at each base position. This allow you to explain areas with a scewed distribution.
 
-GNUplot must be installed for [plot_nucleotide_distribution] to work. Read more here:
+GNUplot must be installed for [[plot_nucleotide_distribution]] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -19,7 +19,7 @@ Also, the GNUplot gem for Ruby is required - run: `gem install gnuplot`
 ## Usage
 
 ```
-... | plot_nucleotide_distribution [options]
+... | plot_nucleotide_distribution [[options]]
 ```
 
 ## Options
@@ -69,11 +69,11 @@ http://www.inkscape.org/
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[plot_distribution]
+[[plot_distribution]]
 
-[plot_lines]
+[[plot_lines]]
 
 ## Author
 
@@ -91,6 +91,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot_nucleotide_distribution] is part of the Biopieces framework.
+[[plot_nucleotide_distribution]] is part of the Biopieces framework.
 
 http://www.biopieces.org

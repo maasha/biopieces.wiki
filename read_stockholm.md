@@ -2,7 +2,7 @@
 
 ## Description
 
-[read_stockholm] read in entries from Stockholm files used by Pfam and Rfam to hold
+[[read_stockholm]] read in entries from Stockholm files used by Pfam and Rfam to hold
 sequence alignments.
 
 For more about the Stockholm format:
@@ -12,7 +12,7 @@ http://en.wikipedia.org/wiki/Stockholm_format
 ## Usage
 
 ```
-read_stockholm [options] -i <Stockholm file(s)>
+read_stockholm [[options]] -i <Stockholm file(s)>
 ```
 
 ## Options
@@ -36,11 +36,11 @@ read_stockholm -i Rfam.seed -n 1
 
 ## See also
 
-[invert_align]
+[[invert_align]]
 
-[write_align]
+[[write_align]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -58,6 +58,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_stockholm] is part of the Biopieces framework.
+[[read_stockholm]] is part of the Biopieces framework.
 
 http://www.biopieces.org

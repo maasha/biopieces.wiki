@@ -4,7 +4,7 @@
 
 ## Description
 
-[read_fastq] read in sequence entries from FASTQ files. Each sequence entry consists of 4 lines:
+[[read_fastq]] read in sequence entries from FASTQ files. Each sequence entry consists of 4 lines:
 
   1. sequence name after @
   1. sequence
@@ -46,7 +46,7 @@ http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 ## Usage
 
 ```
-read_fastq [options] -i <FASTQ file(s)>
+read_fastq [[options]] -i <FASTQ file(s)>
 ```
 
 ## Options
@@ -90,9 +90,9 @@ read_fastq -i exp_A_1.fq,exp_B_1,exp_C_1 -j exp_A_2.fq,exp_B_2,exp_C_2
 
 ## See also
 
-[mask_seq]
+[[mask_seq]]
 
-[scores_to_dec]
+[[scores_to_dec]]
 
 ## Author
 
@@ -110,6 +110,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_fastq] is part of the Biopieces framework.
+[[read_fastq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

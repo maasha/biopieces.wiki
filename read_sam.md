@@ -4,7 +4,7 @@
 
 ## Description
 
-[read_sam] read in alignment entries from SAM files.
+[[read_sam]] read in alignment entries from SAM files.
 
 Currently only single end alignments can be parsed.
 
@@ -35,7 +35,7 @@ http://samtools.sourceforge.net/SAM1.pdf
 ## Usage
 
 ```
-read_sam [options] -i <SAM file(s)>
+read_sam [[options]] -i <SAM file(s)>
 ```
 
 ## Options
@@ -94,6 +94,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_sam] is part of the Biopieces framework.
+[[read_sam]] is part of the Biopieces framework.
 
 http://www.biopieces.org

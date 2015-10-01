@@ -4,7 +4,7 @@
 
 ## Description
 
-[mutate_seq] introduces mutations into sequences in the stream based on either an exact
+[[mutate_seq]] introduces mutations into sequences in the stream based on either an exact
 number of mutations, or a percentage of the sequence length. The type of sequence is
 guessed and mutations are introduced at random in such a way that no two mutations can
 occur at the same position.
@@ -12,7 +12,7 @@ occur at the same position.
 ## Usage
 
 ```
-... | mutate_seq [options]
+... | mutate_seq [[options]]
 ```
 
 ## Options
@@ -36,7 +36,7 @@ Consider the following entry in the FASTA file `test.fna`:
 ATGTGCACATTCGACTAGCA
 ```
 
-Now, we can read this sequence with [read_fasta] and specify a number
+Now, we can read this sequence with [[read_fasta]] and specify a number
 of mutations to be introduced via the `-n` switch:
 
 ```
@@ -62,9 +62,9 @@ test        ATGTGCACATTCGACTAGCA
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[write_align]
+[[write_align]]
 
 ## Author
 
@@ -82,6 +82,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[mutate_seq] is part of the Biopieces framework.
+[[mutate_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

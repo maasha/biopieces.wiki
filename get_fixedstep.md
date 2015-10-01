@@ -4,17 +4,17 @@
 
 ## Description
 
-[get_fixedstep].
+[[get_fixedstep]].
 The subsets can be obtained explicitly or from BED/PSL/BLAST entries in the stream.
 
 ## Usage
 
 ```
-get_fixedstep [options] <-i index> <-c chrom> <-b chrom begin> <-e chrom end>
+get_fixedstep [[options]] <-i index> <-c chrom> <-b chrom begin> <-e chrom end>
 
 or
 
-... | get_fixedstep [options] <-i index>
+... | get_fixedstep [[options]] <-i index>
 ```
 
 ## Options
@@ -46,7 +46,7 @@ fixedStep chrom=chrY start=6524 step=1
 0.752
 ```
 
-First, we need an index which we make with [create_fixedstep_index]:
+First, we need an index which we make with [[create_fixedstep_index]]:
 
 ```
 read_fixedstep -i test.wig | create_fixedstep_index -d my_dir -i my_index -x
@@ -95,13 +95,13 @@ CHR: chrY
 
 ## See also
 
-[read_fixedstep]
+[[read_fixedstep]]
 
-[create_fixedstep_index]
+[[create_fixedstep_index]]
 
-[write_fixedstep]
+[[write_fixedstep]]
 
-[read_bed]
+[[read_bed]]
 
 ## Author
 
@@ -119,6 +119,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get_fixedstep] is part of the Biopieces framework.
+[[get_fixedstep]] is part of the Biopieces framework.
 
 http://www.biopieces.org

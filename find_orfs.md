@@ -4,12 +4,12 @@
 
 ## Description
 
-[find_orfs] is a naive ORF finder that locates open reading frames longer than a
+[[find_orfs]] is a naive ORF finder that locates open reading frames longer than a
 specified `min_size` and shorter than a specified `max_size` using lists of given
-start and stop codons. [find_orfs] only searches the plus strand and to search the
+start and stop codons. [[find_orfs]] only searches the plus strand and to search the
 minus strand you have to reverse complement the sequence (see examples). Per default
 all ORFs are output, but using the `non_redundant` switch only output the longest ORF
-when several ORFs have the same end position. [find_orfs] output records where `S_BEG`
+when several ORFs have the same end position. [[find_orfs]] output records where `S_BEG`
 and `S_END` are the ORF position (0-based) in the original sequence:
 
 ```
@@ -26,7 +26,7 @@ NOTE: find_orfs requires SEQ_NAME
 ## Usage
 
 ```
-... | find_orfs [options]
+... | find_orfs [[options]]
 ```
 
 ## Options
@@ -45,7 +45,7 @@ NOTE: find_orfs requires SEQ_NAME
 
 ## Examples
 
-To find all ORFs on the plus strand use [read_fasta] like this:
+To find all ORFs on the plus strand use [[read_fasta]] like this:
 
 ```
 read_fasta -i sequence.fna | find_orfs
@@ -66,13 +66,13 @@ read_fasta -i sequence.fna | reverse_seq | complement_seq | find_orfs -n
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[reverse_seq]
+[[reverse_seq]]
 
-[complement_seq]
+[[complement_seq]]
 
-[find_genes]
+[[find_genes]]
 
 ## Author
 
@@ -90,6 +90,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find_orfs] is part of the Biopieces framework.
+[[find_orfs]] is part of the Biopieces framework.
 
 http://www.biopieces.org

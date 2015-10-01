@@ -2,7 +2,7 @@
 
 ## Description
 
-[read_psl] read PSL data from file.
+[[read_psl]] read PSL data from file.
 The PSL format consists of up to 21 columns:
 
   1. MATCHES      -  Number of non-repeat matches.
@@ -27,7 +27,7 @@ The PSL format consists of up to 21 columns:
   1. Q_BEGS       -  Query sequence blocks begins.
   1. S_BEGS       -  Subject sequence blocks begins.
 
-[read_psl] adds an additional two keys:
+[[read_psl]] adds an additional two keys:
 
   1. SCORE        -  Score calculated as in web BLAT results.
   1. SPAN         -  The span of the hit.
@@ -40,7 +40,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format2
 ## Usage
 
 ```
-read_psl [options] -i <PSL file(s)>
+read_psl [[options]] -i <PSL file(s)>
 ```
 
 ## Options
@@ -82,9 +82,9 @@ read_psl -i '*.psl'
 
 ## See also
 
-[blat_seq]
+[[blat_seq]]
 
-[write_psl]
+[[write_psl]]
 
 ## Author
 
@@ -102,6 +102,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_psl] is part of the Biopieces framework.
+[[read_psl]] is part of the Biopieces framework.
 
 http://www.biopieces.org

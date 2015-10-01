@@ -4,12 +4,12 @@
 
 ## Description
 
-[calc_density] read BED entries from stream and calculate the density (count or total SCOREs of BED entries) within each sliding window.
+[[calc_density]] read BED entries from stream and calculate the density (count or total SCOREs of BED entries) within each sliding window.
 
 ## Usage
 
 ```
-... | calc_density [options]
+... | calc_density [[options]]
 ```
 
 ## Options
@@ -34,7 +34,7 @@ Chr10	13032	13056
 Chr10	11351	11368
 ```
 
-To read in this BED file, use [read_bed] to calculate density distribution over a chromosome:
+To read in this BED file, use [[read_bed]] to calculate density distribution over a chromosome:
 
 ```
 read_bed -i test.bed | calc_density -w 10000 -s 5000
@@ -135,7 +135,7 @@ WIN_DENSITY: 7
 
 ## See also
 
-[read_bed]
+[[read_bed]]
 
 ## Author
 
@@ -153,6 +153,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[calc_density] is part of the Biopieces framework.
+[[calc_density]] is part of the Biopieces framework.
 
 http://www.biopieces.org

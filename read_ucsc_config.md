@@ -2,7 +2,7 @@
 
 ## Description
 
-[read_ucsc_config] read in UCSC Genome Browser track configuration from one or more `.ra` files.
+[[read_ucsc_config]] read in UCSC Genome Browser track configuration from one or more `.ra` files.
 Each track is converted to a Biopiece records and emitted in the stream and will looks something
 like this:
 
@@ -22,7 +22,7 @@ longLabel: GSE13483_human_ES_cells_Divergent_transcription_from_active_promoters
 ## Usage
 
 ```
-read_ucsc_config [options] -i <.rc file(s)>
+read_ucsc_config [[options]] -i <.rc file(s)>
 ```
 
 ## Options
@@ -65,11 +65,11 @@ read_ucsc_config -i '*.ra'
 
 ## See also
 
-[write_ucsc_config]
+[[write_ucsc_config]]
 
-[remove_ucsc_track]
+[[remove_ucsc_track]]
 
-[upload_to_ucsc]
+[[upload_to_ucsc]]
 
 ## Author
 
@@ -87,6 +87,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_ucsc_config] is part of the Biopieces framework.
+[[read_ucsc_config]] is part of the Biopieces framework.
 
 http://www.biopieces.org

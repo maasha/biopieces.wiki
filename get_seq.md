@@ -4,17 +4,17 @@
 
 ## Description
 
-[get_seq].
+[[get_seq]].
 The subsequences can be obtained explicitly or from BED/PSL/BLAST entries in the stream.
 
 ## Usage
 
 ```
-get_seq [options] <-i index> <-s seq_name>
+get_seq [[options]] <-i index> <-s seq_name>
 
 or
 
-... | get_seq [options] <-i index>
+... | get_seq [[options]] <-i index>
 ```
 
 ## Options
@@ -47,7 +47,7 @@ ACATGAGAGCTTAGTACGTG
 TAAACATGAGAGCTTAGTAA
 ```
 
-First, we need a sequence index which we make with [create_seq_index]:
+First, we need a sequence index which we make with [[create_seq_index]]:
 
 ```
 read_fasta -i test.fna | create_seq_index -d my_dir -i my_index -x
@@ -105,7 +105,7 @@ SEQ_NAME: test2
 ---
 ```
 
-Finally, it is possible to get multiple sequences from the stream where [get_seq] uses the
+Finally, it is possible to get multiple sequences from the stream where [[get_seq]] uses the
 value of `SEQ_NAME`, `BEG`, `END`, and `LEN` to extract subsequences.
 
 Consider the following table in `test.tab`:
@@ -156,15 +156,15 @@ LEN: 5
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[read_tab]
+[[read_tab]]
 
-[create_seq_index]
+[[create_seq_index]]
 
-[get_genome_seq]
+[[get_genome_seq]]
 
-[extract_seq]
+[[extract_seq]]
 
 ## Author
 
@@ -182,6 +182,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get_seq] is part of the Biopieces framework.
+[[get_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,8 +2,8 @@
 
 ## Description
 
-[read_blast_tab] and written
-to file with [write_blast] - or with `blastall` and the `-m 8` or `-m 9` switch.
+[[read_blast_tab]] and written
+to file with [[write_blast]] - or with `blastall` and the `-m 8` or `-m 9` switch.
 Each column in the table corresponds to the following keys:
 
   1. Q_ID        -  Query ID.
@@ -27,7 +27,7 @@ Furthermore, two extra keys are added to the record:
 ## Usage
 
 ```
-read_blast_tab [options] -i <BLAST tabular file(s)>
+read_blast_tab [[options]] -i <BLAST tabular file(s)>
 ```
 
 ## Options
@@ -70,11 +70,11 @@ read_blast_tab -i '*.blast'
 
 ## See also
 
-[create_blast_index]
+[[create_blast_index]]
 
-[blast_seq]
+[[blast_seq]]
 
-[write_blast]
+[[write_blast]]
 
 ## Author
 
@@ -92,6 +92,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_blast_tab] is part of the Biopieces framework.
+[[read_blast_tab]] is part of the Biopieces framework.
 
 http://www.biopieces.org

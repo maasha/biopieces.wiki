@@ -4,7 +4,7 @@
 
 ## Description
 
-[BGB_read_track] reads all records from a specified Biopieces Genome Browser (BGB) track into the stream
+[[BGB_read_track]] reads all records from a specified Biopieces Genome Browser (BGB) track into the stream
 as KISS type records.
 
 Read more about the KISS format here:
@@ -14,7 +14,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 ## Usage
 
 ```
-BGB_read_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [options]
+BGB_read_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [[options]]
 ```
 
 ## Options
@@ -39,11 +39,11 @@ BGB_read_track -u maasha -c Bacteria -g S.aureus_COL -a 2006-02-21 -t 05_GenBank
 
 ## See also
 
-[BGB_list]
+[[BGB_list]]
 
-[BGB_upload]
+[[BGB_upload]]
 
-[BGB_intersect]
+[[BGB_intersect]]
 
 ## Author
 
@@ -61,6 +61,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[BGB_read_track] is part of the Biopieces framework.
+[[BGB_read_track]] is part of the Biopieces framework.
 
 http://www.biopieces.org

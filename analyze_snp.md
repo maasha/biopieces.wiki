@@ -4,16 +4,16 @@
 
 ## Description
 
-[analyze_snp] can be used to analyze the number of Single Nucleotide Polymophisms or
+[[analyze_snp]] can be used to analyze the number of Single Nucleotide Polymophisms or
 mismatches and insertions. This is done by mapping a stack of query sequences to one or
-more subject sequences using e.g. [bwa_seq] and subsequently analyze the alignment
+more subject sequences using e.g. [[bwa_seq]] and subsequently analyze the alignment
 descriptors in the result.
 
-For more about alignment descriptors see [read_kiss] or
+For more about alignment descriptors see [[read_kiss]] or
 
 http://code.google.com/p/biopieces/wiki/KissFormat
 
-The records output from [analyze_snp] looks like this:
+The records output from [[analyze_snp]] looks like this:
 
 ```
 SRC: C
@@ -36,7 +36,7 @@ S_POS: 1368
 ## Usage
 
 ```
-... | analyze_snp [options]
+... | analyze_snp [[options]]
 ```
 
 ## Options
@@ -83,17 +83,17 @@ contig00001     5100    T       G       10      MISMATCH
 
 ## See also
 
-[read_kiss]
+[[read_kiss]]
 
-[write_kiss]
+[[write_kiss]]
 
-[create_bwa_index]
+[[create_bwa_index]]
 
-[bwa_seq]
+[[bwa_seq]]
 
-[write_tab]
+[[write_tab]]
 
-[grab]
+[[grab]]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze_snp] is part of the Biopieces framework.
+[[analyze_snp]] is part of the Biopieces framework.
 
 http://www.biopieces.org

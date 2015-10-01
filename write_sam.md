@@ -4,7 +4,7 @@
 
 ## Description
 
-[write_sam] writes sequence from the data stream in SAM format if the stream
+[[write_sam]] writes sequence from the data stream in SAM format if the stream
 contains the following keys:
 
   * Q_ID
@@ -23,7 +23,7 @@ possibly including these optional keys:
   * NM
   * MD
 
-[write_sam] is provisional only - no header section is output.
+[[write_sam]] is provisional only - no header section is output.
 
 For more about the SAM format:
 
@@ -32,7 +32,7 @@ http://samtools.sourceforge.net/SAM1.pdf
 ## Usage
 
 ```
-... | write_sam [options]
+... | write_sam [[options]]
 ```
 
 ## Options
@@ -63,7 +63,7 @@ Write zipped entries to file 'test.sam.gz'.
 
 ## See also
 
-[read_sam]
+[[read_sam]]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_sam] is part of the Biopieces framework.
+[[write_sam]] is part of the Biopieces framework.
 
 http://www.biopieces.org

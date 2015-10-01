@@ -16,7 +16,7 @@ to read files created with [write_2bit] though.
 ## Usage
 
 ```
-write_2bit [options]
+write_2bit [[options]]
 ```
 
 ## Options

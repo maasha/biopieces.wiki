@@ -4,14 +4,14 @@
 
 ## Description
 
-[extract_seq] extracts a subsequence from a sequence in all records in the stream.
+[[extract_seq]] extracts a subsequence from a sequence in all records in the stream.
 The sequence is then _replaced_ with this subsequence. The same goes for any ASCII encoded
 quality SCORE string (Solexa style) found in sequence records.
 
 ## Usage
 
 ```
-... | extract_seq [options]
+... | extract_seq [[options]]
 ```
 
 ## Options
@@ -36,8 +36,8 @@ ACGACGCATNNNNNNactgatcga
 ```
 
 To obtains the subsequence from position 5 (first residue is 1) to postion 10 we
-first read in the sequence using [read_fasta] and then we pipe the stream to
-[extract_seq]:
+first read in the sequence using [[read_fasta]] and then we pipe the stream to
+[[extract_seq]]:
 
 ```
 read_fasta -i test.fna | extract_seq -b 5 -e 10
@@ -102,9 +102,9 @@ SEQ_NAME: test
 ```
 
 That is quite practical if we want the first five residues of all the sequences,
-but what if we want the five _last_ residues? Easy! We use [reverse_seq] to reverse
+but what if we want the five _last_ residues? Easy! We use [[reverse_seq]] to reverse
 the sequences, and then we get the first 5 residues (which in fact are the last
-five residues), and the we reverse the sequence again with [reverse_seq]:
+five residues), and the we reverse the sequence again with [[reverse_seq]]:
 
 ```
 read_fasta -i test.fna | reverse_seq | extract_seq -l 5 | reverse_seq
@@ -117,11 +117,11 @@ SEQ_NAME: test
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[reverse_seq]
+[[reverse_seq]]
 
-[get_genome_seq]
+[[get_genome_seq]]
 
 ## Author
 
@@ -139,6 +139,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[extract_seq] is part of the Biopieces framework.
+[[extract_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

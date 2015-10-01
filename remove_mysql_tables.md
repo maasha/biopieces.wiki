@@ -4,7 +4,7 @@
 
 ## Description
 
-[remove_mysql_tables] removes MySQL tables from the database specified with the `-d` switch.
+[[remove_mysql_tables]] removes MySQL tables from the database specified with the `-d` switch.
 Tables to be removed can be specified with the `-t` switch and/or tables are removed if they
 exactly match the value of given record keys of records in the stream.
 
@@ -17,11 +17,11 @@ http://www.mysql.com/
 ## Usage
 
 ```
-remove_mysql_tables [options] <-d <database>>  <-t <tables>>
+remove_mysql_tables [[options]] <-d <database>>  <-t <tables>>
 
 or
 
-... | remove_mysql_tables [options] <-d <database>> <-k <keys>>
+... | remove_mysql_tables [[options]] <-d <database>> <-k <keys>>
 ```
 
 ## Options
@@ -52,7 +52,7 @@ To assimilate a list of tables to remove do:
 read_mysql -d dm3 -q 'show tables' | grab -p test_to_remove | remove_mysql_tables -d dm3 -k Tables_in_dm3 -x
 ```
 
-Note that [read_mysql] with the `show tables` query outputs records of the type:
+Note that [[read_mysql]] with the `show tables` query outputs records of the type:
 
 ```
 Tables_in_dm3: mah_test_to_remove
@@ -63,15 +63,15 @@ Thus we know that the `-k` value should be `Tables_in_dm3`.
 
 ## See also
 
-[remove_ucsc_tracks]
+[[remove_ucsc_tracks]]
 
-[list_mysql_databases]
+[[list_mysql_databases]]
 
-[read_mysql]
+[[read_mysql]]
 
-[remove_mysql_tables]
+[[remove_mysql_tables]]
 
-[write_mysql]
+[[write_mysql]]
 
 ## Author
 
@@ -89,6 +89,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove_mysql_tables] is part of the Biopieces framework.
+[[remove_mysql_tables]] is part of the Biopieces framework.
 
 http://www.biopieces.org

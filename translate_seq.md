@@ -2,13 +2,13 @@
 
 ## Description
 
-[translate_seq] translate DNA sequence in the stream to protein in specified reading frames.
+[[translate_seq]] translate DNA sequence in the stream to protein in specified reading frames.
 Stop codons are indicated by `*`.
 
 ## Usage
 
 ```
-... | translate_seq [options]
+... | translate_seq [[options]]
 ```
 
 ## Options
@@ -30,7 +30,7 @@ Consider the following FASTA entry in the file `test.fna`:
 ATGCACATTCGACTAGCATCGACGACGCGAGCGACGACGACGATGCGACTAGCTTA
 ```
 
-Use [read_fasta] to obtain the translated sequence
+Use [[read_fasta]] to obtain the translated sequence
 in all six reading frames:
 read_fasta -i test.fna | translate_seq 
 
@@ -84,7 +84,7 @@ FRAME: -1
 
 ==See also==
 
-[read_fasta]
+[[read_fasta]]
 
 ==Author==
 
@@ -102,7 +102,7 @@ http://www.gnu.org/copyleft/gpl.html
 
 ==Help==
 
-[translate_seq] is part of the Biopieces framework.
+[[translate_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org
 ```

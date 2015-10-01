@@ -4,13 +4,13 @@
 
 ## Description
 
-[duplicate_record] uses the value to a spliced key to duplicate the record. This is useful
+[[duplicate_record]] uses the value to a spliced key to duplicate the record. This is useful
 to de-collapse sequence type records.
 
 ## Usage
 
 ```
-... | duplicate_record [options]
+... | duplicate_record [[options]]
 ```
 
 ## Options
@@ -37,8 +37,8 @@ ATCATTRARCCRCA
 ```
 
 If the value following the `_` in the sequence name represents the number of times this
-sequences was found, and we want to expand these we can achieve this using [split_vals]
-and [duplicate_record] like this:
+sequences was found, and we want to expand these we can achieve this using [[split_vals]]
+and [[duplicate_record]] like this:
 
 ```
 read_fasta -i test.fna | split_vals -k SEQ_NAME -K SEQ_NAME,COUNT | duplicate_record -k COUNT
@@ -77,9 +77,9 @@ COUNT: 3
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[split_vals]
+[[split_vals]]
 
 ## Author
 
@@ -97,6 +97,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[duplicate_record] is part of the Biopieces framework.
+[[duplicate_record]] is part of the Biopieces framework.
 
 http://www.biopieces.org

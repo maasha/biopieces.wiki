@@ -2,12 +2,12 @@
 
 ## Description
 
-[read_pdb] Read PDB entries from one or more files and convert sequences to FASTA format.
+[[read_pdb]] Read PDB entries from one or more files and convert sequences to FASTA format.
 Two methods to perform conversion are available.
 The first method requires SEQRES records present in the input PDB file and it is set as default. The second method looks for
 ATOM records with CA atom name. These two methods does not have to generate identical results, generally the SEQRES method is
 more reliable and faster.
-[read_pdb] can handle missing residues correctly if there are corresponding records and also other common
+[[read_pdb]] can handle missing residues correctly if there are corresponding records and also other common
 problems in PDB files like non-blank alternate location indicator, non-blank code for insertion of residues or broken chains.
 It can also translate some (>200) modified residues. The range of translatable modified residues will grow in the future.
 
@@ -23,7 +23,7 @@ ATOM_COORD: <semicolon separated list of coordinates records>
 ---
 ```
 
-[read_pdb] can filter records written in ATOM_COORD section. See options -c, -a, -r below.
+[[read_pdb]] can filter records written in ATOM_COORD section. See options -c, -a, -r below.
 If -c option is not set, both ATOM and HETATM records will be included in output.
 If more than one filter option is set, record must meet all conditions.
 
@@ -35,7 +35,7 @@ http://www.wwpdb.org/documentation/format33/v3.3.html
 ## Usage
 
 ```
-read_pdb [options] -i <PDB file>
+read_pdb [[options]] -i <PDB file>
 ```
 
 ## Options
@@ -77,9 +77,9 @@ read_pdb -i test.pdb -a CA -r ILE,SER
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -97,6 +97,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_pdb] is part of the Biopieces framework.
+[[read_pdb]] is part of the Biopieces framework.
 
 http://www.biopieces.org

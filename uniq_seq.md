@@ -4,15 +4,15 @@
 
 ## Description
 
-[uniq_seq] counts all unique sequences in the stream and emits these sequences and the sequence count as seperate
+[[uniq_seq]] counts all unique sequences in the stream and emits these sequences and the sequence count as seperate
 records. Using the `-c` flag also checks uniqueness for reverse-complement sequences. This is useful for creating a non-redundant set of e.g. sequence reads.
 
-Note that [uniq_seq] if necessary.
+Note that [[uniq_seq]] if necessary.
 
 ## Usage
 
 ```
-... | uniq_seq [options]
+... | uniq_seq [[options]]
 ```
 
 ## Options
@@ -38,7 +38,7 @@ ATGC
 GCAT
 ```
 
-To locate all unique sequences we use [read_fasta]:
+To locate all unique sequences we use [[read_fasta]]:
 
 ```
 read_tab -i test.tab | uniq_seq
@@ -65,7 +65,7 @@ SEQ_COUNT: 3
 ```
 
 If you want to output these unique and counted sequences in FASTA format you need to add a header using
-[add_ident] to append the count to the sequence name
+[[add_ident]] to append the count to the sequence name
 since it would otherwise be lost:
 
 ```
@@ -78,15 +78,15 @@ GCAT
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[uniq_vals]
+[[uniq_vals]]
 
-[uppercase_seq]
+[[uppercase_seq]]
 
-[merge_vals]
+[[merge_vals]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -104,6 +104,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[uniq_seq] is part of the Biopieces framework.
+[[uniq_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

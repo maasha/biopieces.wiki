@@ -4,7 +4,7 @@
 
 # New installer
 
-A new experimental Biopieces installer have been released and can be found on the [Downloads](http://code.google.com/p/biopieces/downloads/list) page.
+A new experimental Biopieces installer have been released and can be found on the [[Downloads]](http://code.google.com/p/biopieces/downloads/list) page.
 
 Try it:
 
@@ -125,7 +125,7 @@ After installation the location of the binaries should be added to the PATH envi
 ## Installing Biopieces from Subversion
 
 
-Biopieces are installed by checking out the code from Subversion (you will need a Subversion client) [here](http://code.google.com/p/biopieces/source/checkout).
+Biopieces are installed by checking out the code from Subversion (you will need a Subversion client) [[here]](http://code.google.com/p/biopieces/source/checkout).
 
 Basically you can checkout a read-only version like this:
 
@@ -208,7 +208,7 @@ Run the Biopieces testing suite using the following command:
 bp_test
 ```
 
-If the testing suite breaks and will not run you are probably missing some of the Perl modules mentioned in the [prerequisites]. If the tests do
+If the testing suite breaks and will not run you are probably missing some of the Perl modules mentioned in the [[prerequisites]]. If the tests do
 run and any of them are failing, you probably are missing some of the [external tools] such as
 BLAST - running `bp_test` should indicate these as warnings. Otherwise do report problems.
 

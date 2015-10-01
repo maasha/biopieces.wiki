@@ -61,7 +61,7 @@ In order to locate the error do the following:
   1. Read the error message carefully - perhaps you forgot a mandatory option or a file was not found.
   1. Read the wiki pages for the used Biopieces carefully.
   1. Retry with a few records to minimize the time it takes to reproduce the error. Use the `--num` switch with `[read_<format>]`.
-  1. Retry with the `--verbose` switch to get more information - mostly for wrappers like [blast_seq], etc.
+  1. Retry with the `--verbose` switch to get more information - mostly for wrappers like [[blast_seq]], etc.
   1. Verify the input file format e.g. FASTA and FASTQ can be mistaken.
   1. Verify the input file's line delimiter i.e. Windows generated text files may have bad line seperators.
   1. Isolate your problem by dividing the pipe in two and run each seperately. See [Howto write the data stream to file]
@@ -72,7 +72,7 @@ If the error is not reproducable with a small data set (i.e. using a few records
 most likely a problem with the data, like a truncated input file or a missing sequence - or with
 computer resources like memory or disk space.
 
-If you believe, you have found a bug in Biopieces please report [here](http://code.google.com/p/biopieces/issues/list)
+If you believe, you have found a bug in Biopieces please report [[here]](http://code.google.com/p/biopieces/issues/list)
 and please give a reproducable example with a minimal data set.
 
 # Record manipulations
@@ -80,7 +80,7 @@ and please give a reproducable example with a minimal data set.
 ## Howto select records from the stream matching a list of identifiers
 
 Often you need to select records from the stream that matches a list of e.g. sequence names. In
-order to do this we need [grab] and a file with a list of identifiers - one per line - that matches
+order to do this we need [[grab]] and a file with a list of identifiers - one per line - that matches
 exactly a key in the stream. So to extract particular sequences from e.g. the below FASTA file in
 the file `test.fna` ...
 
@@ -127,8 +127,8 @@ read_fasta -i test.fna | grab -E test.id -k SEQ_NAME ...
 
 ## Howto turn FASTQ files into FASTA files
 
-This is easily done using [read_fastq]. Basically, any entries that contain a
-`SEQ_NAME` and `SEQ` keys can be written to FASTA files using [write_fasta]
+This is easily done using [[read_fastq]]. Basically, any entries that contain a
+`SEQ_NAME` and `SEQ` keys can be written to FASTA files using [[write_fasta]]
 yields these keys, the conversion is pretty trivial:
 
 ```
@@ -139,7 +139,7 @@ read_fastq -i data.fq | write_fasta -o data.fq -x
 
 In order to do this you need to add quality SCORES. This might not be a good idea since you are
 probably going to feed this bogus quality score data to downstream software that is tuned for
-real-life data. However, you can simply add quality SCORES using [compute] to yield a specified
+real-life data. However, you can simply add quality SCORES using [[compute]] to yield a specified
 score :
 
 ```
@@ -156,17 +156,17 @@ Mapping short sequences to a reference is a two-step process which involves firs
 reference, and second the mapping itself. Biopieces contains wrappers for a number of different short
 sequence mappers:
 
-  * [bowtie_seq]
-  * [bwa_seq]
-  * [usearch_seq]
-  * [vmatch_seq]
+  * [[bowtie_seq]]
+  * [[bwa_seq]]
+  * [[usearch_seq]]
+  * [[vmatch_seq]]
 
 And their respective indexing tools:
 
-  * [create_bowtie_index]
-  * [create_bwa_index]
+  * [[create_bowtie_index]]
+  * [[create_bwa_index]]
   * create_usearch_index (not ready yet)
-  * [create_vmatch_index]
+  * [[create_vmatch_index]]
 
 All of the above pretty much have the same options so it is simply:
 
@@ -193,10 +193,10 @@ And the result will be written in BED format. Other formats can be used as well.
 BLAT and BLAST are very useful tools for searching long sequences. Biopiece wrappers are available
 for both:
 
-  * [blat_seq]
-  * [blast_seq]
+  * [[blat_seq]]
+  * [[blast_seq]]
 
-[blat_seq] don't require an index, so we can simply do:
+[[blat_seq]] don't require an index, so we can simply do:
 
 ```
 read_fasta -i data.fna |
@@ -225,10 +225,10 @@ write_bed -o result.bed -x
 ## Howto pick best BLAST hits
 
 It is possible to pick the top-5 BLAST hits for each query in a multi-sequence
-search using [index_vals]. Below we read in BLAST output saved in
-tabular format and use [index_vals] to add an index/forth-running number to
+search using [[index_vals]]. Below we read in BLAST output saved in
+tabular format and use [[index_vals]] to add an index/forth-running number to
 each Q_ID in the file. Since BLAST per default outputs the results sorted so
-the best hits are output first we can then subsequently use [grab] to pick the
+the best hits are output first we can then subsequently use [[grab]] to pick the
 first/best 5 hits:
 
 ```
@@ -240,7 +240,7 @@ write_blast -o out.blast -x
 
 ## Howto search for patterns
 
-Searching for patterns is best done with [patscan_seq] which is a wrapper around scan_for_matches, the
+Searching for patterns is best done with [[patscan_seq]] which is a wrapper around scan_for_matches, the
 best pattern scanning software ever. Patterns can be designed carefully allowing ambiguity codes,
 mismatches, insertions, and deletions as well as stem loops (nucleotides only). So basically we can do:
 
@@ -266,12 +266,12 @@ So you have a brand new sequence data set and want to get an overview ...
 
 The first thing is to figure out what type of file format the data is store in.
 FASTA data are typically stored in files with `.fna`, `.fa`, `.faa`, or `.fasta` suffixes and these
-can be read using [read_fasta]. FASTQ files typically have `.fq` or `.fastq` suffixes and can be read
-using [read_fastq]. Data from Roches's 454 platform can come as SFF with `.sff` suffix and can be read
-with [read_sff], but can also come in two files, one a FASTA file with the sequence and a FASTA like
+can be read using [[read_fasta]]. FASTQ files typically have `.fq` or `.fastq` suffixes and can be read
+using [[read_fastq]]. Data from Roches's 454 platform can come as SFF with `.sff` suffix and can be read
+with [[read_sff]], but can also come in two files, one a FASTA file with the sequence and a FASTA like
 file with the quality scores. These can be read with [read_454]. And now to the basic questions:
 
-To find out how many sequences you have use [count_records]:
+To find out how many sequences you have use [[count_records]]:
 
 ```
 read_fasta -i data.fna | count_records -x
@@ -305,13 +305,13 @@ Then you get a table like this:
 
 Which is basically the output of these Biopieces:
 
-  * [mean_vals]
-  * [median_vals]
-  * [sum_vals]
-  * [max_vals]
-  * [min_vals]
+  * [[mean_vals]]
+  * [[median_vals]]
+  * [[sum_vals]]
+  * [[max_vals]]
+  * [[min_vals]]
 
-If you want to analyze the sequence composition you can use [analyze_seq] which will yield the residue
+If you want to analyze the sequence composition you can use [[analyze_seq]] which will yield the residue
 composition, and the percentages of how many residues are soft masked (i.e. lower case) and hard masked
 (i.e. N's), and the GC%.
 
@@ -319,19 +319,19 @@ composition, and the percentages of how many residues are soft masked (i.e. lowe
 SEQ_NAME: ILLUMINA-52179E_0004:2:1:1040:5263#TTAGGC/1
 SEQ: TTCGGCATCGGCGGCGACGTTGGCGGCGGGGCCGGGCGGGTCGANNNCAT
 SEQ_LEN: 50
-RES[T]: 7
-RES[C]: 13
-RES[G]: 23
-RES[A]: 4
-RES[N]: 3
+RES[[T]]: 7
+RES[[C]]: 13
+RES[[G]]: 23
+RES[[A]]: 4
+RES[[N]]: 3
 SOFT_MASK%: 0.0
 HARD_MASK%: 6.0
 GC%: 72.0
 ---
 ```
 
-Thus to get the mean HARD_MASK% for all records in the stream, you need to use [analyze_seq] followed by
-[mean_vals] like this:
+Thus to get the mean HARD_MASK% for all records in the stream, you need to use [[analyze_seq]] followed by
+[[mean_vals]] like this:
 
 ```
 read_fasta -i data.fna |
@@ -352,7 +352,7 @@ See also [Howto determine the GC content of a data set].
 ## Howto plot the length distribution of a data set
 
 Plotting the length distribution of a data set involves reading in the data and piping it into
-[plot_distribution]:
+[[plot_distribution]]:
 
 ```
 read_fasta -i data.fna |
@@ -366,7 +366,7 @@ And the plots look like this:
 ## Howto plot the nucleotide distribution of a data set
 
 It is possible to detect problems with the nucleotide distribution of shotgun sequence data using
-[plot_nucleotide_distribution]:
+[[plot_nucleotide_distribution]]:
 
 ```
 read_fastq -i data.fq |
@@ -379,8 +379,8 @@ And the plots look like this:
 
 ## Howto determine the GC content of a data set
 
-To get the mean GC content of a sequence you can use [analyze_gc], and if you want the mean GC
-content for a stack of sequences you simply calculate the mean using [mean_vals]:
+To get the mean GC content of a sequence you can use [[analyze_gc]], and if you want the mean GC
+content for a stack of sequences you simply calculate the mean using [[mean_vals]]:
 
 ```
 read_fasta -i data.fna |
@@ -422,7 +422,7 @@ Notice that we keep the data zipped to avoid filling up the disks unnecessarily.
 
 ## Howto filter sequences on length
 
-To filter sequences where the length is outside a given interval e.g. 100-200, we can use [grab] twice:
+To filter sequences where the length is outside a given interval e.g. 100-200, we can use [[grab]] twice:
 
 ```
 read_fastq -i in.fq |
@@ -443,15 +443,15 @@ grab -ip ':Y:' -k SEQ_NAME |
 write_fastq -Zo data_filt.fq.gz -x
 ```
 
-It is probably a good idea to check how many sequences were filtered. Use [count_records] for that.
+It is probably a good idea to check how many sequences were filtered. Use [[count_records]] for that.
 
 ## Howto split a NGS data set according to barcodes
 
 Barcodes are DNA tags of 6-11 bases that are added to experiements allowing for simultaniously
 sequencing of multiple experiments, which can then be seperated after sequencing based on the
 barcodes. Splitting a NGS data set on DNA barcodes can be done by reading the data followed by
-[find_barcodes] to locate (and remove) the barcodes, and finally, write the sequences to files
-according to the barcode name with [write_fasta_files] like this:
+[[find_barcodes]] to locate (and remove) the barcodes, and finally, write the sequences to files
+according to the barcode name with [[write_fasta_files]] like this:
 
 ```
 read_sff -i data.sff |      # Read the data from a SFF file
@@ -477,11 +477,11 @@ find_barcodes. It is possible to use a list of custom barcodes ).
 
 It is possible to start with FASTA and QUAL files using [read_454], and it is
 possible to preserve the quality scores by saving the output in FASTQ format using
-[write_fastq_files].
+[[write_fastq_files]].
 
 ## Howto plot quality scores
 
-Plot the mean quality score using [plot_scores] like this:
+Plot the mean quality score using [[plot_scores]] like this:
 
 ```
 read_fastq -i data.fq.gz |
@@ -496,7 +496,7 @@ This will output a PNG file with the mean scores:
 
 Since the quality scores of the sequences deteriorate with sequence length, we need to trim
 sequences from the ends that have suboptimal quality scores. We do this pretty conservatively by
-using the threshold Q20 with [trim_seq]. Also, since some sequences will be trimmed down to length
+using the threshold Q20 with [[trim_seq]]. Also, since some sequences will be trimmed down to length
 0, we need to filter these ) an only keep sequences of a minimum length:
 
 ```
@@ -511,7 +511,7 @@ write_fastq -Zo data_etrim.fq.gz -x
 Some sequences may contain a region with suboptimal sequence after end trimming (see
 [Howto trim sequence ends]). These can be identified by running a sliding window over the
 sequence to locate local minima, and if any such is found, the sequence can be discarded. We use
-[mean_scores]:
+[[mean_scores]]:
 
 ```
 read_fastq -i Ex1_filt_etrim.fq.gz |
@@ -520,14 +520,14 @@ grab -e ‘SCORES_MEAN_LOCAL >= 15’ |
 write_fastq -Zo Ex1_filt_etrim_ltrim.fq.gz -x
 ```
 
-Do count how many sequences were filtered using [count_records]. Also you can plot the mean scores.
+Do count how many sequences were filtered using [[count_records]]. Also you can plot the mean scores.
 See [Howto plot quality scores].
 
 ## Howto remove adaptors and adaptor parts from reads
 
-Adaptors can be located with [find_adaptor] that scan sequences for given adaptor sequences allowing for
+Adaptors can be located with [[find_adaptor]] that scan sequences for given adaptor sequences allowing for
 a specified percentage of mismatches, insertions and deletions. It can also locate partial adaptors that are often found at
-the sequence ends. Next the located adaptors can be removed with [clip_adaptor].
+the sequence ends. Next the located adaptors can be removed with [[clip_adaptor]].
 
 ```
 read_fastq -i test.fq |
@@ -539,17 +539,17 @@ write_fastq -o test_noAdaptor.fq -x
 ## Howto interleave pair-end sequences
 
 Pair-end sequences are generally output in correct order from the sequencing instruments, and to maintain that order with
-Biopieces it is possible to read in the data from two list of files using [read_fastq]:
+Biopieces it is possible to read in the data from two list of files using [[read_fastq]]:
 
 ```
 read_fastq -i pair1.fq -j pair2.fq |
 write_fastq -o interleaved.fq
 ```
 
-Interleaved records in the stream are required for assembly with [assemble_pairs], and
-[assemble_seq_velvet], etc.
+Interleaved records in the stream are required for assembly with [[assemble_pairs]], and
+[[assemble_seq_velvet]], etc.
 
-If, for some reason, the order of pairs is lost it is possible to restore the order with [order_pairs], however,
+If, for some reason, the order of pairs is lost it is possible to restore the order with [[order_pairs]], however,
 it is much more efficient - time and memory wise - to make sure the original order is kept.
 
 ## Howto clean pair-end sequences
@@ -590,9 +590,9 @@ _De novo_ assembly using 454 reads should be done with Newbler and MIRA for the 
 
 Illumina reads can be assembled using the following Biopieces which are basic wrappers:
 
-  * [assemble_seq_velvet]
-  * [assemble_seq_idba]
-  * [assemble_seq_ray]
+  * [[assemble_seq_velvet]]
+  * [[assemble_seq_idba]]
+  * [[assemble_seq_ray]]
 
 There is no single best way of performing genome assembly, so it is recommended to do a number of
 assemblies with different filtering and assemblers and compare the results. The assembler Biopieces
@@ -607,12 +607,12 @@ assemble_seq_<assembler> -d <directory> -k <min k-mer size> -K <max k-mer size> 
 write_fasta -o contigs.fna -x
 ```
 
-The [assemble_seq_velvet] will produce a number of assemblies that will be
+The [[assemble_seq_velvet]] will produce a number of assemblies that will be
 stored in the `<directory>` and only the best assembly - determined from the highest N50 - will be
-output to the stream and stored in the FASTA file. [assemble_seq_idba] is iterative and only outputs
+output to the stream and stored in the FASTA file. [[assemble_seq_idba]] is iterative and only outputs
 the best assembly.
 
-The result of the assemblies can be evaluated using [analyze_assembly] (see
+The result of the assemblies can be evaluated using [[analyze_assembly]] (see
 [Howto analyze assembled contigs]).
 
 ## Howto do meta-genome assembly
@@ -629,7 +629,7 @@ metavelvet - needs to be studies (probably in Japanese).
 
 ## Howto analyze assembled contigs
 
-Assembled contigs can be analyzed to get some stats using [analyze_assembly]. We include a filtering
+Assembled contigs can be analyzed to get some stats using [[analyze_assembly]]. We include a filtering
 step to discard contigs shorter than 200 bases:
 
 ```
@@ -650,7 +650,7 @@ COUNT: 733
 ---
 ```
 
-Notice that with the `-g` switch [analyze_seq] will calculate a predicted gene coverage that is a
+Notice that with the `-g` switch [[analyze_seq]] will calculate a predicted gene coverage that is a
 useful metric for comparing multiple assemblies.
 
 # Finding SNPs and DIPs
@@ -667,9 +667,9 @@ and DIPs caused by residues with substandard quality. So the steps are:
   1. Trim sequences ).
   1. Filter sequences with substandard qualities ).
   1. Map sequences to reference ).
-  1. [find_SNPs]
+  1. [[find_SNPs]]
 
-SNPs and DIPs can be found in KISS or SAM type records using [find_SNPs]:
+SNPs and DIPs can be found in KISS or SAM type records using [[find_SNPs]]:
 
 ```
 read_sam -i mapping_result.sam |
@@ -700,7 +700,7 @@ Which will yield a table outlined below, from where it is easy to distinguish re
 
 ## Howto find ORFs
 
-[find_genes]
+[[find_genes]]
 
 # Advanced Biopiece use
 
@@ -879,7 +879,7 @@ However, since there are very little restaints in the Biopiece format, it is pos
 complex records by serializing the data into strings.
 
 One example of complex data that is used in a number of Biopieces are a list of elements, such as
-the quality SCORES in [read_fastq]:
+the quality SCORES in [[read_fastq]]:
 
 ```
 SCORES: 40;40;40;40;40;40;40;40;40;40;40;40
@@ -912,7 +912,7 @@ TABLE: [ [ 'A1', 'B1', 'C1' ], [ 'A2', 'B2', 'C2' ], [ 'A3', 'B3', 'C3' ] ]
 Now, this way of serializing the table is based on Perl data structures where `[]` denotes a list
 of comma separated elements, and embedded `[[],[],[]]` denotes a list of lists. The advantages here
 is that we can use Perl's `eval` command to allow the Perl parser to quickly translate the string
-to a Perl data structure. We do this with [bioscript]:
+to a Perl data structure. We do this with [[bioscript]]:
 
 ```
 bioscript -I test.stream -e '$r = get_record( $in ); $r->{ TABLE2 } = eval $r->{ TABLE }; print Dumper( $r )'
@@ -1016,7 +1016,7 @@ And the result:
 ### Example processing a FASTQ file
 
 In the below example we use the power of GNU Parallel to grab in a huge FASTQ file, we use `cat` and `read_fastq -i -` where the
-use of `-i -` which allows [read_fastq] to read raw FASTQ data from `stdin` to parallel which gives a solid performance boost
+use of `-i -` which allows [[read_fastq]] to read raw FASTQ data from `stdin` to parallel which gives a solid performance boost
 when using parallels `--pipe` switch and `-L 4` to indicate a FASTQ entry of four lines. This allows parallel to correctly
 divide the raw FASTQ stream into even sized chunks. Following all the arguments is the Biopieces pipeline that we want to run -
 and the result is collected in `out.fq`:
@@ -1111,18 +1111,18 @@ arguments, or if you are browsing the Biopieces online on the wiki
 http://code.google.com/p/biopieces/w/list. The usage information is written in Google wiki format
 http://code.google.com/p/support/wiki/WikiSyntax which means that the usage information is
 rendered nicely in HTML on the wiki (e.g. [http://code.google.com/p/biopieces/wiki/align_seq
-align_seq]) and a specific Biopieces [print_wiki] renders a nice ASCII-text version. This means
-that you as a developer only need to call the [print_wiki] Biopiece to render the usage information
+align_seq]) and a specific Biopieces [[print_wiki]] renders a nice ASCII-text version. This means
+that you as a developer only need to call the [[print_wiki]] Biopiece to render the usage information
 independent of programming language:
 
 ```
-print_wiki [options] -i <usage file.wiki>
+print_wiki [[options]] -i <usage file.wiki>
 ```
 
-See [print_wiki] for more details.
+See [[print_wiki]] for more details.
 
 The usage information exists in one wiki file per Biopiece. For an example the wiki file for the
-[align_seq] is located here:
+[[align_seq]] is located here:
 
 ```
 ~/biopieces/bp_usage/align_seq.wiki
@@ -1156,7 +1156,7 @@ The argument options are devided into different catagories that are used for arg
   * files! - same as the above, but the resulting files must all exist.
   * dir    - the argument is a directory.
   * dir!   = the argument is a directory that must exist.
-  * genome - the argument is a genome that must be formatted with [format_genome]).
+  * genome - the argument is a genome that must be formatted with [[format_genome]]).
 
 Remember that there are four ubiquis option names - both long and short - that are reserved:
 
@@ -1176,7 +1176,7 @@ First copy and modify an existing wiki page, see [Howto write usage information]
 ### Copying existing code
 
 Use the code from a related Biopiece as template if possible, or use one of the simple ones such as
-[split_vals] as template.
+[[split_vals]] as template.
 
 ```
 cp $BP_BIN/split_vals $BP_BIN/<new Biopiece>
@@ -1185,7 +1185,7 @@ cp $BP_BIN/split_vals $BP_BIN/<new Biopiece>
 ### A stripped down Biopiece
 
 After stripping down the part of the code omitting the parts that were specific to the function of
-[split_seq] we end up with this very basic Biopiece (without the line numbering):
+[[split_seq]] we end up with this very basic Biopiece (without the line numbering):
 
 ```
   1 #!/usr/bin/env perl
@@ -1298,7 +1298,7 @@ particular interest since this contains the information on the options and their
 argument to the subroutine is a list of hash references. In this particular example the Biopiece
 have three options apart from the mandatory 4 options that are included in all Biopieces:
 
-The three options specific to the [split_vals] Biopiece:
+The three options specific to the [[split_vals]] Biopiece:
 
 ```
 $options = Maasha::Biopieces::parse_options(
@@ -1411,7 +1411,7 @@ First copy and modify an existing wiki page, see [Howto write usage information]
 ### Copying existing code
 
 Use the code from a related Biopiece as template if possible, or use one of the simple ones such as
-[swapcase_seq] as template.
+[[swapcase_seq]] as template.
 
 ```
 cp $BP_BIN/swapcase_seq $BP_BIN/<new Biopiece>
@@ -1419,7 +1419,7 @@ cp $BP_BIN/swapcase_seq $BP_BIN/<new Biopiece>
 
 ### The code
 
-The [swapcase_seq] Biopiece is very simple and the code is showed below:
+The [[swapcase_seq]] Biopiece is very simple and the code is showed below:
 
 ```
   1 #!/usr/bin/env ruby
@@ -1570,7 +1570,7 @@ to testing and the output is written to a temporary file with the `-O` option. T
 checks if the temporary file and the result file are identical. If they are identical, the test is
 OK otherwise it is a FAIL. Biopieces for parsing different types of data will not be reading data
 from a stream file, but rather from a sample file with the appropriate data using the `-i` switch
-e.g. a FASTA file in the case of [read_fasta]. Similary, Biopieces for writing different types of
+e.g. a FASTA file in the case of [[read_fasta]]. Similary, Biopieces for writing different types of
 data will be outputting that data using the `-o` switch. Sample files are loced in
 `$BP_DIR/bp_test/in` and result files in `$BP_DIR/bp_test/out` while the actual test files are
 located in `$BP_DIR/bp_test/test`. A minimal structure of the `$BP_DIR/bp_test` directory is showed
@@ -1602,7 +1602,7 @@ $BP_DIR/bp_test/
 `-- test_all
 ```
 
-The tests are written as shell scripts, but are really simple. Lets look at the test for [align_seq] located here `$BP_DIR/bp_test/test/test_align_seq`:
+The tests are written as shell scripts, but are really simple. Lets look at the test for [[align_seq]] located here `$BP_DIR/bp_test/test/test_align_seq`:
 
 ```
 #!/bin/bash

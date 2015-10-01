@@ -4,7 +4,7 @@
 
 ## Description
 
-[mean_scores] calculates either the global or local mean value or quality SCORES
+[[mean_scores]] calculates either the global or local mean value or quality SCORES
 in the stream. The quality SCORES are encoded Phred style in character string.
 
 The global (default) behaviour calculates the SCORES_MEAN as the sum of all the
@@ -14,12 +14,12 @@ The local means SCORES_MEAN_LOCAL are calculated using means from a sliding wind
 where the smallest mean is returned.
 
 Thus, subquality records, with either a overall too low mean quality or with local dip
-in quality, can then be filtered using [grab].
+in quality, can then be filtered using [[grab]].
 
 ## Usage
 
 ```
-... | mean_scores [options]
+... | mean_scores [[options]]
 ```
 
 ## Options
@@ -81,11 +81,11 @@ Which indicates a local minimum was located at the stretch of KKKKK = 11+11+11+1
 
 ## See also
 
-[read_fastq]
+[[read_fastq]]
 
-[read_fastq]
+[[read_fastq]]
 
-[mean_vals]
+[[mean_vals]]
 
 ## Author
 
@@ -103,6 +103,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[mean_scores] is part of the Biopieces framework.
+[[mean_scores]] is part of the Biopieces framework.
 
 http://www.biopieces.org

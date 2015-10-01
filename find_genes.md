@@ -4,9 +4,9 @@
 
 ## Description
 
-[find_genes] locates genes in genomes and draft genomes.
+[[find_genes]] locates genes in genomes and draft genomes.
 
-[find_genes] output records like this:
+[[find_genes]] output records like this:
 
 ```
 REC_TYPE: GENE
@@ -20,7 +20,7 @@ SEQ_LEN: 239
 ---
 ```
 
-[find_genes] currently uses Prodigal as engine, and Prodigal 2.6 must be installed.
+[[find_genes]] currently uses Prodigal as engine, and Prodigal 2.6 must be installed.
 
 Read more here:
 
@@ -29,7 +29,7 @@ http://prodigal.ornl.gov/
 ## Usage
 
 ```
-... | find_genes [options]
+... | find_genes [[options]]
 ```
 
 ## Options
@@ -45,8 +45,8 @@ http://prodigal.ornl.gov/
 
 ## Examples
 
-Here is how you find genes in a genome read in with [read_fasta] and the result is written to KISS
-format with [write_kiss]:
+Here is how you find genes in a genome read in with [[read_fasta]] and the result is written to KISS
+format with [[write_kiss]]:
 
 ```
 read_fasta -i genome.fna | find_genes | write_kiss -x
@@ -60,9 +60,9 @@ read_fasta -i genome.fna | find_genes -p meta | write_kiss -x
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[write_kiss]
+[[write_kiss]]
 
 ## Author
 
@@ -80,6 +80,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find_genes] is part of the Biopieces framework.
+[[find_genes]] is part of the Biopieces framework.
 
 http://www.biopieces.org

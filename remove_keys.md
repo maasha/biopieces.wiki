@@ -2,14 +2,14 @@
 
 ## Description
 
-If you want to remove certain keys from records in the stream you can use [remove_keys] which will
+If you want to remove certain keys from records in the stream you can use [[remove_keys]] which will
 remove a given list of keys - or given a list of keys to retain - remove all other keys. If all
 keys in a record are removed, the record is removed.
 
 ## Usage
 
 ```
-... | remove_keys [options]
+... | remove_keys [[options]]
 ```
 
 ## Options
@@ -39,9 +39,9 @@ To removes all keys _except_ SEQ_NAME and SEQ, do:
 
 ## See also
 
-[rename_keys]
+[[rename_keys]]
 
-[merge_vals]
+[[merge_vals]]
 
 ## Author
 
@@ -59,6 +59,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove_keys] is part of the Biopieces framework.
+[[remove_keys]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,15 +2,15 @@
 
 ## Description
 
-[tile_seq] can create an alignment of several sequences based on pairwise alignments of
+[[tile_seq]] can create an alignment of several sequences based on pairwise alignments of
 both the sequence and the reverse complement sequence using the best matching sequence.
 This is useful for e.g. matching short sequences such as ESTs or deep sequencing reads
-against a reference sequence. [tile_seq] is more precise than a multiple alignment, where
+against a reference sequence. [[tile_seq]] is more precise than a multiple alignment, where
 the introduction of indels in the reference sequence will most likely ruin the alignment.
-Also, [tile_seq] is capable of dealing with thousands of sequences.
+Also, [[tile_seq]] is capable of dealing with thousands of sequences.
 
-[tile_seq] currently uses Muscle as the alignment engine, and Muscle must be installed in
-order for [tile_seq] to work.
+[[tile_seq]] currently uses Muscle as the alignment engine, and Muscle must be installed in
+order for [[tile_seq]] to work.
 
 For more about Muscle:
 
@@ -19,7 +19,7 @@ http://www.drive5.com/muscle/
 ## Usage
 
 ```
-... | tile_seq [options]
+... | tile_seq [[options]]
 ```
 
 ## Options
@@ -53,7 +53,7 @@ TAACAGGCACT
 ```
 
 In order to tile the test1, test2 ... test5 sequences against the reference sequence,
-first read in the sequences using [read_fasta]:
+first read in the sequences using [[read_fasta]]:
 
 ```
 read_fasta -i test.fna | tile_seq
@@ -105,7 +105,7 @@ SEQ_NAME: test2_+_88.89
 ---
 ```
 
-Now test5 is part of the alignment, and the tiled sequences can be written using [write_align]:
+Now test5 is part of the alignment, and the tiled sequences can be written using [[write_align]]:
 
 ```
 read_fasta -i test.fna | tile_seq -i 60 | write_align -x
@@ -120,7 +120,7 @@ test2_+_88.89    -------GAATCGACT----
 Consensus: 50%   -------------ACT----
 ```
 
-To better illustrate mismatches in the alignment use [invert_align]:
+To better illustrate mismatches in the alignment use [[invert_align]]:
 
 ```
 read_fasta -i test.fna | tile_seq -i 60 | invert_align | write_align -x
@@ -136,7 +136,7 @@ Consensus: 50%   --------------------
 ```
 
 Now we clearly see that an insertion in test3 offsets the alignment. This behavior can be
-suppressed using the `-s` switch to [tile_seq]:
+suppressed using the `-s` switch to [[tile_seq]]:
 
 ```
 read_fasta -i test.fna | tile_seq -i 60 -s | invert_align | write_align -x
@@ -155,15 +155,15 @@ Note that the identity score of test3 changes dramatically with the use of the `
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[invert_align]
+[[invert_align]]
 
-[write_align]
+[[write_align]]
 
-[align_seq]
+[[align_seq]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -181,6 +181,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[tile_seq] is part of the Biopieces framework.
+[[tile_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

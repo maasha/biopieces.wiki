@@ -13,7 +13,7 @@ http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 ## Usage
 
 ```
-... | create_bowtie2_index [options] -d <my_dir> -i <my_index>
+... | create_bowtie2_index [[options]] -d <my_dir> -i <my_index>
 ```
 
 ## Options
@@ -55,13 +55,13 @@ read_fasta -i <FASTA file(s)> | bowtie2_seq -i ~/my_dir/my_index
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
 [bowtie2_seq]
 
-[bowtie_seq]
+[[bowtie_seq]]
 
-[create_bowtie_index]
+[[create_bowtie_index]]
 
 ## Author
 

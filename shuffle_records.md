@@ -4,7 +4,7 @@
 
 ## Description
 
-[shuffle_records] shuffles the records in the stream and output the records in
+[[shuffle_records]] shuffles the records in the stream and output the records in
 random order.
 
 Beware of memory usage since all records are loaded into memory for shuffling.
@@ -12,7 +12,7 @@ Beware of memory usage since all records are loaded into memory for shuffling.
 ## Usage
 
 ```
-... | shuffle_records [options]
+... | shuffle_records [[options]]
 ```
 
 ## Options
@@ -56,11 +56,11 @@ gggg
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[write_fasta]
+[[write_fasta]]
 
-[random_records]
+[[random_records]]
 
 ## Author
 
@@ -78,6 +78,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[shuffle_records] is part of the Biopieces framework.
+[[shuffle_records]] is part of the Biopieces framework.
 
 http://www.biopieces.org

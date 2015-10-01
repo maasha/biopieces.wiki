@@ -4,7 +4,7 @@
 
 ## Description
 
-[merge_pair_seq] merges paired sequences in the stream, if these are interleaved. Sequence names must be in
+[[merge_pair_seq]] merges paired sequences in the stream, if these are interleaved. Sequence names must be in
 either Illumina1.3/1.5 format trailing a `/1` or `/2` or Illumina1.8 containing ` 1:` or ` 2:`. Sequence names
 must match accordingly in order to merge sequences.
 
@@ -24,7 +24,7 @@ SEQ_NAME: M01168:16:000000000-A1R9L:1:1101:13906:2139 1:N:0:14
 ## Usage
 
 ```
-... | merge_pair_seq [options]
+... | merge_pair_seq [[options]]
 ```
 
 ## Options
@@ -67,7 +67,7 @@ CCTCTTCGCTACCCATGCTT
 ??,<??B?BB?BBBBBFF?F
 ```
 
-To merge these interleaved pair-end sequences use [merge_pair_seq]:
+To merge these interleaved pair-end sequences use [[merge_pair_seq]]:
 
 ```
 read_fastq -e base_33 -i test.fq | merge_pair_seq 
@@ -97,9 +97,9 @@ SEQ_LEN_RIGHT: 20
 
 ## See also
 
-[read_fastq]
+[[read_fastq]]
 
-[join_seq]
+[[join_seq]]
 
 ## Author
 
@@ -118,6 +118,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[merge_pair_seq] is part of the Biopieces framework.
+[[merge_pair_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

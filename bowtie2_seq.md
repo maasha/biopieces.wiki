@@ -30,7 +30,7 @@ http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 ## Usage
 
 ```
-... | bowtie2_seq [options] <-i index>
+... | bowtie2_seq [[options]] <-i index>
 ```
 
 ## Options
@@ -64,17 +64,17 @@ make sure that the pairs are interleaved in the stream (use [order_pairs), and t
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
 [create_bowtie2_index]
 
-[order_pairs]
+[[order_pairs]]
 
-[plot_distribution]
+[[plot_distribution]]
 
-[bowtie_seq]
+[[bowtie_seq]]
 
-[bwa_seq]
+[[bwa_seq]]
 
 ## Author
 

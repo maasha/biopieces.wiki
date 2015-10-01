@@ -4,13 +4,13 @@
 
 ## Description
 
-[sum_vals] calculates the total sums for all values of given keys outputting a
+[[sum_vals]] calculates the total sums for all values of given keys outputting a
 record with keys of the type `<key>_SUM` with the sum as values.
 
 ## Usage
 
 ```
-... | sum_vals [options]
+... | sum_vals [[options]]
 ```
 
 ## Options
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To obtain a sum of the second column, read in the table with [read_tab] and then pipe
-to [sum_vals]:
+To obtain a sum of the second column, read in the table with [[read_tab]] and then pipe
+to [[sum_vals]]:
 
 ```
 read_tab -i test.tab | sum_vals -k V1 -x
@@ -85,15 +85,15 @@ V1: 6
 
 ## See also
 
-[min_vals]
+[[min_vals]]
 
-[max_vals]
+[[max_vals]]
 
-[mean_vals]
+[[mean_vals]]
 
-[median_vals]
+[[median_vals]]
 
-[analyze_vals]
+[[analyze_vals]]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[sum_vals] is part of the Biopieces framework.
+[[sum_vals]] is part of the Biopieces framework.
 
 http://www.biopieces.org

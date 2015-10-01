@@ -4,9 +4,9 @@
 
 ## Description
 
-Biopiece records from the stream can be written to a MySQL database using [write_mysql].
+Biopiece records from the stream can be written to a MySQL database using [[write_mysql]].
 Biopiece record keys are used as MySQL table fields and the Biopiece values as the data.
-[write_mysql] automatically guesses the data types and generates the table create statement.
+[[write_mysql]] automatically guesses the data types and generates the table create statement.
 The type guessing is based on the intial 1000 records, but can be changed using the `-g` switch.
 
 Alternatively, it is possible to disable the data type guessing, and specify a table create
@@ -14,7 +14,7 @@ statement using the `-s` switch.
 
 It is possible to replace existing databases ad tables, also, tables can be appended.
 
-[write_mysql] uses bulk loading and MySQL must be compiled with `--enable-local-infile`.
+[[write_mysql]] uses bulk loading and MySQL must be compiled with `--enable-local-infile`.
 
 See how to setup default MySQL username and password here:
 http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username_and_password
@@ -22,7 +22,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username
 ## Usage
 
 ```
-... | write_mysql [options] <-d database> <-t table>
+... | write_mysql [[options]] <-d database> <-t table>
 ```
 
 ## Options
@@ -58,13 +58,13 @@ Consider the following table in the file `test.tab`:
 6   dog
 ```
 
-We can read this table with [read_tab] and scoop it into MySQL like this:
+We can read this table with [[read_tab]] and scoop it into MySQL like this:
 
 ```
 read_tab -i test.tab -k count,animal | write_mysql -d animals_db -t animals 
 ```
 
-Now the database should appear when using [list_mysql_databases]:
+Now the database should appear when using [[list_mysql_databases]]:
 
 ```
 list_mysql_databases | grab -p animals_db
@@ -73,7 +73,7 @@ DATABASE: animals_db
 ---
 ```
 
-And we can list the tables using [read_mysql]:
+And we can list the tables using [[read_mysql]]:
 
 ```
 read_mysql -d animals_db -q 'show tables'
@@ -82,7 +82,7 @@ Tables_in_animals_db: animals
 ---
 ```
 
-Moreover, we can retrieve the content again using [read_mysql]:
+Moreover, we can retrieve the content again using [[read_mysql]]:
 
 ```
 read_mysql -d animals_db -q 'select * from animals'
@@ -172,11 +172,11 @@ write_mysql -d animals_db -t animals -s "CREATE TABLE animals2 (animal VARCHAR(4
 
 ## See also
 
-[read_mysql]
+[[read_mysql]]
 
-[list_mysql_databases]
+[[list_mysql_databases]]
 
-[remove_mysql_tables]
+[[remove_mysql_tables]]
 
 ## Author
 
@@ -194,6 +194,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_mysql] is part of the Biopieces framework.
+[[write_mysql]] is part of the Biopieces framework.
 
 http://www.biopieces.org

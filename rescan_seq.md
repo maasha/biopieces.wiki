@@ -815,7 +815,7 @@ Zsp2I	ATGCAT	6	2	0	5	1	0	0
 ## Usage
 
 ```
-... | rescan_seq [options]
+... | rescan_seq [[options]]
 ```
 
 ## Options
@@ -881,9 +881,9 @@ RE_MATCHES: 14;40
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[patscan_seq]
+[[patscan_seq]]
 
 ## Author
 
@@ -901,6 +901,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[rescan_seq] is part of the Biopieces framework.
+[[rescan_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

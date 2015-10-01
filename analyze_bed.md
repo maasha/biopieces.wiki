@@ -2,8 +2,8 @@
 
 ## Description
 
-[analyze_bed] analyzes all BED entries in the stream and add the follow keys to
-each record which is practical for filtering BED records using [grab].
+[[analyze_bed]] analyzes all BED entries in the stream and add the follow keys to
+each record which is practical for filtering BED records using [[grab]].
 
   * EXONS - The number of exons in the current record.
   * EXON_LEN_0 - The length of the first exon in the current record.
@@ -19,12 +19,12 @@ each record which is practical for filtering BED records using [grab].
   * INTRON_MIN_LEN - The minimum intron length in the stream.
   * INTRON_MEAN_LEN - The mean intron length in the stream._
 
-See [read_bed] for more information about BED records.
+See [[read_bed]] for more information about BED records.
 
 ## Usage
 
 ```
-... | analyze_bed [options]
+... | analyze_bed [[options]]
 ```
 
 ## Options
@@ -48,7 +48,7 @@ chr4    57489   57808   AA142091        0       -       57489   57808   0       
 chr4    59352   59778   AA695812        0       -       59352   59778   0       1       426,    0,
 ```
 
-To analyze these entries read the BED file with [read_bed]:
+To analyze these entries read the BED file with [[read_bed]]:
 
 ```
 read_bed -i test.bed | analyze_bed
@@ -184,11 +184,11 @@ EXON_LEN_0: 426
 
 ## See also
 
-[read_bed]
+[[read_bed]]
 
-[grab]
+[[grab]]
 
-[write_bed]
+[[write_bed]]
 
 ## Author
 
@@ -206,6 +206,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze_bed] is part of the Biopieces framework.
+[[analyze_bed]] is part of the Biopieces framework.
 
 http://www.biopieces.org

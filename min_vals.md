@@ -4,13 +4,13 @@
 
 ## Description
 
-[min_vals] find the minimum values for given keys outputting a
+[[min_vals]] find the minimum values for given keys outputting a
 record with keys of the type `<key>_MIN` with the minimum as values.
 
 ## Usage
 
 ```
-... | min_vals [options]
+... | min_vals [[options]]
 ```
 
 ## Options
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To find the minimum value in the second column, read in the table with [read_tab] and then pipe
-to [min_vals]:
+To find the minimum value in the second column, read in the table with [[read_tab]] and then pipe
+to [[min_vals]]:
 
 ```
 read_tab -i test.tab | min_vals -k V1 -x
@@ -85,15 +85,15 @@ V3_MIN: 9.00
 
 ## See also
 
-[sum_vals]
+[[sum_vals]]
 
-[max_vals]
+[[max_vals]]
 
-[mean_vals]
+[[mean_vals]]
 
-[median_vals]
+[[median_vals]]
 
-[analyze_vals]
+[[analyze_vals]]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[min_vals] is part of the Biopieces framework.
+[[min_vals]] is part of the Biopieces framework.
 
 http://www.biopieces.org

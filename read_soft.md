@@ -2,8 +2,8 @@
 
 ## Description
 
-[read_soft] read in NCBI's SOFT format containing deep sequencing data in another NCBI style crap format.
-Parsing SOFT files with [read_soft] results in the following type of Biopiece records:
+[[read_soft]] read in NCBI's SOFT format containing deep sequencing data in another NCBI style crap format.
+Parsing SOFT files with [[read_soft]] results in the following type of Biopiece records:
 
 ```
 SEQ: TGCTTGGACTACATATGGTTGAGGGTTGTA
@@ -28,7 +28,7 @@ http://www.ncbi.nlm.nih.gov/projects/geo/info/soft2.html
 ## Usage
 
 ```
-read_soft [options] -i <SOFT file(s)>
+read_soft [[options]] -i <SOFT file(s)>
 ```
 
 ## Options
@@ -93,6 +93,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_soft] is part of the Biopieces framework.
+[[read_soft]] is part of the Biopieces framework.
 
 http://www.biopieces.org

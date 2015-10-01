@@ -2,19 +2,19 @@
 
 ## Description
 
-[get_genome_phastcons] extracts phastcons scores from a specified genome that has
-been preformatted with [format_genome]. Ths phastcons scores can be extracted either
+[[get_genome_phastcons]] extracts phastcons scores from a specified genome that has
+been preformatted with [[format_genome]]. Ths phastcons scores can be extracted either
 explicitly or using BED/PSL/BLAST entries in the stream. Formatted genomes can be
-listed using [list_genomes].
+listed using [[list_genomes]].
 
 ## Usage
 
 ```
-get_genome_phastcons [options] -g <genome>
+get_genome_phastcons [[options]] -g <genome>
 
 or
 
-... | get_genome_phastcons [options] -g <genome>
+... | get_genome_phastcons [[options]] -g <genome>
 ```
 
 ## Options
@@ -42,9 +42,9 @@ get_genome_phastcons -g hg18 -c chr1 -b 1 -l 10  #  Get the first 10 phastcons s
 
 ## See also
 
-[get_genome_seq]
+[[get_genome_seq]]
 
-[get_genome_align]
+[[get_genome_align]]
 
 ## Author
 
@@ -62,6 +62,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get_genome_phastcons] is part of the Biopieces framework.
+[[get_genome_phastcons]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,8 +2,8 @@
 
 ## Description
 
-[soap_seq] uses soap to match short sequences from the stream to a
-specified genome or sequence file in FASTA format. [soap_seq] allows for
+[[soap_seq]] uses soap to match short sequences from the stream to a
+specified genome or sequence file in FASTA format. [[soap_seq]] allows for
 up to three mismatches in the mapping, but allows a maximum number of 1000 hits.
 Mathing is done progressively, so that if a tag is matches perfectly to a uniquely
 sequence, then matching is terminated with one hit. Alternatively, if no perfect matches
@@ -12,18 +12,18 @@ reported, but only if there are zero matches soap tries matching with two mismat
 
 This behaviour of soap is not verified !
 
-Soap must be installed on your system in order for [soap_seq] to work. Read more here:
+Soap must be installed on your system in order for [[soap_seq]] to work. Read more here:
 
 http://soap.genomics.org.cn/
 
 ## Usage
 
 ```
-... | soap_seq [options] -i <FASTA file>
+... | soap_seq [[options]] -i <FASTA file>
 
 or
 
-... | soap_seq [options] -g <genome>
+... | soap_seq [[options]] -g <genome>
 ```
 
 ## Options
@@ -49,25 +49,25 @@ To match short sequence in a FASTA file against a reference sequence in another 
 read_fasta -i <query FASTA file(s)> | soap_seq -i <reference FASTA file>
 ```
 
-To match short sequences against a genome previously formatted with [format_genome], do:
+To match short sequences against a genome previously formatted with [[format_genome]], do:
 
 ```
 read_fasta -i <query FASTA file(s)> | soap_seq -g <genome>
 ```
 
-To list avalible genomes use [list_genomes].
+To list avalible genomes use [[list_genomes]].
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[blast_seq]
+[[blast_seq]]
 
-[blat_seq]
+[[blat_seq]]
 
-[vmatch_seq]
+[[vmatch_seq]]
 
-[patscan_seq]
+[[patscan_seq]]
 
 ## Author
 
@@ -85,6 +85,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[soap_seq] is part of the Biopieces framework.
+[[soap_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

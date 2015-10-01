@@ -4,7 +4,7 @@
 
 ## Description
 
-Sequences in the stream can be clustered based on a specified similarity using [uclust_seq]. For
+Sequences in the stream can be clustered based on a specified similarity using [[uclust_seq]]. For
 each record in the stream containing a `SEQ` and `SEQ_NAME` key a `CLUSTER` number will be added
 where the value indicates the cluster this record belongs to. Also, a `IDENT` key is added showing
 the similarity in percent to the seed (or representative) sequence of the cluster. If `IDENT` is
@@ -26,10 +26,10 @@ IDENT: 100
 ```
 
 Notice that the records are output in input order, which may not follow cluster order because
-of sequence sorting during clustering. If you want to output in cluster order add [sort_records]
+of sequence sorting during clustering. If you want to output in cluster order add [[sort_records]]
 to your pipe.
 
-Usearch v7.0.1001 or later must be installed in order for [uclust_seq] to work.
+Usearch v7.0.1001 or later must be installed in order for [[uclust_seq]] to work.
 
 Read more here:
 
@@ -38,7 +38,7 @@ http://www.drive5.com/usearch/
 ## Usage
 
 ```
-... | uclust_seq [options]
+... | uclust_seq [[options]]
 ```
 
 ## Options
@@ -75,7 +75,7 @@ cacgatcacgatagtcagctagctagctagctagctagctagctagctagctacgtaca
 ```
 
 
-Now we can cluster these sequences using [uclust_seq]:
+Now we can cluster these sequences using [[uclust_seq]]:
 
 ```
 read_fasta -i test.fna | uclust_seq -i 0.85
@@ -125,11 +125,11 @@ IDENT: *
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[usearch_seq]
+[[usearch_seq]]
 
-[sort_records]
+[[sort_records]]
 
 ## Author
 
@@ -147,6 +147,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[uclust_seq] is part of the Biopieces framework.
+[[uclust_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

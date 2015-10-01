@@ -2,13 +2,13 @@
 
 ## Description
 
-[write_blast] writes BLAST type Biopieces records as BLAST tabular output similarly to
-`blastall -m 8`. The BLAST type records can be from [read_blast_tab].
+[[write_blast]] writes BLAST type Biopieces records as BLAST tabular output similarly to
+`blastall -m 8`. The BLAST type records can be from [[read_blast_tab]].
 
 ## Usage
 
 ```
-... | write_blast [options]
+... | write_blast [[options]]
 ```
 
 ## Options
@@ -33,9 +33,9 @@
 
 ## See also
 
-[read_blast_tab]
+[[read_blast_tab]]
 
-[blast_seq]
+[[blast_seq]]
 
 ## Author
 
@@ -53,6 +53,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_blast] is part of the Biopieces framework.
+[[write_blast]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,9 +4,9 @@
 
 ## Description
 
-Warning: [findsim_seq] is under active development and testing.
+Warning: [[findsim_seq]] is under active development and testing.
 
-The purpose of [findsim_seq] is to find similarities between query DNA/RNA sequences and a database of small
+The purpose of [[findsim_seq]] is to find similarities between query DNA/RNA sequences and a database of small
 subunit ribosomal DNA/RNA sequences. The sequence similarities are calculated as the number of shared unique
 oligos/kmers divided by the smallest number of unique oligoes in either the query or database sequence. This
 yields a rough under estimate of similarity e.g. 50% oligo similarity may correspond to 80% similarity on a
@@ -41,14 +41,14 @@ Using the `-r` switch will cause all hits to be realigned using muscle to yiels 
 The performance is good. 2000 full length 16S RNA sequences (~1500 nt) was matched aginst 600,000 database
 sequences in ~10 minutes using a single CPU and ~700Mb memory on a laptop.
 
-[findsim_seq] can be used for any type of amplicon data - it is not restricted to 16S rRNA amplicons.
+[[findsim_seq]] can be used for any type of amplicon data - it is not restricted to 16S rRNA amplicons.
 
-[findsim_seq] is an implementation of the SimRank logic proposed by Niels Larsen.
+[[findsim_seq]] is an implementation of the SimRank logic proposed by Niels Larsen.
 
 ## Usage
 
 ```
-... | findsim_seq [options]
+... | findsim_seq [[options]]
 ```
 
 ## Options
@@ -79,9 +79,9 @@ read_fasta -i amplicon_reads.fna | findsim_seq -d silva.fna -S | grab -Kp REC_TY
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[grab]
+[[grab]]
 
 ## Author
 
@@ -99,6 +99,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[findsim_seq] is part of the Biopieces framework.
+[[findsim_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

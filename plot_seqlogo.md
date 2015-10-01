@@ -4,7 +4,7 @@
 
 ## Description
 
-[plot_seqlogo] generates a sequence logo from aligned sequences in the stream.
+[[plot_seqlogo]] generates a sequence logo from aligned sequences in the stream.
 The bit scores are calculated using Shannon's famous general formula for uncertainty
 as documentet:
 
@@ -22,7 +22,7 @@ http://www.inkscape.org
 ## Usage
 
 ```
-... | plot_seqlogo [options]
+... | plot_seqlogo [[options]]
 ```
 
 ## Options
@@ -38,8 +38,8 @@ http://www.inkscape.org
 
 ## Examples
 
-To read an alignment from file in FASTA format, use [read_fasta] and to create a
-sequence logo pipe the stream to [plot_seqlogo]:
+To read an alignment from file in FASTA format, use [[read_fasta]] and to create a
+sequence logo pipe the stream to [[plot_seqlogo]]:
 
 ```
 read_fasta -i align.fna | plot_seqlogo -xo seqlogo.svg
@@ -51,9 +51,9 @@ And the result will look like this:
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[calc_bit_scores]
+[[calc_bit_scores]]
 
 ## Author
 
@@ -71,6 +71,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot_seqlogo] is part of the Biopieces framework.
+[[plot_seqlogo]] is part of the Biopieces framework.
 
 http://www.biopieces.org

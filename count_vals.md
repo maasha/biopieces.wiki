@@ -2,15 +2,15 @@
 
 ## Description
 
-Given a comma seperated list of keys [count_vals] for each of these keys counts the
+Given a comma seperated list of keys [[count_vals]] for each of these keys counts the
 number of identical values. Since the count basically is dependant on one hash per key,
-[count_vals] have the potential to blow the memory quite easily. This is countered by
+[[count_vals]] have the potential to blow the memory quite easily. This is countered by
 caching the count to disk for every 5 million records, however, the disk caching may be slow.
 
 ## Usage
 
 ```
-... | count_vals [options]
+... | count_vals [[options]]
 ```
 
 ## Options
@@ -36,7 +36,7 @@ Dog     D2
 Mouse   M1
 ```
 
-To count the values of both columns we first read the table with [read_tab]:
+To count the values of both columns we first read the table with [[read_tab]]:
 
 ```
 read_tab -i test.tab | count_vals -k V0,V1
@@ -74,7 +74,7 @@ V0_COUNT: 1
 ```
 
 The result is that for each of the specified keys (V0 and V1) a new key with the suffix _COUNT
-is added where the value is the global count. The result is better displayed after piping through [write_tab]:_
+is added where the value is the global count. The result is better displayed after piping through [[write_tab]]:_
 
 ```
 read_tab -i test.tab | count_vals -k V0,V1 | write_tab -xck V0,V0_COUNT,V1,V1_COUNT
@@ -90,13 +90,13 @@ Mouse   1           M1      1
 
 ## See also
 
-[read_tab]
+[[read_tab]]
 
-[write_tab]
+[[write_tab]]
 
-[uniq_vals]
+[[uniq_vals]]
 
-[grab]
+[[grab]]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[count_vals] is part of the Biopieces framework.
+[[count_vals]] is part of the Biopieces framework.
 
 http://www.biopieces.org

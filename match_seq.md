@@ -4,18 +4,18 @@
 
 ## Description
 
-[match_seq] finds all matches between the first and the following sequences in the stream -
+[[match_seq]] finds all matches between the first and the following sequences in the stream -
 or all self-self matches if only one sequence is found. This is useful for creating e.g.
-dotplots - see [plot_matches].
+dotplots - see [[plot_matches]].
 
-[match_seq] requires MUMmer to be installed. Read more here:
+[[match_seq]] requires MUMmer to be installed. Read more here:
 
 http://mummer.sourceforge.net/
 
 ## Usage
 
 ```
-... | match_seq [options]
+... | match_seq [[options]]
 ```
 
 ## Options
@@ -37,7 +37,7 @@ http://mummer.sourceforge.net/
 
 ## See also
 
-[plot_matches]
+[[plot_matches]]
 
 ## Author
 
@@ -55,6 +55,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[match_seq] is part of the Biopieces framework.
+[[match_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

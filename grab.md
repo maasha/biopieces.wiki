@@ -2,9 +2,9 @@
 
 ## Description
 
-[grab] selects records from the stream by matching keys or values using a pattern,
-a regular expression, or a numerical evaluation. [grab] is biopieces' equivalent of
-Unix' grep, however, [grab] is much more versatile.
+[[grab]] selects records from the stream by matching keys or values using a pattern,
+a regular expression, or a numerical evaluation. [[grab]] is biopieces' equivalent of
+Unix' grep, however, [[grab]] is much more versatile.
 
 Using the `-v` switch outputs to STDERR the number of records grabbed and missed:
 
@@ -16,7 +16,7 @@ Records missed: 23
 ## Usage
 
 ```
-... | grab [options]
+... | grab [[options]]
 ```
 
 ## Options
@@ -40,8 +40,8 @@ Records missed: 23
 
 ## Examples
 
-To easily [grab] all records in the stream that has any mentioning of the pattern 'human'
-just pipe the data stream through [grab] like this:
+To easily [[grab]] all records in the stream that has any mentioning of the pattern 'human'
+just pipe the data stream through [[grab]] like this:
 
 ```
 ... | grab -p human
@@ -83,18 +83,18 @@ add the `-V` switch instead:
 ... | grab -p SEQ -V
 ```
 
-Also, if you want to [grab] for certain key/value pairs you can supply a comma separated list
+Also, if you want to [[grab]] for certain key/value pairs you can supply a comma separated list
 of keys whos values will then be searched using the `-k` switch. This is handy if your records
 contain large genomic sequences and you don't want to search the entire sequence for e.g. the
-organism name - it is much faster to tell [grab] which keys to search the value for:
+organism name - it is much faster to tell [[grab]] which keys to search the value for:
 
 ```
 ... | grab -p human -k SEQ_NAME
 ```
 
 It is also possible to invoke flexible matching using regex (regular expressions) instead of
-simple pattern matching. In [grab] the regex engine is Perl based, and allows use of different
-type of wild cards, alternatives, etc. If you want to [grab] records withs the sequence ATCG
+simple pattern matching. In [[grab]] the regex engine is Perl based, and allows use of different
+type of wild cards, alternatives, etc. If you want to [[grab]] records withs the sequence ATCG
 or GCTA you can do this:
 
 ```
@@ -107,7 +107,7 @@ Or if you want to find sequences beginning with ATCG:
 ... | grab -r '^ATCG'
 ```
 
-You can also use [grab] to locate records that fulfill a numerical property using the `-e` switch
+You can also use [[grab]] to locate records that fulfill a numerical property using the `-e` switch
 witch takes an expression in three parts. The first part is the key that holds the value we want
 to evaluate, the second part holds one if these eight operators:
 
@@ -120,7 +120,7 @@ to evaluate, the second part holds one if these eight operators:
   1. String wise equal to: eq
   1. String wise not equal to: ne
 
-And finally comes the number used in the evaluation. So to [grab] all records with a sequence
+And finally comes the number used in the evaluation. So to [[grab]] all records with a sequence
 length greater than 30:
 
 ```
@@ -128,7 +128,7 @@ length greater than 30:
 ```
 
 If you want to locate all records containing the pattern 'human' and where the sequence length
-is greater that 30, you do this by running the stream through [grab] twice:
+is greater that 30, you do this by running the stream through [[grab]] twice:
 
 ```
 ... | grab -p 'human' | grab -e 'SEQ_LEN > 30'
@@ -145,7 +145,7 @@ you e.g. have a file with accession numbers, that you want to locate in the stre
 Using `-E` is much faster than using `-P`, because with `-E` the expression has to be complete
 matches, where `-P` looks for subpatterns.
 
-NB! To get the best speed performance, use the most restrictive [grab] first.
+NB! To get the best speed performance, use the most restrictive [[grab]] first.
 
 ## See also
 
@@ -166,6 +166,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[grab] is part of the Biopieces framework.
+[[grab]] is part of the Biopieces framework.
 
 http://www.biopieces.org

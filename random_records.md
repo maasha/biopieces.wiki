@@ -4,18 +4,18 @@
 
 ## Description
 
-[random_records] can be used to sample a number of random records from the stream,
+[[random_records]] can be used to sample a number of random records from the stream,
 which may be useful for inspection of large datasets. All records in the stream are written
 to a temporary file. Next a list of random record numbers is created, and the temporary file
 is read and records matching the list are emitted. This is robust, but time consuming for big
 data sets.
 
-[random_records] does _not_ randomize the order of records in the stream.
+[[random_records]] does _not_ randomize the order of records in the stream.
 
 ## Usage
 
 ```
-... | random_records [options]
+... | random_records [[options]]
 ```
 
 ## Options
@@ -38,7 +38,7 @@ To obtain 100 randomly chosen records from the stream, do:
 
 ## See also
 
-[shuffle_seq]
+[[shuffle_seq]]
 
 ## Author
 
@@ -56,6 +56,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[random_records] is part of the Biopieces framework.
+[[random_records]] is part of the Biopieces framework.
 
 http://www.biopieces.org

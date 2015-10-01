@@ -2,20 +2,20 @@
 
 ## Description
 
-[get_genome_seq] can be used to get subsequences from a specified genome that have been
-indexed with [format_genome]. The subsequence can be obtained explicitly or from
+[[get_genome_seq]] can be used to get subsequences from a specified genome that have been
+indexed with [[format_genome]]. The subsequence can be obtained explicitly or from
 BED/PSL/BLAST entries in the stream.
 
-Use [list_genomes] to see available genome sequences.
+Use [[list_genomes]] to see available genome sequences.
 
 ## Usage
 
 ```
-get_genome_seq [options] <-g genome> <-c chr> <-b beg> <-e end|-l len>
+get_genome_seq [[options]] <-g genome> <-c chr> <-b beg> <-e end|-l len>
 
 or
 
-... | get_genome_seq [options] <-g genome>
+... | get_genome_seq [[options]] <-g genome>
 ```
 
 ## Options
@@ -51,7 +51,7 @@ CHR: chrX
 ```
 
 If you have a stream with BED, PSL or BLAST records, you obtain the subsequence
-simple by piping the stream through [get_genome_seq] and the sequence will be
+simple by piping the stream through [[get_genome_seq]] and the sequence will be
 added to the record. Below is an example for a BED entry:
 
 ```
@@ -114,15 +114,15 @@ AAAAAACATAAGGGGTTGCCTCTAAATGACGCAAACT
 
 ## See also
 
-[format_genome]
+[[format_genome]]
 
-[list_genomes]
+[[list_genomes]]
 
-[read_bed]
+[[read_bed]]
 
-[extract_seq]
+[[extract_seq]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -140,6 +140,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get_genome_seq] is part of the Biopieces framework.
+[[get_genome_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

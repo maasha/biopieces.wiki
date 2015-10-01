@@ -4,13 +4,13 @@
 
 ## Description
 
-[max_vals] find the maximum values for given keys outputting a
+[[max_vals]] find the maximum values for given keys outputting a
 record with keys of the type `<key>_MAX` with the maximum as values.
 
 ## Usage
 
 ```
-... | max_vals [options]
+... | max_vals [[options]]
 ```
 
 ## Options
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To find the maximum value in the second column, read in the table with [read_tab] and then pipe
-to [max_vals]:
+To find the maximum value in the second column, read in the table with [[read_tab]] and then pipe
+to [[max_vals]]:
 
 ```
 read_tab -i test.tab | max_vals -k V1 -x
@@ -85,15 +85,15 @@ V1: 6
 
 ## See also
 
-[sum_vals]
+[[sum_vals]]
 
-[min_vals]
+[[min_vals]]
 
-[mean_vals]
+[[mean_vals]]
 
-[median_vals]
+[[median_vals]]
 
-[analyze_vals]
+[[analyze_vals]]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[max_vals] is part of the Biopieces framework.
+[[max_vals]] is part of the Biopieces framework.
 
 http://www.biopieces.org

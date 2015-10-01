@@ -2,7 +2,7 @@
 
 ## Description
 
-[remove_ucsc_tracks] removes custom UCSC Genome Browser tracks (or tables) from both the MySQL database and
+[[remove_ucsc_tracks]] removes custom UCSC Genome Browser tracks (or tables) from both the MySQL database and
 configuration files. The database is specified with the `-d` switch and tracks to be removed can be
 specified with the `-t` switch and/or tracks are removed if they exactly match the value of given
 record keys of records in the stream.
@@ -14,11 +14,11 @@ A backup configuration file is created with the a `~` suffix.
 ## Usage
 
 ```
-remove_ucsc_tracks [options] <-d <database>> <-t <tracks>>
+remove_ucsc_tracks [[options]] <-d <database>> <-t <tracks>>
 
 or
 
-... | remove_ucsc_tracks [options] <-d <database>> <-k <keys>>
+... | remove_ucsc_tracks [[options]] <-d <database>> <-k <keys>>
 ```
 
 ## Options
@@ -50,7 +50,7 @@ To assimilate a list of tracks to remove do:
 read_mysql -d dm3 -q 'show tables' | grab -p test_to_remove | remove_ucsc_tracks -d dm3 -k Tables_in_dm3 -x
 ```
 
-Note that [read_mysql] with the `show tables` query outputs records of the type:
+Note that [[read_mysql]] with the `show tables` query outputs records of the type:
 
 ```
 Tables_in_dm3: mah_test_to_remove
@@ -61,9 +61,9 @@ Thus we know that the `-k` value should be `Tables_in_dm3`.
 
 ## See also
 
-[read_mysql]
+[[read_mysql]]
 
-[remove_mysql_tables]
+[[remove_mysql_tables]]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove_ucsc_tracks] is part of the Biopieces framework.
+[[remove_ucsc_tracks]] is part of the Biopieces framework.
 
 http://www.biopieces.org

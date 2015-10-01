@@ -2,13 +2,13 @@
 
 ## Description
 
-[sort_records] sort records in the data stream using the values of a list of given keys.
+[[sort_records]] sort records in the data stream using the values of a list of given keys.
 If values from the first key collides, then the next key's value is used, and so on.
 
 ## Usage
 
 ```
-... | sort_records [options]
+... | sort_records [[options]]
 ```
 
 ## Options
@@ -61,6 +61,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[sort_records] is part of the Biopieces framework.
+[[sort_records]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -18,7 +18,7 @@ http://en.wikipedia.org/wiki/N50_statistic
 ## Usage
 
 ```
-... | calc_N50 [options]
+... | calc_N50 [[options]]
 ```
 
 ## Options
@@ -49,7 +49,7 @@ ATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ATGCACATTGATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ```
 
-To find the N50 read in the sequences with [read_fasta]:
+To find the N50 read in the sequences with [[read_fasta]]:
 
 ```
 read_fasta -i test.fna | calc_N50
@@ -95,11 +95,11 @@ read_fasta -i test.fna | calc_N50 -o N50.txt -x
 
 ## See also
 
-[mean_vals]
+[[mean_vals]]
 
-[median_vals]
+[[median_vals]]
 
-[analyze_vals]
+[[analyze_vals]]
 
 ## Author
 

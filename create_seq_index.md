@@ -1,10 +1,10 @@
-﻿#summary Create an index from sequences in stream for use with [get_seq].
+﻿#summary Create an index from sequences in stream for use with [[get_seq]].
 
 # Biopiece: create_seq_index
 
 ## Description
 
-[create_seq_index] creates a sequence index using sequences in the stream.
+[[create_seq_index]] creates a sequence index using sequences in the stream.
 
 Identical sequence names will raise an error.
 
@@ -18,7 +18,7 @@ index_dir/index_name.index
 ## Usage
 
 ```
-... | create_seq_index [options]
+... | create_seq_index [[options]]
 ```
 
 ## Options
@@ -50,11 +50,11 @@ You will then get the following files:
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[get_seq]
+[[get_seq]]
 
-[get_genome_seq]
+[[get_genome_seq]]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create_seq_index] is part of the Biopieces framework.
+[[create_seq_index]] is part of the Biopieces framework.
 
 http://www.biopieces.org

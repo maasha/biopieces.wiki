@@ -4,14 +4,14 @@
 
 ## Description
 
-[assemble_seq_idba] assembles sequence in the stream using IDBA-UD and outputs the contig sequences.
+[[assemble_seq_idba]] assembles sequence in the stream using IDBA-UD and outputs the contig sequences.
 
-An assembly directory must be specified, and [assemble_seq_idba] leaves the original assembly
+An assembly directory must be specified, and [[assemble_seq_idba]] leaves the original assembly
 files in this directory.
 
 Consult the IDBA-UD documentation for more information.
 
-IDBA-UD must be installed in order for [assemble_seq_idba] to work.
+IDBA-UD must be installed in order for [[assemble_seq_idba]] to work.
 
 Read more here:
 
@@ -20,7 +20,7 @@ http://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
 ## Usage
 
 ```
-... | assemble_seq_idba [options] <dir>
+... | assemble_seq_idba [[options]] <dir>
 ```
 
 ## Options
@@ -43,10 +43,10 @@ http://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
 ## Examples
 
 In the below example illustrates a de-novo assembly of a Lactococcus lactus strain.
-The sequences are read with [read_fastq] before
-being piped to [assemble_seq_idba]. Following the assembly, the contigs are written to
-file in FASTA format with [write_fasta] and finally the contig sequences are analyzed
-with [analyze_assembly]:
+The sequences are read with [[read_fastq]] before
+being piped to [[assemble_seq_idba]]. Following the assembly, the contigs are written to
+file in FASTA format with [[write_fasta]] and finally the contig sequences are analyzed
+with [[analyze_assembly]]:
 
 ```
 read_fastq -i Lactococcus_NCDO0505.fq |
@@ -64,21 +64,21 @@ COUNT: 5308
 ---
 ```
 
-Note that verbose output from [assemble_seq_idba] is enabled with the `-v` switch.
+Note that verbose output from [[assemble_seq_idba]] is enabled with the `-v` switch.
 
 ## See also
 
-[read_fastq]
+[[read_fastq]]
 
-[trim_seq]
+[[trim_seq]]
 
-[write_fasta]
+[[write_fasta]]
 
-[analyze_assembly]
+[[analyze_assembly]]
 
-[assemble_seq_velvet]
+[[assemble_seq_velvet]]
 
-[assemble_seq_ray]
+[[assemble_seq_ray]]
 
 ## Author
 
@@ -96,6 +96,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble_seq_idba] is part of the Biopieces framework.
+[[assemble_seq_idba]] is part of the Biopieces framework.
 
 http://www.biopieces.org

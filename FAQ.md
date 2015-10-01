@@ -5,13 +5,13 @@
 
 ## How to get help?
 
-After you have carefully read the appropriate wiki pages: [FAQ] you can ask questions at the [Biopieces Google Group](https://groups.google.com/forum/?fromgroups=#!forum/biopieces).
+After you have carefully read the appropriate wiki pages: [[FAQ]] you can ask questions at the [Biopieces Google Group](https://groups.google.com/forum/?fromgroups=#!forum/biopieces).
 
 Remember to state a reason for signing up to the group, since Google Groups are plagued by spam-bots.
 
 ## Bugs & Issues
 
-Please report bugs and issues in the issue tracker [here](http://code.google.com/p/biopieces/issues/list).
+Please report bugs and issues in the issue tracker [[here]](http://code.google.com/p/biopieces/issues/list).
 
 ## Problems with Ruby
 
@@ -79,9 +79,9 @@ Biopieces tested: 72  Tests run: 219  OK: 207  FAIL: 10  WARNING: 2  Time: 46 se
 
 This is most likely caused by missing auxiliary programs. Biopieces uses third-party programs required for specific Biopieces to work. When these programs are not
 found WARNINGS are issued and when testing the affectected Biopieces ERRORS will be raised. However, the remaining Biopieces should work just fine. There is a list
-of required auxiliary programs [here](http://code.google.com/p/biopieces/wiki/Installation#External_Tools).
+of required auxiliary programs [[here]](http://code.google.com/p/biopieces/wiki/Installation#External_Tools).
 
 Now, to get rid of the warnings (and some of the errors) you need to find out what third-party
 software is missing. Locate the Biopieces that when tested results in ERROR and run that Biopiece with the `-?` switch. The **Description** section should tell what
-third-party programs are needed. So, to get e.g. [create_blast_index]
-requires scan_for_matches which is found [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).
+third-party programs are needed. So, to get e.g. [[create_blast_index]]
+requires scan_for_matches which is found [[here]](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).

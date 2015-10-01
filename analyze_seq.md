@@ -4,7 +4,7 @@
 
 ## Description
 
-[analyze_seq] analyzes the sequence specified by the SEQ key in each record. The
+[[analyze_seq]] analyzes the sequence specified by the SEQ key in each record. The
 frequency of all residues and indels is output for each record. Futhermore, GC%,
 SOFT_MASK% (soft masked sequence is indicated by lower case letters), and  HARD_MASK%
 (hard masked sequence consists of N's) are reported (even for protein sequences,
@@ -13,7 +13,7 @@ where this is non-sense).
 ## Usage
 
 ```
-... | analyze_seq [options]
+... | analyze_seq [[options]]
 ```
 
 ## Options
@@ -34,7 +34,7 @@ Consider the file `test.fna` containing the single entry:
 ATCGNatcgn-._~
 ```
 
-To analyze this sequence, read the file using [read_fasta]:
+To analyze this sequence, read the file using [[read_fasta]]:
 
 ```
 read_fasta -i test.fna | analyze_seq
@@ -42,14 +42,14 @@ read_fasta -i test.fna | analyze_seq
 SEQ_NAME: test1
 SEQ: ATCGNatcgn-._~
 SEQ_LEN: 14
-RES[A]: 2
-RES[T]: 2
-RES[C]: 2
-RES[G]: 2
-RES[N]: 2
+RES[[A]]: 2
+RES[[T]]: 2
+RES[[C]]: 2
+RES[[G]]: 2
+RES[[N]]: 2
 RES[-]: 1
 RES[.]: 1
-RES[_]: 1
+RES[[_]]: 1
 RES[~]: 1
 SOFT_MASK%: 50.0
 HARD_MASK%: 20.0
@@ -58,7 +58,7 @@ GC%: 40.0
 ```
 
 If you have a stack of sequences in one file and you want to determine the mean GC content
-of all the sequences, you can do it using the [mean_vals] biopiece:
+of all the sequences, you can do it using the [[mean_vals]] biopiece:
 
 ```
 read_fasta -i test.fna | analyze_seq | mean_vals -k GC% -x
@@ -67,24 +67,24 @@ GC%_MEAN: 40.00
 ---
 ```
 
-Similarly, if you want the total count of Ns in all sequences use the biopiece [sum_vals]:
+Similarly, if you want the total count of Ns in all sequences use the biopiece [[sum_vals]]:
 
 ```
-read_fasta -i test.fna | analyze_seq | sum_vals -k RES[N]
+read_fasta -i test.fna | analyze_seq | sum_vals -k RES[[N]]
 
-RES[N]_SUM: 2
+RES[[N]]_SUM: 2
 ---
 ```
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[analyze_gc]
+[[analyze_gc]]
 
-[mean_vals]
+[[mean_vals]]
 
-[sum_vals]
+[[sum_vals]]
 
 ## Author
 
@@ -102,6 +102,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze_seq] is part of the Biopieces framework.
+[[analyze_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

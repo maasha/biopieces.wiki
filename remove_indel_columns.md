@@ -4,13 +4,13 @@
 
 ## Description
 
-[remove_indel_columns] removes columns in alignments containing only indels (`~-._` characters)
+[[remove_indel_columns]] removes columns in alignments containing only indels (`~-._` characters)
 from sequences in the stream.
 
 ## Usage
 
 ```
-... | remove_indel_columns [options]
+... | remove_indel_columns [[options]]
 ```
 
 ## Options
@@ -68,9 +68,9 @@ SEQ_LEN: 23
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[remove_indels]
+[[remove_indels]]
 
 ## Author
 
@@ -88,6 +88,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove_indel_columns] is part of the Biopieces framework.
+[[remove_indel_columns]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,7 +4,7 @@
 
 ## Description
 
-[clip_seq] clips - or removes - soft masked sequences from the beginning and end of sequences in the stream and quality scores if present.
+[[clip_seq]] clips - or removes - soft masked sequences from the beginning and end of sequences in the stream and quality scores if present.
 This way of denoting what sequence requres clipping is derived from `sff_extract`, which is a thrid party tool in the MIRA package.
 
 `sff_extract` is located in a file named `mira_3rdparty...` here:
@@ -18,7 +18,7 @@ http://www.chevreux.org/projects_mira.html
 ## Usage
 
 ```
-... | clip_seq [options]
+... | clip_seq [[options]]
 ```
 
 ## Options
@@ -41,8 +41,8 @@ tcagTCTACGTCTCTGGACTGtaactgac
 hhhhhhhhhhTQQOSWZ^^XMMMNNS`YY
 ```
 
-We can read in these sequence using [read_fastq] and then
-clip the sequence with [clip_seq] like this:
+We can read in these sequence using [[read_fastq]] and then
+clip the sequence with [[clip_seq]] like this:
 
 ```
 read_fastq -i test.fq | clip_seq
@@ -56,13 +56,13 @@ SCORES: hhhhhhTQQOSWZ^^XM
 
 ## See also
 
-[read_fastq]
+[[read_fastq]]
 
-[scores_to_dec]
+[[scores_to_dec]]
 
-[trim_seq]
+[[trim_seq]]
 
-[mask_seq]
+[[mask_seq]]
 
 ## Author
 
@@ -80,6 +80,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[clip_seq] is part of the Biopieces framework.
+[[clip_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

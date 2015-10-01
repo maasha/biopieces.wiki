@@ -2,7 +2,7 @@
 
 ## Description
 
-[read_gff] reads GFF (Generic Feature Format - version 3) data from one or
+[[read_gff]] reads GFF (Generic Feature Format - version 3) data from one or
 more files.
 
 For more about the GFF format:
@@ -12,7 +12,7 @@ http://www.sequenceontology.org/gff3.shtml
 ## Usage
 
 ```
-read_gff [options] -i <GFF file(s)>
+read_gff [[options]] -i <GFF file(s)>
 ```
 
 ## Options
@@ -36,7 +36,7 @@ Consider the following GFF entries in the file `test.gff`
 2L      FlyBase chromosome_band -204333 1326937 .       +       .       ID=band-21_chromosome_band;Name=band-21;
 ```
 
-Reading this file with [read_gff] results in:
+Reading this file with [[read_gff]] results in:
 
 ```
 read_gff -i test.gff
@@ -76,6 +76,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_gff] is part of the Biopieces framework.
+[[read_gff]] is part of the Biopieces framework.
 
 http://www.biopieces.org

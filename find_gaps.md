@@ -4,7 +4,7 @@
 
 ## Description
 
-[find_gaps] locates stretches of N's (case insensitive) in sequences in the stream.
+[[find_gaps]] locates stretches of N's (case insensitive) in sequences in the stream.
 For each stretch of N's a record is output like this:
 
 ```
@@ -18,7 +18,7 @@ S_LEN: 12222
 ## Usage
 
 ```
-... | find_gaps [options]
+... | find_gaps [[options]]
 ```
 
 ## Options
@@ -33,8 +33,8 @@ S_LEN: 12222
 
 ## Examples
 
-Here is how you find gaps in a genome read in with [read_fasta] and the result is written to KISS
-format with [write_kiss]:
+Here is how you find gaps in a genome read in with [[read_fasta]] and the result is written to KISS
+format with [[write_kiss]]:
 
 ```
 read_fasta -i genome.fna | find_gaps | write_kiss -x
@@ -42,9 +42,9 @@ read_fasta -i genome.fna | find_gaps | write_kiss -x
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[write_kiss]
+[[write_kiss]]
 
 ## Author
 
@@ -62,6 +62,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find_gaps] is part of the Biopieces framework.
+[[find_gaps]] is part of the Biopieces framework.
 
 http://www.biopieces.org

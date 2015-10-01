@@ -4,10 +4,10 @@
 
 ## Description
 
-Do not confuse this Biopiece with [assemble_tag_contigs].
+Do not confuse this Biopiece with [[assemble_tag_contigs]].
 
-[assemble_contigs] can be used to compile contigs from hits in the stream. These hits
-can be found by mapping reads to a reference genome using [bowtie_seq] or other mapping
+[[assemble_contigs]] can be used to compile contigs from hits in the stream. These hits
+can be found by mapping reads to a reference genome using [[bowtie_seq]] or other mapping
 tools that output the following keys:
 
   * STRAND
@@ -45,7 +45,7 @@ S_END: 20937
 ## Usage
 
 ```
-... | assemble_contigs [options]
+... | assemble_contigs [[options]]
 ```
 
 ## Options
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble_contigs] is part of the Biopieces framework.
+[[assemble_contigs]] is part of the Biopieces framework.
 
 http://www.biopieces.org

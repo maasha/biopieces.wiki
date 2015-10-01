@@ -4,20 +4,20 @@
 
 ## Description
 
-[plot_lendist] uses a specified key to plot a histogram where each column is the
+[[plot_lendist]] uses a specified key to plot a histogram where each column is the
 value of the key, and the height of the column indicates the number of records with this value.
-This is almost the same as [plot_histogram] generates nicer x-axis intervals.
+This is almost the same as [[plot_histogram]] generates nicer x-axis intervals.
 Plotting is done using GNUplot which allows for different types of output the default one being
 crufty ASCII graphics.
 
-GNUplot must be installed for [plot_lendist] to work. Read more here:
+GNUplot must be installed for [[plot_lendist]] to work. Read more here:
 
 http://www.gnuplot.info/
 
 ## Usage
 
 ```
-... | plot_lendist [options]
+... | plot_lendist [[options]]
 ```
 
 ## Options
@@ -40,7 +40,7 @@ http://www.gnuplot.info/
 ## Examples
 
 To generate a ASCII graphics length distrubution you merely need to pipe the stream
-through [plot_lendist]:
+through [[plot_lendist]]:
 
 ```
 read_fasta -i test.fna | plot_lendist -xk SEQ_LEN
@@ -94,9 +94,9 @@ http://www.inkscape.org/
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[plot_histogram]
+[[plot_histogram]]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot_lendist] is part of the Biopieces framework.
+[[plot_lendist]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,7 +2,7 @@
 
 ## Description
 
-[read_fasta] read in sequence entries from FASTA files. Each sequence entry consists of a
+[[read_fasta]] read in sequence entries from FASTA files. Each sequence entry consists of a
 sequence name prefixed by a '>' followed by the sequence name on a line of its own, followed
 by one or my lines of sequence until the next entry or the end of the file. The resulting
 biopiece record consists of the following record type:
@@ -23,7 +23,7 @@ http://en.wikipedia.org/wiki/Fasta_format
 ## Usage
 
 ```
-read_fasta [options] -i <FASTA file(s)>
+read_fasta [[options]] -i <FASTA file(s)>
 ```
 
 ## Options
@@ -66,9 +66,9 @@ read_fasta -i '*.fna'
 
 ## See also
 
-[read_align]
+[[read_align]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -86,6 +86,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_fasta] is part of the Biopieces framework.
+[[read_fasta]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,7 +4,7 @@
 
 ## Description
 
-[blat_seq] uses the UCSC Genome Browser's BLAT to search all sequences in the stream for
+[[blat_seq]] uses the UCSC Genome Browser's BLAT to search all sequences in the stream for
 matches in a specified database .
 The sequence type of the query sequences is guessed automagically.
 
@@ -38,7 +38,7 @@ S_END: 83789
 ---
 ```
 
-BLAT must be installed in order for [blat_seq] to work.
+BLAT must be installed in order for [[blat_seq]] to work.
 
 Read more here:
 
@@ -47,7 +47,7 @@ http://genome.ucsc.edu/FAQ/FAQblat.html#blat3
 ## Usage
 
 ```
-... | blat_seq [options] -d <database> | -g <genome>
+... | blat_seq [[options]] -d <database> | -g <genome>
 ```
 
 ## Options
@@ -77,25 +77,25 @@ To BLAT sequences against a FASTA file do:
 read_fasta -i query_sequences.fna | blat_seq -d subject_sequences.fna
 ```
 
-To BLAT sequences against a genome previously formatted with [format_genome], do:
+To BLAT sequences against a genome previously formatted with [[format_genome]], do:
 
 ```
 read_fasta -i query_sequences.fna | blat_seq -g <genome>
 ```
 
-Use [write_psl] to output data in BLATs native format.
+Use [[write_psl]] to output data in BLATs native format.
 
-To list avalible genomes use [list_genomes].
+To list avalible genomes use [[list_genomes]].
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[format_genome]
+[[format_genome]]
 
-[write_psl]
+[[write_psl]]
 
-[list_genomes]
+[[list_genomes]]
 
 ## Author
 
@@ -113,6 +113,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[blat_seq] is part of the Biopieces framework.
+[[blat_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -2,12 +2,12 @@
 
 ## Description
 
-[remove_indels] removes indels (`~-.` characters) from sequences in the stream.
+[[remove_indels]] removes indels (`~-.` characters) from sequences in the stream.
 
 ## Usage
 
 ```
-... | remove_indels [options]
+... | remove_indels [[options]]
 ```
 
 ## Options
@@ -29,9 +29,9 @@ To remove indels, do:
 
 ## See also
 
-[transliterate_seq]
+[[transliterate_seq]]
 
-[transliterate_vals]
+[[transliterate_vals]]
 
 ## Author
 
@@ -49,6 +49,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove_indels] is part of the Biopieces framework.
+[[remove_indels]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,7 +4,7 @@
 
 ## Description
 
-[write_fasta] writes sequence from the data stream in FASTA format. However,
+[[write_fasta]] writes sequence from the data stream in FASTA format. However,
 a FASTA entry will only be written if a SEQ key and a SEQ_NAME key is present.
 If a SEQ key is present and not SEQ_NAME, then the Q_ID key will be used as
 SEQ_NAME - if such a key is found.
@@ -16,7 +16,7 @@ http://en.wikipedia.org/wiki/Fasta_format
 ## Usage
 
 ```
-... | write_fasta [options]
+... | write_fasta [[options]]
 ```
 
 ## Options
@@ -54,7 +54,7 @@ Write zipped entries to file 'test.fna.gz'.
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_fasta] is part of the Biopieces framework.
+[[write_fasta]] is part of the Biopieces framework.
 
 http://www.biopieces.org

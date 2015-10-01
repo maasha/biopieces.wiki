@@ -2,19 +2,19 @@
 
 ## Description
 
-[fold_seq] fold nucleotide sequence into secodary structure, which is useful to illustrate
+[[fold_seq]] fold nucleotide sequence into secodary structure, which is useful to illustrate
 e.g. miRNA hairpins. The resulting folding information may be uploaded to a custom UCSC Genome
 Browser track ).
 
-[fold_seq] currently uses RNAfold from the Vienna package as folding engine. RNAfold must be
-installed for [fold_seq] to work. Read more about RNAfold here:
+[[fold_seq]] currently uses RNAfold from the Vienna package as folding engine. RNAfold must be
+installed for [[fold_seq]] to work. Read more about RNAfold here:
 
 http://www.tbi.univie.ac.at/RNA/
 
 ## Usage
 
 ```
-... | fold_seq [options]
+... | fold_seq [[options]]
 ```
 
 ## Options
@@ -35,7 +35,7 @@ Consider the following RNA sequence entry in FASTA format from the file `test.fn
 UUCAGCCUUUGAGAGUUCCAUGCUUCCUUGCAUUCAAUAGUUAUAUUCAAGCAUAUGGAAUGUAAAGAAGUAUGGAGCGAAAUCUGGCGAG
 ```
 
-We can read that file with [read_fasta]:
+We can read that file with [[read_fasta]]:
 
 ```
 read_fasta -i test.fna | fold_seq
@@ -52,7 +52,7 @@ CONF: 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
 ```
 
 The resulting record contains the secondary structure in Stockholm format as the value to SEC_STRUCT.
-Also, the FREE_ENERGY key is useful for selecting good structures. [grab] is your friend. The CONF key
+Also, the FREE_ENERGY key is useful for selecting good structures. [[grab]] is your friend. The CONF key
 holds confidence information for the folding at any given position (not used, so set to 1s).
 
 Now, if you have a fully configure UCSC Genome Browser system installed, it is possible to upload secondary
@@ -69,15 +69,15 @@ Genome Browser.
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[upload_to_ucsc]
+[[upload_to_ucsc]]
 
-[grab]
+[[grab]]
 
-[read_bed]
+[[read_bed]]
 
-[get_genome_seq]
+[[get_genome_seq]]
 
 ## Author
 
@@ -95,6 +95,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[fold_seq] is part of the Biopieces framework.
+[[fold_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

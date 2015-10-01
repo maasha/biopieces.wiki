@@ -4,9 +4,9 @@
 
 ## Description
 
-NB! [remove_adaptor] instead!
+NB! [[remove_adaptor]] instead!
 
-If you want to remove the adaptor sequence from sequences in the stream you can use [remove_adaptor] which will
+If you want to remove the adaptor sequence from sequences in the stream you can use [[remove_adaptor]] which will
 locate and remove the adaptor allowing for a number of mismatches (but no indels).
 
 The remove modes available are:
@@ -24,7 +24,7 @@ NB! Only the first occurrence of the adaptor in any one sequence is located.
 ## Usage
 
 ```
-... | remove_adaptor [options]
+... | remove_adaptor [[options]]
 ```
 
 ## Options
@@ -57,7 +57,7 @@ GTTGTAAAGCTCTTTTGTCCtggaATCtTaTGc
 GTAGGATGAGTGACTACTCAAaTCGTATGCCGT
 ```
 
-To locate the following standard Solexa 3' adaptor TCGTATGCCGTCTTCTGCTTG use [remove_adaptor]
+To locate the following standard Solexa 3' adaptor TCGTATGCCGTCTTCTGCTTG use [[remove_adaptor]]
 with the first part of the adaptor and allow for two mismatches with the `-m` switch:
 
 ```
@@ -66,7 +66,7 @@ read_fasta -i test.fna| remove_adaptor -a TCGTATGCC -m 2
 
 The resulting output will have the adaptor sequence removed if it was found. Also an
 ADAPTOR_POS keys is added to the records. An ADAPTOR_POS of -1 indicates that no adaptor
-sequence was found and can be used with [grab].
+sequence was found and can be used with [[grab]].
 
 ```
 SEQ: GAGGAAGAAGGAATATTTA
@@ -155,11 +155,11 @@ SEQ_LEN: 33
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[grab]
+[[grab]]
 
-[write_fasta]
+[[write_fasta]]
 
 ## Author
 
@@ -177,6 +177,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove_adaptor] is part of the Biopieces framework.
+[[remove_adaptor]] is part of the Biopieces framework.
 
 http://www.biopieces.org

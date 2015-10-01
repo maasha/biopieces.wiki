@@ -2,7 +2,7 @@
 
 ## Description
 
-[write_bed] outputs BED (Browser Extensible Data) records from the stream.
+[[write_bed]] outputs BED (Browser Extensible Data) records from the stream.
 The BED format consists of up to 12 columns, where the first three are mandatory.
 
   1. CHR - the name of the chromosome.
@@ -20,11 +20,11 @@ The BED format consists of up to 12 columns, where the first three are mandatory
 
 Records can be written to BED format if the REC_TYPE is either:
 
-  * BED - from [read_bed]
-  * PSL - from [read_psl]
-  * PATSCAN - from [patscan_seq]
-  * BLAST - from [read_blast_tab]
-  * VMATCH - from [vmatch_seq]
+  * BED - from [[read_bed]]
+  * PSL - from [[read_psl]]
+  * PATSCAN - from [[patscan_seq]]
+  * BLAST - from [[read_blast_tab]]
+  * VMATCH - from [[vmatch_seq]]
 
 ... and if S_ID key begins with 'chr'.
 
@@ -39,7 +39,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format1
 ## Usage
 
 ```
-... | write_bed [options]
+... | write_bed [[options]]
 ```
 
 ## Options
@@ -78,19 +78,19 @@ have been modified:
 
 ## See also
 
-[read_bed]
+[[read_bed]]
 
-[read_psl]
+[[read_psl]]
 
-[blat_seq]
+[[blat_seq]]
 
-[patscan_seq]
+[[patscan_seq]]
 
-[read_blast_tab]
+[[read_blast_tab]]
 
-[blast_seq]
+[[blast_seq]]
 
-[vmatch_seq]
+[[vmatch_seq]]
 
 ## Author
 
@@ -108,6 +108,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_bed] is part of the Biopieces framework.
+[[write_bed]] is part of the Biopieces framework.
 
 http://www.biopieces.org

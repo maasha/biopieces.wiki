@@ -4,14 +4,14 @@
 
 ## Description
 
-[count_records] count the number of records in the stream and outputs the count as a
-record who's count is _not_ included. Using [count_recrods] with the `-x` switch is
+[[count_records]] count the number of records in the stream and outputs the count as a
+record who's count is _not_ included. Using [[count_recrods]] with the `-x` switch is
 a lot faster because this prevents the need for parsing and emitting the records.
 
 ## Usage
 
 ```
-... | count_records [options]
+... | count_records [[options]]
 ```
 
 ## Options
@@ -42,7 +42,7 @@ RECORDS_COUNT: 1234
 
 ## See also
 
-[count_vals]
+[[count_vals]]
 
 ## Author
 
@@ -60,6 +60,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[count_records] is part of the Biopieces framework.
+[[count_records]] is part of the Biopieces framework.
 
 http://www.biopieces.org

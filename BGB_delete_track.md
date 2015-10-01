@@ -4,12 +4,12 @@
 
 ## Description
 
-[BGB_delete_track] deletes a specified track from the Biopieces Genome Browser (BGB).
+[[BGB_delete_track]] deletes a specified track from the Biopieces Genome Browser (BGB).
 
 ## Usage
 
 ```
-BGB_delete_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [options]
+BGB_delete_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [[options]]
 ```
 
 ## Options
@@ -34,13 +34,13 @@ BGB_delete_track -u maasha -c Bacteria -g S.aureus_COL -a 2006-02-21 -t 05_GenBa
 
 ## See also
 
-[BGB_list]
+[[BGB_list]]
 
-[BGB_read_track]
+[[BGB_read_track]]
 
-[BGB_upload]
+[[BGB_upload]]
 
-[BGB_intersect]
+[[BGB_intersect]]
 
 ## Author
 
@@ -58,6 +58,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[BGB_delete_track] is part of the Biopieces framework.
+[[BGB_delete_track]] is part of the Biopieces framework.
 
 http://www.biopieces.org

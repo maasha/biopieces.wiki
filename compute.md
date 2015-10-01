@@ -4,14 +4,14 @@
 
 ## Description
 
-[compute] can be used to perform computations on records in stream, whether you
+[[compute]] can be used to perform computations on records in stream, whether you
 want to add some constant to specific keys - or if you want to substract the
 values of sets of keys.
 
 ## Usage
 
 ```
-... | compute [options]
+... | compute [[options]]
 ```
 
 ## Options
@@ -75,7 +75,7 @@ To add bogus quality SCORES to sequence type entries ala FASTQ format do:
 
 ## See also
 
-[bioscript]
+[[bioscript]]
 
 ## Author
 
@@ -93,6 +93,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[compute] is part of the Biopieces framework.
+[[compute]] is part of the Biopieces framework.
 
 http://www.biopieces.org

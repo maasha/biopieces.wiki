@@ -41,7 +41,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 ## Usage
 
 ```
-... | write_kiss [options]
+... | write_kiss [[options]]
 ```
 
 ## Options
@@ -64,7 +64,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 
 ## See also
 
-[read_kiss]
+[[read_kiss]]
 
 ## Author
 
@@ -82,6 +82,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write_kiss] is part of the Biopieces framework.
+[[write_kiss]] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -4,18 +4,18 @@
 
 ## Description
 
-[assemble_seq_velvet] assembles sequence in the stream using Velvet and outputs the contig sequences
+[[assemble_seq_velvet]] assembles sequence in the stream using Velvet and outputs the contig sequences
 from the best assembly chosen as the one with the highest N50.
 
 A number of assemblies are created. Different k-mer lengths give very different assembly results and
 all uneven k-mer sizes from 19 to 31 are used per default.
 
-An assembly directory must be speficied, and [assemble_seq_velvet] leaves the original assemblies
+An assembly directory must be speficied, and [[assemble_seq_velvet]] leaves the original assemblies
 files in this directory.
 
 Consult the Velvet documentation for more information.
 
-Velvet must be installed in order for [assemble_seq_velvet] to work.
+Velvet must be installed in order for [[assemble_seq_velvet]] to work.
 
 Read more here:
 
@@ -24,7 +24,7 @@ http://www.ebi.ac.uk/~zerbino/velvet/
 ## Usage
 
 ```
-... | assemble_seq_velvet [options] <dir>
+... | assemble_seq_velvet [[options]] <dir>
 ```
 
 ## Options
@@ -45,10 +45,10 @@ http://www.ebi.ac.uk/~zerbino/velvet/
 ## Examples
 
 In the below example illustrates a de-novo assembly of a Lactococcus lactus strain.
-The sequences are read with [read_fastq] before
-being piped to [assemble_seq_velvet]. Following the assembly, the contigs are written to
-file in FASTA format with [write_fasta] and finally the contig sequences are analyzed
-with [analyze_assembly]:
+The sequences are read with [[read_fastq]] before
+being piped to [[assemble_seq_velvet]]. Following the assembly, the contigs are written to
+file in FASTA format with [[write_fasta]] and finally the contig sequences are analyzed
+with [[analyze_assembly]]:
 
 ```
 read_fastq -i Lactococcus_NCDO0505.fq |
@@ -66,21 +66,21 @@ COUNT: 5308
 ---
 ```
 
-Note that verbose output from [assemble_seq_velvet] is enabled with the `-v` switch.
+Note that verbose output from [[assemble_seq_velvet]] is enabled with the `-v` switch.
 
 ## See also
 
-[read_fastq]
+[[read_fastq]]
 
-[trim_seq]
+[[trim_seq]]
 
-[write_fasta]
+[[write_fasta]]
 
-[analyze_assembly]
+[[analyze_assembly]]
 
-[assemble_seq_idba]
+[[assemble_seq_idba]]
 
-[assemble_seq_ray]
+[[assemble_seq_ray]]
 
 ## Author
 
@@ -98,6 +98,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble_seq_velvet] is part of the Biopieces framework.
+[[assemble_seq_velvet]] is part of the Biopieces framework.
 
 http://www.biopieces.org

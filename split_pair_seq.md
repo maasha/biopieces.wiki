@@ -4,14 +4,14 @@
 
 ## Description
 
-[split_pair_seq]. Sequence names must be in
+[[split_pair_seq]]. Sequence names must be in
 either Illumina1.3/1.5 format trailing a `/1` or `/2` or Illumina1.8 containing ` 1:` or ` 2:`. A sequence split into
 two will be output as two records where the first will be named with `1` and the second with `2`.
 
 ## Usage
 
 ```
-... | split_pair_seq [options]
+... | split_pair_seq [[options]]
 ```
 
 ## Options
@@ -25,7 +25,7 @@ two will be output as two records where the first will be named with `1` and the
 
 ## Examples
 
-Consider the following Biopiece records created with [merge_pair_seq]:
+Consider the following Biopiece records created with [[merge_pair_seq]]:
 
 ```
 SEQ_NAME: M01168:16:000000000-A1R9L:1:1101:14862:1868 1:N:0:14
@@ -51,7 +51,7 @@ SEQ_LEN_RIGHT: 20
 ---
 ```
 
-These can be split using [split_pair_seq]:
+These can be split using [[split_pair_seq]]:
 
 ```
 ... merge_pair_seq | split_pair_seq 
@@ -90,11 +90,11 @@ SCORES: ??,<??B?BB?BBBBBFF?F
 
 ## See also
 
-[read_fastq]
+[[read_fastq]]
 
-[merge_pair_seq]
+[[merge_pair_seq]]
 
-[join_seq]
+[[join_seq]]
 
 ## Author
 
@@ -113,6 +113,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split_pair_seq] is part of the Biopieces framework.
+[[split_pair_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

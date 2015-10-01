@@ -2,12 +2,12 @@
 
 ## Description
 
-Genomes are formatted with [format_genome].
+Genomes are formatted with [[format_genome]].
 
 ## Usage
 
 ```
-list_genomes [options]
+list_genomes [[options]]
 ```
 
 ## Options
@@ -19,7 +19,7 @@ list_genomes [options]
 
 ## Examples
 
-To list available genomes and genome indexes of various types use [list_genomes]:
+To list available genomes and genome indexes of various types use [[list_genomes]]:
 
 ```
 list_genomes
@@ -125,7 +125,7 @@ BP_DATA/
 
 ## See also
 
-[format_genome]
+[[format_genome]]
 
 ## Author
 
@@ -143,6 +143,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[list_genomes] is part of the Biopieces framework.
+[[list_genomes]] is part of the Biopieces framework.
 
 http://www.biopieces.org

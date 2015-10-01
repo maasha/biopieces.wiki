@@ -8,24 +8,24 @@ The Biopieces Genome Browser (BGB) was developed for browsing prokaryotic genome
 allow browsing of eukaryotic genomes, even though some performance optimizations probably are in order.
 
 A genome browser is a must for any genomic researcher, and several genome browsers exists such as the
-[UCSC Genome Browser](http://genome.ucsc.edu/), [Ensembl](http://www.ensembl.org/index.html),
-and [Gbrowse](http://gmod.org/wiki/Gbrowse). However, these browsers are either optimized for eukaryotic organisms,
+[UCSC Genome Browser](http://genome.ucsc.edu/), [[Ensembl]](http://www.ensembl.org/index.html),
+and [[Gbrowse]](http://gmod.org/wiki/Gbrowse). However, these browsers are either optimized for eukaryotic organisms,
 or are complex to setup, configure, and maintain - and finally, it is painful to install custom genomes and tracks.
-Recently, [Jbrowse](http://jbrowse.org/) have been launched as an alternative to [Gbrowse](http://gmod.org/wiki/Gbrowse),
+Recently, [[Jbrowse]](http://jbrowse.org/) have been launched as an alternative to [[Gbrowse]](http://gmod.org/wiki/Gbrowse),
 and while the browsing experience is superior the installation of new genomes and custom tracks is still a mess.
 
-The BGB is a temporary solution until the day [Jbrowse](http://jbrowse.org/) hopefully matures and allows easy installation of
+The BGB is a temporary solution until the day [[Jbrowse]](http://jbrowse.org/) hopefully matures and allows easy installation of
 new genomes, manipulation of custom tracks, and fine-grained permission control of who can browse what.
 
 In BGB the addition of new genomes and manipulation of custom tracks are done using Biopieces.
 
 # Features
 
-  * Simple installation of new genomes using [BGB_upload].
-  * Simple addition of custom tracks using [BGB_upload].
-  * Simple removal of custom trakc using [BGB_delete_track].
-  * Intersection of custom tracks using [BGB_intersect].
-  * All tracks can be listed with [BGB_list].
+  * Simple installation of new genomes using [[BGB_upload]].
+  * Simple addition of custom tracks using [[BGB_upload]].
+  * Simple removal of custom trakc using [[BGB_delete_track]].
+  * Intersection of custom tracks using [[BGB_intersect]].
+  * All tracks can be listed with [[BGB_list]].
   * Simple Browser interface allowing moving, zooming, and centering.
   * Export of features as DNA sequence.
   * Searching for features using REGEXP.

@@ -19,7 +19,7 @@ of up to 12 columns, where the first three are mandatory.
   1. BLOCKSIZES - list of block sizes.
   1. Q_BEGS - list of block begins.
 
-Furthermore, an extra three helper columns are added to the record by [read_bed]:
+Furthermore, an extra three helper columns are added to the record by [[read_bed]]:
 
   1. REC_TYPE - the type of record, here BED.
   1. BED_LEN  - the length of the entire feature.
@@ -53,7 +53,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format1
 ## Usage
 
 ```
-read_bed [options] -i <BED file(s)>
+read_bed [[options]] -i <BED file(s)>
 ```
 
 ## Options
@@ -111,7 +111,7 @@ read_bed -i '*.bed'
 
 ## See also
 
-[write_bed]
+[[write_bed]]
 
 ## Author
 
@@ -129,6 +129,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read_bed] is part of the Biopieces framework.
+[[read_bed]] is part of the Biopieces framework.
 
 http://www.biopieces.org

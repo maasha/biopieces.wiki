@@ -2,7 +2,7 @@
 
 ## Description
 
-[analyze_tags] creates a sequence tag length and clone count distribution.
+[[analyze_tags]] creates a sequence tag length and clone count distribution.
 The distribution consists of three columns or record keys:
 
   * TAG_LEN
@@ -17,7 +17,7 @@ or Q_ID e.g. GPL4738_GSM154618_4_8 has a clone count of 8.
 ## Usage
 
 ```
-... | analyze_tags [options]
+... | analyze_tags [[options]]
 ```
 
 ## Options
@@ -56,8 +56,8 @@ TCACTGGGCTTTGTTTATCTCA
 TATCACAGCCAGCTTTGATGAGCT
 ```
 
-To read the sequences use [read_fasta] and
-write the output with [write_tab]:
+To read the sequences use [[read_fasta]] and
+write the output with [[write_tab]]:
 
 ```
 read_fasta -i test.fna | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONES
@@ -86,8 +86,8 @@ chr2L   8594716 8594743 GPL6817_GSM286603_19_2  145     +
 chr2L   16160570        16160597        GPL6817_GSM286603_19_2  145     +
 ```
 
-To read the BED entries use [read_bed] and
-write the output with [write_tab];
+To read the BED entries use [[read_bed]] and
+write the output with [[write_tab]];
 
 ```
 read_bed -i test.bed | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONES
@@ -102,11 +102,11 @@ read_bed -i test.bed | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONE
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[read_bed]
+[[read_bed]]
 
-[write_tab]
+[[write_tab]]
 
 ## Author
 
@@ -124,6 +124,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze_tags] is part of the Biopieces framework.
+[[analyze_tags]] is part of the Biopieces framework.
 
 http://www.biopieces.org

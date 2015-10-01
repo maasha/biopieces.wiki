@@ -4,13 +4,13 @@
 
 ## Description
 
-[length_seq] determines the length of each sequence in the stream and add this to the
+[[length_seq]] determines the length of each sequence in the stream and add this to the
 `SEQ_LEN` key.
 
 ## Usage
 
 ```
-... | length_seq [options]
+... | length_seq [[options]]
 ```
 
 ## Options
@@ -32,8 +32,8 @@ test1	ACGACGAGCATGCA
 test2	ACGACTACCTG
 ```
 
-We can read in this table using [read_tab] and then pipe the
-stream though [length_seq]:
+We can read in this table using [[read_tab]] and then pipe the
+stream though [[length_seq]]:
 
 ```
 read_tab -i test.tab | length_seq 
@@ -50,7 +50,7 @@ SEQ_LEN: 11
 
 ## See also
 
-[read_tab]
+[[read_tab]]
 
 ## Author
 
@@ -68,6 +68,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[length_seq] is part of the Biopieces framework.
+[[length_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

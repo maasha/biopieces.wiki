@@ -2,14 +2,14 @@
 
 ## Description
 
-[shuffle_seq] shuffles the residue order within each sequence in the stream.
+[[shuffle_seq]] shuffles the residue order within each sequence in the stream.
 The shuffling is completely random and there is no need for additional piping
-of the stream through [shuffle_seq].
+of the stream through [[shuffle_seq]].
 
 ## Usage
 
 ```
-... | shuffle_seq [options]
+... | shuffle_seq [[options]]
 ```
 
 ## Options
@@ -43,9 +43,9 @@ SEQ_LEN: 24
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[random_records]
+[[random_records]]
 
 ## Author
 
@@ -63,6 +63,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[shuffle_seq] is part of the Biopieces framework.
+[[shuffle_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

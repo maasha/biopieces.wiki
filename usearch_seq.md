@@ -4,7 +4,7 @@
 
 ## Description
 
-Sequences in the stream can be used to query a database in a FASTA file [usearch_seq].
+Sequences in the stream can be used to query a database in a FASTA file [[usearch_seq]].
 The resulting hit records will look like this:
 
 ```
@@ -27,7 +27,7 @@ STRAND: -
 
 Global and local search programs are available. Both strands are searched.
 
-Usearch v7.0.1001 or later must be installed in order for [usearch_seq] to work.
+Usearch v7.0.1001 or later must be installed in order for [[usearch_seq]] to work.
 
 Read more here:
 
@@ -36,7 +36,7 @@ http://www.drive5.com/usearch/
 ## Usage
 
 ```
-... | usearch_seq [options]
+... | usearch_seq [[options]]
 ```
 
 ## Options
@@ -70,9 +70,9 @@ read_fasta -i query.fna | usearch_seq -p local -d database.fna -i 0.9
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[uclust_seq]
+[[uclust_seq]]
 
 ## Author
 
@@ -90,6 +90,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[usearch_seq] is part of the Biopieces framework.
+[[usearch_seq]] is part of the Biopieces framework.
 
 http://www.biopieces.org

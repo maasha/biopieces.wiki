@@ -4,7 +4,7 @@
 
 ## Description
 
-[find_barcodes] can be used to find and remove barcodes in the stream. Barcodes are DNA tags of 6-11
+[[find_barcodes]] can be used to find and remove barcodes in the stream. Barcodes are DNA tags of 6-11
 bases that are added to experiements allowing for simultaniously sequencing of multiple
 experiments, which can then be seperated after sequencing based on the barcodes.
 
@@ -12,7 +12,7 @@ For the Roche 454 platform the barcodes are called MID tags and begin after the 
 
 have build-in barcodes for the Roche Genome Sequencing MIDs (GSMID) and Rapid Library MIDs (RLMID).
 
-[find_barcodes] allow for up to 2 mismatches in the barcode sequence.
+[[find_barcodes]] allow for up to 2 mismatches in the barcode sequence.
 
 It is possible to supply a list of names/barcodes in an external file using the `-b` switch.
 The external file should be formatted with one name/barcode per line seperated by whitespace like
@@ -41,7 +41,7 @@ BARCODE_MISMATCHES: 0
 ## Usage
 
 ```
-... | find_barcodes [options]
+... | find_barcodes [[options]]
 ```
 
 ## Options
@@ -243,9 +243,9 @@ BARCODE_MISMATCHES: 2
 
 ## See also
 
-[read_fasta]
+[[read_fasta]]
 
-[write_fasta_files]
+[[write_fasta_files]]
 
 ## Author
 
@@ -263,6 +263,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find_barcodes] is part of the Biopieces framework.
+[[find_barcodes]] is part of the Biopieces framework.
 
 http://www.biopieces.org
