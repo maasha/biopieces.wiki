@@ -1,8 +1,8 @@
-# Biopiece: length\_vals
+# Biopiece: length_vals
 
 ## Description
 
-[length\_vals] appends the length of the value for specified keys for each record.
+[length_vals] appends the length of the value for specified keys for each record.
 For each specified key, key of the type `<key>_LEN` with the value length is added
 to the record.
 
@@ -32,8 +32,8 @@ Dog     45
 Mouse   6
 ```
 
-To find the length of all values in both columns, read in the table with [read\_tab] and then pipe
-to [length\_vals]:
+To find the length of all values in both columns, read in the table with [read_tab] and then pipe
+to [length_vals]:
 
 ```
 read_tab -i test.tab | length_vals -k V0,V1   
@@ -57,15 +57,15 @@ V1: 6
 
 ## See also
 
-[sum\_vals]
+[sum_vals]
 
-[min\_vals]
+[min_vals]
 
-[max\_vals]
+[max_vals]
 
-[mean\_vals]
+[mean_vals]
 
-[analyze\_vals]
+[analyze_vals]
 
 ## Author
 
@@ -83,6 +83,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[length\_vals] is part of the Biopieces framework.
+[length_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

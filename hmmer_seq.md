@@ -1,10 +1,10 @@
 ﻿#summary HMMER search sequences in the stream against a specified database.
 
-# Biopiece: hmmer\_seq
+# Biopiece: hmmer_seq
 
 ## Description
 
-[hmmer\_seq] uses HMMER to search for protein motifs in peptide sequeces in the stream
+[hmmer_seq] uses HMMER to search for protein motifs in peptide sequeces in the stream
 using a specified database of motif models.
 
 The resulting records look like this:
@@ -33,7 +33,7 @@ DESC: -
 ---
 ```
 
-HMMER v. 3.0 or later must be installed for [hmmer\_seq] to work. Read more about HMMER here:
+HMMER v. 3.0 or later must be installed for [hmmer_seq] to work. Read more about HMMER here:
 
 http://hmmer.janelia.org/
 
@@ -56,7 +56,7 @@ http://hmmer.janelia.org/
 
 ## Examples
 
-To locate the protein domains in the sequences in the FASTA file `test.faa` using [hmmer\_seq] do:
+To locate the protein domains in the sequences in the FASTA file `test.faa` using [hmmer_seq] do:
 
 ```
 read_fasta -i test.faa | hmmer_seq -d $BP_DATA/Pfam/Pfam-A.hmm
@@ -64,7 +64,7 @@ read_fasta -i test.faa | hmmer_seq -d $BP_DATA/Pfam/Pfam-A.hmm
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
 ## Author
 
@@ -82,6 +82,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[hmmer\_seq] is part of the Biopieces framework.
+[hmmer_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

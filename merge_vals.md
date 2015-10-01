@@ -1,10 +1,10 @@
 ﻿#summary Merge values of keys in a record.
 
-# Biopiece: merge\_vals
+# Biopiece: merge_vals
 
 ## Description
 
-[merge\_vals] merges the values of a list of keys using a delimiter and saves the new value
+[merge_vals] merges the values of a list of keys using a delimiter and saves the new value
 as value of the first key.
 
 ## Usage
@@ -41,7 +41,7 @@ BED_COLS: 6
 ---
 ```
 
-To merge the values so that the Q\_ID is joined with CHR, CHR\_BEG and CHR\_END, do:
+To merge the values so that the Q_ID is joined with CHR, CHR_BEG and CHR_END, do:
 
 ```
 ... | merge_vals -k Q_ID,CHR,CHR_BEG,CHR_END
@@ -60,9 +60,9 @@ CHR: chr4
 
 ## See also
 
-[rename\_keys]
+[rename_keys]
 
-[remove\_keys]
+[remove_keys]
 
 ## Author
 
@@ -80,6 +80,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[merge\_vals] is part of the Biopieces framework.
+[merge_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

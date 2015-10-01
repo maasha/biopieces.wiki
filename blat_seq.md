@@ -1,10 +1,10 @@
 ﻿#summary BLAT sequences in the stream against a genome.
 
-# Biopiece: blat\_seq
+# Biopiece: blat_seq
 
 ## Description
 
-[blat\_seq] uses the UCSC Genome Browser's BLAT to search all sequences in the stream for
+[blat_seq] uses the UCSC Genome Browser's BLAT to search all sequences in the stream for
 matches in a specified database .
 The sequence type of the query sequences is guessed automagically.
 
@@ -38,7 +38,7 @@ S_END: 83789
 ---
 ```
 
-BLAT must be installed in order for [blat\_seq] to work.
+BLAT must be installed in order for [blat_seq] to work.
 
 Read more here:
 
@@ -77,25 +77,25 @@ To BLAT sequences against a FASTA file do:
 read_fasta -i query_sequences.fna | blat_seq -d subject_sequences.fna
 ```
 
-To BLAT sequences against a genome previously formatted with [format\_genome], do:
+To BLAT sequences against a genome previously formatted with [format_genome], do:
 
 ```
 read_fasta -i query_sequences.fna | blat_seq -g <genome>
 ```
 
-Use [write\_psl] to output data in BLATs native format.
+Use [write_psl] to output data in BLATs native format.
 
-To list avalible genomes use [list\_genomes].
+To list avalible genomes use [list_genomes].
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[format\_genome]
+[format_genome]
 
-[write\_psl]
+[write_psl]
 
-[list\_genomes]
+[list_genomes]
 
 ## Author
 
@@ -113,6 +113,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[blat\_seq] is part of the Biopieces framework.
+[blat_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

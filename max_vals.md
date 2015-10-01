@@ -1,10 +1,10 @@
 ﻿#summary Find the maximum values in the stream for given keys.
 
-# Biopiece: max\_vals
+# Biopiece: max_vals
 
 ## Description
 
-[max\_vals] find the maximum values for given keys outputting a
+[max_vals] find the maximum values for given keys outputting a
 record with keys of the type `<key>_MAX` with the maximum as values.
 
 ## Usage
@@ -36,8 +36,8 @@ Dog     45      81      6;7;8
 Mouse   6       5       9
 ```
 
-To find the maximum value in the second column, read in the table with [read\_tab] and then pipe
-to [max\_vals]:
+To find the maximum value in the second column, read in the table with [read_tab] and then pipe
+to [max_vals]:
 
 ```
 read_tab -i test.tab | max_vals -k V1 -x
@@ -85,15 +85,15 @@ V1: 6
 
 ## See also
 
-[sum\_vals]
+[sum_vals]
 
-[min\_vals]
+[min_vals]
 
-[mean\_vals]
+[mean_vals]
 
-[median\_vals]
+[median_vals]
 
-[analyze\_vals]
+[analyze_vals]
 
 ## Author
 
@@ -111,6 +111,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[max\_vals] is part of the Biopieces framework.
+[max_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

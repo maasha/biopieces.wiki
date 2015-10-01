@@ -1,8 +1,8 @@
-# Biopiece: lowercase\_seq
+# Biopiece: lowercase_seq
 
 ## Description
 
-[lowercase\_seq] changes all uppercase letter in sequences to lowercase letters.
+[lowercase_seq] changes all uppercase letter in sequences to lowercase letters.
 
 ## Usage
 
@@ -28,7 +28,7 @@ Consider the following sequence entry in FASTA format in the file `test.fna`:
 ACGACGCATNNNNNNactgatcga
 ```
 
-To read in this sequence use [read\_fasta] to lowercase all letters:
+To read in this sequence use [read_fasta] to lowercase all letters:
 
 ```
 read_fasta -i test.fna | lowercase_seq
@@ -41,15 +41,15 @@ SEQ_LEN: 24
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[uppercase\_seq]
+[uppercase_seq]
 
-[swapcase\_seq]
+[swapcase_seq]
 
-[transliterate\_seq]
+[transliterate_seq]
 
-[transliterate\_vals]
+[transliterate_vals]
 
 ## Author
 
@@ -67,6 +67,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[lowercase\_seq] is part of the Biopieces framework.
+[lowercase_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

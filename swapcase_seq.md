@@ -1,10 +1,10 @@
 ﻿#summary Swap lowercase sequence to uppercase and visa versa for all sequences in the stream.
 
-# Biopiece: swapcase\_seq
+# Biopiece: swapcase_seq
 
 ## Description
 
-[swapcase\_seq] changes all lowercase sequence to uppercase and visa versa for all sequences in the stream.
+[swapcase_seq] changes all lowercase sequence to uppercase and visa versa for all sequences in the stream.
 
 ## Usage
 
@@ -30,7 +30,7 @@ Consider the following sequence entry in FASTA format in the file `test.fna`:
 ACGACGCATNNNNNNactgatcga
 ```
 
-To read in this sequence use [read\_fasta] to change the case for all residues:
+To read in this sequence use [read_fasta] to change the case for all residues:
 
 ```
 read_fasta -i test.fna | swapcase_seq
@@ -43,15 +43,15 @@ SEQ_LEN: 24
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[lowercase\_seq]
+[lowercase_seq]
 
-[uppercase\_seq]
+[uppercase_seq]
 
-[transliterate\_seq]
+[transliterate_seq]
 
-[transliterate\_vals]
+[transliterate_vals]
 
 ## Author
 
@@ -69,6 +69,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[swapcase\_seq] is part of the Biopieces framework.
+[swapcase_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

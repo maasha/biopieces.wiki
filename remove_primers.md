@@ -1,11 +1,11 @@
 ﻿#summary Find and remove primers from sequences in the stream.
 
-# Biopiece: remove\_primers
+# Biopiece: remove_primers
 
 ## Description
 
 Locating and removing primers from amplicon data sets (PCR amplified regions - typically 16S rRNA)
-can be done with [remove\_primers] that will locate forward and reverse primers and remove these
+can be done with [remove_primers] that will locate forward and reverse primers and remove these
 from the sequence if found. It is possible to use ambiguity codes and allow for a given amount of
 mismatches, insertions, and deletions. If the forward primer is found `FORWARD_POS` and `FORWARD_LEN`
 keys are added to the record and the sequence and scores are trimmed. If the reverse primer is found
@@ -125,9 +125,9 @@ FORWARD_LEN: 19
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[find\_adaptor]
+[find_adaptor]
 
 ## Author
 
@@ -145,6 +145,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[remove\_primers] is part of the Biopieces framework.
+[remove_primers] is part of the Biopieces framework.
 
 http://www.biopieces.org

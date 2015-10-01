@@ -1,13 +1,13 @@
 ﻿#summary Write sequence type records to FASTQ files according to a specified key.
 
-# Biopiece: write\_fastq\_files
+# Biopiece: write_fastq_files
 
 ## Description
 
-[write\_fastq\_files] writes sequences from the data stream to multiple FASTQ files given a specified key.
+[write_fastq_files] writes sequences from the data stream to multiple FASTQ files given a specified key.
 All FASTQ type records containing the specified key will be written to files according to the value of the key.
 
-[write\_fastq\_files] supports gzip/bzip2 output.
+[write_fastq_files] supports gzip/bzip2 output.
 
 For more about the FASTQ format:
 
@@ -58,10 +58,10 @@ ffffcfffffded^eddddddbdcdeedcefecfefdffecabccBB`b`
 ```
 
 We can seperate these sequences into different files based on the trailing
-`/1` and `/2` in the sequence name by using first [read\_fastq] to scoop in
-the data, followed by [split\_vals] to obtain a key containing the values of
+`/1` and `/2` in the sequence name by using first [read_fastq] to scoop in
+the data, followed by [split_vals] to obtain a key containing the values of
 the trailing number - and then write files based on these by using
-[write\_fastq\_files]:
+[write_fastq_files]:
 
 ```
 read_fastq -i test.fastq | split_vals -k SEQ_NAME -d '/' | write_fastq_files -d Test_dir -k SEQ_NAME_1 
@@ -125,13 +125,13 @@ Test_dir/
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[split\_vals]
+[split_vals]
 
-[write\_fastq]
+[write_fastq]
 
-[write\_fastq\_files]
+[write_fastq_files]
 
 ## Author
 
@@ -149,6 +149,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_fastq\_files] is part of the Biopieces framework.
+[write_fastq_files] is part of the Biopieces framework.
 
 http://www.biopieces.org

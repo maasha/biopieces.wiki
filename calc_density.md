@@ -1,10 +1,10 @@
 ﻿#summary Count BED entries or accumulate SCOREs of BD entries within each sliding window over chromosome.
 
-# Biopiece: calc\_density
+# Biopiece: calc_density
 
 ## Description
 
-[calc\_density] read BED entries from stream and calculate the density (count or total SCOREs of BED entries) within each sliding window.
+[calc_density] read BED entries from stream and calculate the density (count or total SCOREs of BED entries) within each sliding window.
 
 ## Usage
 
@@ -34,7 +34,7 @@ Chr10	13032	13056
 Chr10	11351	11368
 ```
 
-To read in this BED file, use [read\_bed] to calculate density distribution over a chromosome:
+To read in this BED file, use [read_bed] to calculate density distribution over a chromosome:
 
 ```
 read_bed -i test.bed | calc_density -w 10000 -s 5000
@@ -58,10 +58,10 @@ WIN_DENSITY: 3
 ---
 ```
 
-All records piped into the calc\_density are kept and emitted ahead of its actual results, so that they can be used for other biopieces.
+All records piped into the calc_density are kept and emitted ahead of its actual results, so that they can be used for other biopieces.
 
 
-If a BED file contains SCORE field, calc\_density uses the SCORE for the density calculation.
+If a BED file contains SCORE field, calc_density uses the SCORE for the density calculation.
 
 For example, for a BED file (test2.bed) shown below:
 
@@ -72,7 +72,7 @@ Chr10   13032   13056	chr10_tag3	2
 Chr10   11351   11368	chr10_tag4	3
 ```
 
-The result of calc\_density is:
+The result of calc_density is:
 
 ```
 read_bed -i test2.bed | calc_density -w 10000 -s 5000
@@ -104,7 +104,7 @@ For example, for a BED file below (test3.bed):
 Chr10   37301   37325   Chr10_tag5      7
 ```
 
-The result of calc\_density is:
+The result of calc_density is:
 
 ```
 read_bed -i test3.bed | calc_density -w10000
@@ -135,7 +135,7 @@ WIN_DENSITY: 7
 
 ## See also
 
-[read\_bed]
+[read_bed]
 
 ## Author
 
@@ -153,6 +153,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[calc\_density] is part of the Biopieces framework.
+[calc_density] is part of the Biopieces framework.
 
 http://www.biopieces.org

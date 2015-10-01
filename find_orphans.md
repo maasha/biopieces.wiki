@@ -1,10 +1,10 @@
 ﻿#summary Find paired end orphan in records with sequence data.
 
-# Biopiece: find\_orphans
+# Biopiece: find_orphans
 
 ## Description
 
-[find\_orphans] can be used to detect orphans in paired end data records in the stream, where
+[find_orphans] can be used to detect orphans in paired end data records in the stream, where
 a member of a pair is missing. Detection is based on the sequence names which can
 either use the Illuina 1.5 scheme where names end on /1 or /2 or the Illumina 1.8 scheme
 where the names contain a space followed by `1` or `2` and then a `:`. Records are given a `TYPE` key
@@ -58,7 +58,7 @@ TYPE: orphan
 ## Examples
 
 If you filter your sequences and discard a member of a pairs, you can run
-the data through [find\_orphans] to locate orphans:
+the data through [find_orphans] to locate orphans:
 
 ```
 read_fastq -i pair1.fq -j pair2 |      # Read in interleaved Illumina data from two files
@@ -70,11 +70,11 @@ write_fastq_files -k TYPE -x           # Sort reads into two files: paired.fastq
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[write\_fastq\_files]
+[write_fastq_files]
 
-[trim\_seq]
+[trim_seq]
 
 [grab]
 
@@ -94,6 +94,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_orphans] is part of the Biopieces framework.
+[find_orphans] is part of the Biopieces framework.
 
 http://www.biopieces.org

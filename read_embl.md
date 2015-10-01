@@ -1,16 +1,16 @@
 ﻿#summary Read EMBL entries from one or more files.
 
-# Biopiece: read\_embl
+# Biopiece: read_embl
 
 ## Description
 
-[read\_embl] read in entries from EMBL files. A EMBL entry consists of three main parts:
+[read_embl] read in entries from EMBL files. A EMBL entry consists of three main parts:
 
   1. Generic info (such as accession number, species, references, taxonimy, version, etc.)
   1. Feature table (containing info on features within each EMBL entry)
   1. Sequence
 
-[read\_embl] per default read all these informations, but it is possible to specify which
+[read_embl] per default read all these informations, but it is possible to specify which
 parts of the Generic info, Feature table, and Sequence that is read - which results in great
 speed improvements.
 
@@ -22,7 +22,7 @@ record.
 
 For each feature the qualifiers are seperated with semi-colon per qualifier.
 
-The EMBL format is notoriously evil to parse and [read\_embl] uses a couple of compromises
+The EMBL format is notoriously evil to parse and [read_embl] uses a couple of compromises
 in order to focus on parsing information from the Feature table. E.g. the parsing of references
 from the Generic info section is crude.
 
@@ -257,7 +257,7 @@ SQ   Sequence 5028 BP; 1510 A; 1074 C; 835 G; 1609 T; 0 other;
 ```
 
 
-Now, reading in the entire entry with [read\_embl] yields:
+Now, reading in the entire entry with [read_embl] yields:
 
 ```
 read_embl -i test.embl
@@ -295,7 +295,7 @@ read_embl -i test.embl -k AC -f CDS -q translation
 
 ## See also
 
-[read\_genbank]
+[read_genbank]
 
 ## Author
 
@@ -313,6 +313,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_embl] is part of the Biopieces framework.
+[read_embl] is part of the Biopieces framework.
 
 http://www.biopieces.org

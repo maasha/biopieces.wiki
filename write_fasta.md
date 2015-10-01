@@ -1,13 +1,13 @@
 ﻿#summary Write sequences from stream in FASTA format.
 
-# Biopiece: write\_fasta
+# Biopiece: write_fasta
 
 ## Description
 
-[write\_fasta] writes sequence from the data stream in FASTA format. However,
-a FASTA entry will only be written if a SEQ key and a SEQ\_NAME key is present.
-If a SEQ key is present and not SEQ\_NAME, then the Q\_ID key will be used as
-SEQ\_NAME - if such a key is found.
+[write_fasta] writes sequence from the data stream in FASTA format. However,
+a FASTA entry will only be written if a SEQ key and a SEQ_NAME key is present.
+If a SEQ key is present and not SEQ_NAME, then the Q_ID key will be used as
+SEQ_NAME - if such a key is found.
 
 For more about the FASTA format:
 
@@ -54,7 +54,7 @@ Write zipped entries to file 'test.fna.gz'.
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_fasta] is part of the Biopieces framework.
+[write_fasta] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,10 +1,10 @@
 ﻿#summary Slice aligned sequences in the stream to obtain subsequences.
 
-# Biopiece: slice\_align
+# Biopiece: slice_align
 
 ## Description
 
-[slice\_align] slices an alignment to extract subsequence from all sequences in the stream.
+[slice_align] slices an alignment to extract subsequence from all sequences in the stream.
 This is done by specifying begin and end coordinates (1-based) using the `-b` and `-e'
 switches for cutting out the subsequences **including** gaps. Alternatively, it is possible
 to specify forward and reverse primers which will be used to search the first sequence
@@ -64,7 +64,7 @@ CCGGATAAG-------CCCTTACGGG----
 CCGGATAAG-------CCCTTACGGG----
 ```
 
-We can slice the alignment with [slice\_align] using coordinates:
+We can slice the alignment with [slice_align] using coordinates:
 
 ```
 read_fasta -i align.fna | slice_align -b 15 -e 28 | write_align -x
@@ -131,13 +131,13 @@ Consensus: 50%   AT----------CCCT-A
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[write\_align]
+[write_align]
 
-[extract\_seq]
+[extract_seq]
 
-[pcr\_seq]
+[pcr_seq]
 
 ## Author
 
@@ -155,6 +155,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[slice\_align] is part of the Biopieces framework.
+[slice_align] is part of the Biopieces framework.
 
 http://www.biopieces.org

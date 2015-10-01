@@ -1,16 +1,16 @@
 ﻿#summary Scan sequences in the stream for patterns using patscan.
 
-# Biopiece: patscan\_seq
+# Biopiece: patscan_seq
 
 ## Description
 
-[patscan\_seq] is a wrapper around the sequence pattern scanner patscan (or scan\_for\_matches) and can
-be used to scan for patterns in sequences from the stream. There are two different modes to run [patscan\_seq]:
+[patscan_seq] is a wrapper around the sequence pattern scanner patscan (or scan_for_matches) and can
+be used to scan for patterns in sequences from the stream. There are two different modes to run [patscan_seq]:
 the default mode where all pattern matches are output as seperate records following each sequence, or the inline
 mode where the pattern matches are output along with the sequence record. The default mode is good for searching
 large sequences (like genomes) and the inline mode is handy for searching for single mathes in short sequence reads.
 
-Advanced pattern syntax is covered in the scan\_for\_matches README that is located [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).
+Advanced pattern syntax is covered in the scan_for_matches README that is located [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).
 
 The default record type looks like this:
 
@@ -42,7 +42,7 @@ MATCH_LEN: 4
 ---
 ```
 
-[patscan\_seq] requires scan\_for\_matches to be installed.
+[patscan_seq] requires scan_for_matches to be installed.
 Read more here:
 
 http://blog.theseed.org/servers/2010/07/scan-for-matches.html
@@ -164,7 +164,7 @@ To also scan the complementary strand in nucleotide sequences  automagically det
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
 ## Author
 
@@ -182,6 +182,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[patscan\_seq] is part of the Biopieces framework.
+[patscan_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -66,12 +66,12 @@ sudo gem install narray
 sudo gem install RubyInline
 ```
 
-This is what the [ruby\_installer.sh](http://code.google.com/p/biopieces/downloads/detail?name=ruby_installer.sh) script in the download section does.
+This is what the [ruby_installer.sh](http://code.google.com/p/biopieces/downloads/detail?name=ruby_installer.sh) script in the download section does.
 
 
-## Errors and Warnings during installation or bp\_test
+## Errors and Warnings during installation or bp_test
 
-If you run the Biopieces installer or bp\_test and encounter WARNINGS or ERRORS in the summary line like this:
+If you run the Biopieces installer or bp_test and encounter WARNINGS or ERRORS in the summary line like this:
 
 ```
 Biopieces tested: 72  Tests run: 219  OK: 207  FAIL: 10  WARNING: 2  Time: 46 secs
@@ -83,5 +83,5 @@ of required auxiliary programs [here](http://code.google.com/p/biopieces/wiki/In
 
 Now, to get rid of the warnings (and some of the errors) you need to find out what third-party
 software is missing. Locate the Biopieces that when tested results in ERROR and run that Biopiece with the `-?` switch. The **Description** section should tell what
-third-party programs are needed. So, to get e.g. [create\_blast\_index]
-requires scan\_for\_matches which is found [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).
+third-party programs are needed. So, to get e.g. [create_blast_index]
+requires scan_for_matches which is found [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).

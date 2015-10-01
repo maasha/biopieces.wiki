@@ -1,8 +1,8 @@
-# Biopiece: read\_stockholm
+# Biopiece: read_stockholm
 
 ## Description
 
-[read\_stockholm] read in entries from Stockholm files used by Pfam and Rfam to hold
+[read_stockholm] read in entries from Stockholm files used by Pfam and Rfam to hold
 sequence alignments.
 
 For more about the Stockholm format:
@@ -36,11 +36,11 @@ read_stockholm -i Rfam.seed -n 1
 
 ## See also
 
-[invert\_align]
+[invert_align]
 
-[write\_align]
+[write_align]
 
-[write\_fasta]
+[write_fasta]
 
 ## Author
 
@@ -58,6 +58,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_stockholm] is part of the Biopieces framework.
+[read_stockholm] is part of the Biopieces framework.
 
 http://www.biopieces.org

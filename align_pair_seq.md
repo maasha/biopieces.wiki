@@ -1,8 +1,8 @@
-# Biopiece: align\_pair\_seq
+# Biopiece: align_pair_seq
 
 ## Description
 
-[align\_pair\_seq] creates a pairwise alignment of the first two sequences in the stream.
+[align_pair_seq] creates a pairwise alignment of the first two sequences in the stream.
 
 The algorithm used works by locating all Maximally Extended Matches (MEMs) between two
 sequences within a given search space and seeded by matches of a given kmer size. All MEMs
@@ -50,13 +50,13 @@ test2       TGC-TacCTAGCTA--GCa-TacGTACGATGatGCTAGgtAGCtgG
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[align\_seq]
+[align_seq]
 
-[write\_align]
+[write_align]
 
-[write\_fasta]
+[write_fasta]
 
 ## Author
 
@@ -74,6 +74,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[align\_pair\_seq] is part of the Biopieces framework.
+[align_pair_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

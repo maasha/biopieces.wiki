@@ -1,16 +1,16 @@
-# Biopiece: tile\_seq
+# Biopiece: tile_seq
 
 ## Description
 
-[tile\_seq] can create an alignment of several sequences based on pairwise alignments of
+[tile_seq] can create an alignment of several sequences based on pairwise alignments of
 both the sequence and the reverse complement sequence using the best matching sequence.
 This is useful for e.g. matching short sequences such as ESTs or deep sequencing reads
-against a reference sequence. [tile\_seq] is more precise than a multiple alignment, where
+against a reference sequence. [tile_seq] is more precise than a multiple alignment, where
 the introduction of indels in the reference sequence will most likely ruin the alignment.
-Also, [tile\_seq] is capable of dealing with thousands of sequences.
+Also, [tile_seq] is capable of dealing with thousands of sequences.
 
-[tile\_seq] currently uses Muscle as the alignment engine, and Muscle must be installed in
-order for [tile\_seq] to work.
+[tile_seq] currently uses Muscle as the alignment engine, and Muscle must be installed in
+order for [tile_seq] to work.
 
 For more about Muscle:
 
@@ -53,7 +53,7 @@ TAACAGGCACT
 ```
 
 In order to tile the test1, test2 ... test5 sequences against the reference sequence,
-first read in the sequences using [read\_fasta]:
+first read in the sequences using [read_fasta]:
 
 ```
 read_fasta -i test.fna | tile_seq
@@ -77,7 +77,7 @@ SEQ_NAME: test2_+_88.89
 
 The resulting tiled sequences show the reference sequence as the first sequence, and then
 the subsequent sequences sorted alphabetically by the sequence itself, thus giving the
-tiled output. Two pieces of information is added to the SEQ\_NAME key, namely the orientation
+tiled output. Two pieces of information is added to the SEQ_NAME key, namely the orientation
 of the pairwise alignment that gave the highest similarity, and a global identity score that
 is calculated as the number of matches over the length of the shortest sequence in the pairwise
 alignment. Use the `-i` switch to change the identity cutoff for the inclusion of alignments:
@@ -105,7 +105,7 @@ SEQ_NAME: test2_+_88.89
 ---
 ```
 
-Now test5 is part of the alignment, and the tiled sequences can be written using [write\_align]:
+Now test5 is part of the alignment, and the tiled sequences can be written using [write_align]:
 
 ```
 read_fasta -i test.fna | tile_seq -i 60 | write_align -x
@@ -120,7 +120,7 @@ test2_+_88.89    -------GAATCGACT----
 Consensus: 50%   -------------ACT----
 ```
 
-To better illustrate mismatches in the alignment use [invert\_align]:
+To better illustrate mismatches in the alignment use [invert_align]:
 
 ```
 read_fasta -i test.fna | tile_seq -i 60 | invert_align | write_align -x
@@ -136,7 +136,7 @@ Consensus: 50%   --------------------
 ```
 
 Now we clearly see that an insertion in test3 offsets the alignment. This behavior can be
-suppressed using the `-s` switch to [tile\_seq]:
+suppressed using the `-s` switch to [tile_seq]:
 
 ```
 read_fasta -i test.fna | tile_seq -i 60 -s | invert_align | write_align -x
@@ -155,15 +155,15 @@ Note that the identity score of test3 changes dramatically with the use of the `
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[invert\_align]
+[invert_align]
 
-[write\_align]
+[write_align]
 
-[align\_seq]
+[align_seq]
 
-[write\_fasta]
+[write_fasta]
 
 ## Author
 
@@ -181,6 +181,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[tile\_seq] is part of the Biopieces framework.
+[tile_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,4 +1,4 @@
-# Biopiece: list\_biopieces
+# Biopiece: list_biopieces
 
 ## Description
 
@@ -39,6 +39,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[list\_biopieces] is part of the Biopieces framework.
+[list_biopieces] is part of the Biopieces framework.
 
 http://www.biopieces.org

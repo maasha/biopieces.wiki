@@ -1,17 +1,17 @@
 ﻿#summary Assemble sequences in the stream using IDBA-UD.
 
-# Biopiece: assemble\_seq\_idba
+# Biopiece: assemble_seq_idba
 
 ## Description
 
-[assemble\_seq\_idba] assembles sequence in the stream using IDBA-UD and outputs the contig sequences.
+[assemble_seq_idba] assembles sequence in the stream using IDBA-UD and outputs the contig sequences.
 
-An assembly directory must be specified, and [assemble\_seq\_idba] leaves the original assembly
+An assembly directory must be specified, and [assemble_seq_idba] leaves the original assembly
 files in this directory.
 
 Consult the IDBA-UD documentation for more information.
 
-IDBA-UD must be installed in order for [assemble\_seq\_idba] to work.
+IDBA-UD must be installed in order for [assemble_seq_idba] to work.
 
 Read more here:
 
@@ -43,10 +43,10 @@ http://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
 ## Examples
 
 In the below example illustrates a de-novo assembly of a Lactococcus lactus strain.
-The sequences are read with [read\_fastq] before
-being piped to [assemble\_seq\_idba]. Following the assembly, the contigs are written to
-file in FASTA format with [write\_fasta] and finally the contig sequences are analyzed
-with [analyze\_assembly]:
+The sequences are read with [read_fastq] before
+being piped to [assemble_seq_idba]. Following the assembly, the contigs are written to
+file in FASTA format with [write_fasta] and finally the contig sequences are analyzed
+with [analyze_assembly]:
 
 ```
 read_fastq -i Lactococcus_NCDO0505.fq |
@@ -64,21 +64,21 @@ COUNT: 5308
 ---
 ```
 
-Note that verbose output from [assemble\_seq\_idba] is enabled with the `-v` switch.
+Note that verbose output from [assemble_seq_idba] is enabled with the `-v` switch.
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[trim\_seq]
+[trim_seq]
 
-[write\_fasta]
+[write_fasta]
 
-[analyze\_assembly]
+[analyze_assembly]
 
-[assemble\_seq\_velvet]
+[assemble_seq_velvet]
 
-[assemble\_seq\_ray]
+[assemble_seq_ray]
 
 ## Author
 
@@ -96,6 +96,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble\_seq\_idba] is part of the Biopieces framework.
+[assemble_seq_idba] is part of the Biopieces framework.
 
 http://www.biopieces.org

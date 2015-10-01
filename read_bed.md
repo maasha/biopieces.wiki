@@ -1,4 +1,4 @@
-# Biopiece: read\_bed
+# Biopiece: read_bed
 
 ## Description
 
@@ -7,23 +7,23 @@ one of the Eukaryotic genomes in the UCSC genome brower. The BED format consists
 of up to 12 columns, where the first three are mandatory.
 
   1. CHR - the name of the chromosome.
-  1. CHR\_BEG  - the chromosome begin position.
-  1. CHR\_END  - the chromosome end position.
-  1. Q\_ID - the name of the feature.
+  1. CHR_BEG  - the chromosome begin position.
+  1. CHR_END  - the chromosome end position.
+  1. Q_ID - the name of the feature.
   1. SCORE - a score between 0 and 1000.
   1. STRAND - the orientation of the feature.
-  1. THICK\_BEG - begin position of 'thick' drawing used for UTRs.
-  1. THICK\_END - end position of 'thick' drawing used for UTRs.
+  1. THICK_BEG - begin position of 'thick' drawing used for UTRs.
+  1. THICK_END - end position of 'thick' drawing used for UTRs.
   1. ITEMRGB - RGB color code for feature.
   1. BLOCKCOUNT - number of exon blocks.
   1. BLOCKSIZES - list of block sizes.
-  1. Q\_BEGS - list of block begins.
+  1. Q_BEGS - list of block begins.
 
-Furthermore, an extra three helper columns are added to the record by [read\_bed]:
+Furthermore, an extra three helper columns are added to the record by [read_bed]:
 
-  1. REC\_TYPE - the type of record, here BED.
-  1. BED\_LEN  - the length of the entire feature.
-  1. BED\_COLS - the number of BED columns (for speed).
+  1. REC_TYPE - the type of record, here BED.
+  1. BED_LEN  - the length of the entire feature.
+  1. BED_COLS - the number of BED columns (for speed).
 
 So a typical 12 column BED record looks like this:
 
@@ -111,7 +111,7 @@ read_bed -i '*.bed'
 
 ## See also
 
-[write\_bed]
+[write_bed]
 
 ## Author
 
@@ -129,6 +129,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_bed] is part of the Biopieces framework.
+[read_bed] is part of the Biopieces framework.
 
 http://www.biopieces.org

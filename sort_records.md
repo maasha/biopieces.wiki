@@ -1,8 +1,8 @@
-# Biopiece: sort\_records
+# Biopiece: sort_records
 
 ## Description
 
-[sort\_records] sort records in the data stream using the values of a list of given keys.
+[sort_records] sort records in the data stream using the values of a list of given keys.
 If values from the first key collides, then the next key's value is used, and so on.
 
 ## Usage
@@ -30,13 +30,13 @@ Sort records alphabetically according to SEQ:
 ... | sort_records -k SEQ
 ```
 
-Sort records numerically according to SEQ\_LEN:
+Sort records numerically according to SEQ_LEN:
 
 ```
 ... | sort_records -k SEQ_LENn
 ```
 
-Output records in reverse order sorted according to SEQ\_LEN and SEQ:
+Output records in reverse order sorted according to SEQ_LEN and SEQ:
 
 ```
 ... | sort_records -k SEQ_LENn,SEQ -r
@@ -61,6 +61,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[sort\_records] is part of the Biopieces framework.
+[sort_records] is part of the Biopieces framework.
 
 http://www.biopieces.org

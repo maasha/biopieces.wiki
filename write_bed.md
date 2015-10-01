@@ -1,35 +1,35 @@
-# Biopiece: write\_bed
+# Biopiece: write_bed
 
 ## Description
 
-[write\_bed] outputs BED (Browser Extensible Data) records from the stream.
+[write_bed] outputs BED (Browser Extensible Data) records from the stream.
 The BED format consists of up to 12 columns, where the first three are mandatory.
 
   1. CHR - the name of the chromosome.
-  1. CHR\_BEG  - the chromosome begin position.
-  1. CHR\_END  - the chromosome end position.
-  1. Q\_ID - the name of the feature.
+  1. CHR_BEG  - the chromosome begin position.
+  1. CHR_END  - the chromosome end position.
+  1. Q_ID - the name of the feature.
   1. SCORE - a score between 0 and 1000.
   1. STRAND - the orientation of the feature.
-  1. THICK\_BEG - begin position of 'thick' drawing used for UTRs.
-  1. THICK\_END - end position of 'thick' drawing used for UTRs.
+  1. THICK_BEG - begin position of 'thick' drawing used for UTRs.
+  1. THICK_END - end position of 'thick' drawing used for UTRs.
   1. ITEMRGB - RGB color code for feature.
   1. BLOCKCOUNT - number of exon blocks.
   1. BLOCKSIZES - list of block sizes.
-  1. Q\_BEGS - list of block begins.
+  1. Q_BEGS - list of block begins.
 
-Records can be written to BED format if the REC\_TYPE is either:
+Records can be written to BED format if the REC_TYPE is either:
 
-  * BED - from [read\_bed]
-  * PSL - from [read\_psl]
-  * PATSCAN - from [patscan\_seq]
-  * BLAST - from [read\_blast\_tab]
-  * VMATCH - from [vmatch\_seq]
+  * BED - from [read_bed]
+  * PSL - from [read_psl]
+  * PATSCAN - from [patscan_seq]
+  * BLAST - from [read_blast_tab]
+  * VMATCH - from [vmatch_seq]
 
-... and if S\_ID key begins with 'chr'.
+... and if S_ID key begins with 'chr'.
 
 Also, generic records may be output as BED format if the record contains
-CHR, CHR\_BEG, and CHR\_END keys and if the CHR value begins with 'chr'.
+CHR, CHR_BEG, and CHR_END keys and if the CHR value begins with 'chr'.
 
 The number of columns output can be specified with the `-c` switch.
 For more about the BED format:
@@ -78,19 +78,19 @@ have been modified:
 
 ## See also
 
-[read\_bed]
+[read_bed]
 
-[read\_psl]
+[read_psl]
 
-[blat\_seq]
+[blat_seq]
 
-[patscan\_seq]
+[patscan_seq]
 
-[read\_blast\_tab]
+[read_blast_tab]
 
-[blast\_seq]
+[blast_seq]
 
-[vmatch\_seq]
+[vmatch_seq]
 
 ## Author
 
@@ -108,6 +108,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_bed] is part of the Biopieces framework.
+[write_bed] is part of the Biopieces framework.
 
 http://www.biopieces.org

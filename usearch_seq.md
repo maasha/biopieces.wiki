@@ -1,10 +1,10 @@
 ﻿#summary Usearch sequences in the stream against a specified database.
 
-# Biopiece: usearch\_seq
+# Biopiece: usearch_seq
 
 ## Description
 
-Sequences in the stream can be used to query a database in a FASTA file [usearch\_seq].
+Sequences in the stream can be used to query a database in a FASTA file [usearch_seq].
 The resulting hit records will look like this:
 
 ```
@@ -27,7 +27,7 @@ STRAND: -
 
 Global and local search programs are available. Both strands are searched.
 
-Usearch v7.0.1001 or later must be installed in order for [usearch\_seq] to work.
+Usearch v7.0.1001 or later must be installed in order for [usearch_seq] to work.
 
 Read more here:
 
@@ -70,9 +70,9 @@ read_fasta -i query.fna | usearch_seq -p local -d database.fna -i 0.9
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[uclust\_seq]
+[uclust_seq]
 
 ## Author
 
@@ -90,6 +90,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[usearch\_seq] is part of the Biopieces framework.
+[usearch_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

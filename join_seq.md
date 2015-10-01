@@ -1,10 +1,10 @@
 ﻿#summary Join sequences in the stream.
 
-# Biopiece: join\_seq
+# Biopiece: join_seq
 
 ## Description
 
-[join\_seq] joins sequences in the stream. This is done by locating all records with a `SEQ` key and concatenate the
+[join_seq] joins sequences in the stream. This is done by locating all records with a `SEQ` key and concatenate the
 values of these into a new record with `REC_TYPE: JOIN`. The `SEQ_NAME` of this record is the first `SEQ_NAME` encountered
 (if encountered).
 
@@ -39,7 +39,7 @@ cccc
 gggg
 ```
 
-To join the sequences use [read\_fasta]:
+To join the sequences use [read_fasta]:
 
 ```
 read_fasta -i test.fna | join_seq
@@ -97,7 +97,7 @@ REC_TYPE: JOIN
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
 ## Author
 
@@ -115,6 +115,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[join\_seq] is part of the Biopieces framework.
+[join_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,12 +1,12 @@
 ﻿#summary Analyzes the sequence composition of sequences in the stream.
 
-# Biopiece: analyze\_seq
+# Biopiece: analyze_seq
 
 ## Description
 
-[analyze\_seq] analyzes the sequence specified by the SEQ key in each record. The
+[analyze_seq] analyzes the sequence specified by the SEQ key in each record. The
 frequency of all residues and indels is output for each record. Futhermore, GC%,
-SOFT\_MASK% (soft masked sequence is indicated by lower case letters), and  HARD\_MASK%
+SOFT_MASK% (soft masked sequence is indicated by lower case letters), and  HARD_MASK%
 (hard masked sequence consists of N's) are reported (even for protein sequences,
 where this is non-sense).
 
@@ -34,7 +34,7 @@ Consider the file `test.fna` containing the single entry:
 ATCGNatcgn-._~
 ```
 
-To analyze this sequence, read the file using [read\_fasta]:
+To analyze this sequence, read the file using [read_fasta]:
 
 ```
 read_fasta -i test.fna | analyze_seq
@@ -58,7 +58,7 @@ GC%: 40.0
 ```
 
 If you have a stack of sequences in one file and you want to determine the mean GC content
-of all the sequences, you can do it using the [mean\_vals] biopiece:
+of all the sequences, you can do it using the [mean_vals] biopiece:
 
 ```
 read_fasta -i test.fna | analyze_seq | mean_vals -k GC% -x
@@ -67,7 +67,7 @@ GC%_MEAN: 40.00
 ---
 ```
 
-Similarly, if you want the total count of Ns in all sequences use the biopiece [sum\_vals]:
+Similarly, if you want the total count of Ns in all sequences use the biopiece [sum_vals]:
 
 ```
 read_fasta -i test.fna | analyze_seq | sum_vals -k RES[N]
@@ -78,13 +78,13 @@ RES[N]_SUM: 2
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[analyze\_gc]
+[analyze_gc]
 
-[mean\_vals]
+[mean_vals]
 
-[sum\_vals]
+[sum_vals]
 
 ## Author
 
@@ -102,6 +102,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_seq] is part of the Biopieces framework.
+[analyze_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

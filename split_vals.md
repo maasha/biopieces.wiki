@@ -1,8 +1,8 @@
-# Biopiece: split\_vals
+# Biopiece: split_vals
 
 ## Description
 
-[split\_vals] splits the value of a given key into multiple values that are added to the
+[split_vals] splits the value of a given key into multiple values that are added to the
 record. The keys used for the values are per default based on the given key with an added
 index, but using the `-K` switch allows specifying a list of keys to use instead.
 
@@ -35,7 +35,7 @@ SEQ_NAME: test_chr4_24477_24515_+
 ---
 ```
 
-To split the SEQ\_NAME into multiple key/value pairs use [split\_vals] like this:
+To split the SEQ_NAME into multiple key/value pairs use [split_vals] like this:
 
 ```
 ... | split_vals -k SEQ_NAME
@@ -66,8 +66,8 @@ STRAND: +
 ---
 ```
 
-Note that this replaces the SEQ\_NAME, but if you want to avoid that just specify another key
-like SEQ\_NAME2:
+Note that this replaces the SEQ_NAME, but if you want to avoid that just specify another key
+like SEQ_NAME2:
 
 ```
 ... | split_vals -k SEQ_NAME -K SEQ_NAME2,CHR,CHR_BEG,CHR_END,STRAND
@@ -86,7 +86,7 @@ STRAND: +
 
 ## See also
 
-[merge\_vals]
+[merge_vals]
 
 ## Author
 
@@ -104,6 +104,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split\_vals] is part of the Biopieces framework.
+[split_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

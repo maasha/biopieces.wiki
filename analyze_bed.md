@@ -1,25 +1,25 @@
-# Biopiece: analyze\_bed
+# Biopiece: analyze_bed
 
 ## Description
 
-[analyze\_bed] analyzes all BED entries in the stream and add the follow keys to
+[analyze_bed] analyzes all BED entries in the stream and add the follow keys to
 each record which is practical for filtering BED records using [grab].
 
   * EXONS - The number of exons in the current record.
-  * EXON\_LEN\_0 - The length of the first exon in the current record.
-  * EXON\_LEN\_1 - The lenght of the second exon (_2,_3, _4 for subsequent exons) in the current record.
-  * EXON\_LEN_-1 - The length of the last exon in the current record.
-  * EXON\_MAX\_LEN - The maximum exon length in the stream.
-  * EXON\_MIN\_LEN - The minimum exon length in the stream.
-  * EXON\_MEAN\_LEN - The mean exon length in the stream.
+  * EXON_LEN_0 - The length of the first exon in the current record.
+  * EXON_LEN_1 - The lenght of the second exon (_2,_3, _4 for subsequent exons) in the current record.
+  * EXON_LEN_-1 - The length of the last exon in the current record.
+  * EXON_MAX_LEN - The maximum exon length in the stream.
+  * EXON_MIN_LEN - The minimum exon length in the stream.
+  * EXON_MEAN_LEN - The mean exon length in the stream.
   * INTRONS - The number of introns in the current record.
-  * INTRON\_LEN\_0 - The length of the first intron in the current record.
-  * INTRON\_LEN_-1 - The length of the last intron in the current record.
-  * INTRON\_MAX\_LEN - The maximum intron length in the stream.
-  * INTRON\_MIN\_LEN - The minimum intron length in the stream.
-  * INTRON\_MEAN\_LEN - The mean intron length in the stream._
+  * INTRON_LEN_0 - The length of the first intron in the current record.
+  * INTRON_LEN_-1 - The length of the last intron in the current record.
+  * INTRON_MAX_LEN - The maximum intron length in the stream.
+  * INTRON_MIN_LEN - The minimum intron length in the stream.
+  * INTRON_MEAN_LEN - The mean intron length in the stream._
 
-See [read\_bed] for more information about BED records.
+See [read_bed] for more information about BED records.
 
 ## Usage
 
@@ -48,7 +48,7 @@ chr4    57489   57808   AA142091        0       -       57489   57808   0       
 chr4    59352   59778   AA695812        0       -       59352   59778   0       1       426,    0,
 ```
 
-To analyze these entries read the BED file with [read\_bed]:
+To analyze these entries read the BED file with [read_bed]:
 
 ```
 read_bed -i test.bed | analyze_bed
@@ -184,11 +184,11 @@ EXON_LEN_0: 426
 
 ## See also
 
-[read\_bed]
+[read_bed]
 
 [grab]
 
-[write\_bed]
+[write_bed]
 
 ## Author
 
@@ -206,6 +206,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_bed] is part of the Biopieces framework.
+[analyze_bed] is part of the Biopieces framework.
 
 http://www.biopieces.org

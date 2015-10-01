@@ -1,10 +1,10 @@
 ﻿#summary Read SFF entries from one or more files.
 
-# Biopiece: read\_sff
+# Biopiece: read_sff
 
 ## Description
 
-[read\_sff] read in sequence entries from SFF files. Quality scores will be converted
+[read_sff] read in sequence entries from SFF files. Quality scores will be converted
 to base 64 phred type scores (like Illumina). The resulting recods look
 like this:
 
@@ -24,7 +24,7 @@ Y_POS: 1923
 
 Negative values for any of the `CLIP_ADAPTOR_` keys indicates that no adaptor was found.
 
-[read\_sff] don't work on gzipped files.
+[read_sff] don't work on gzipped files.
 
 For more about the SFF format:
 
@@ -52,7 +52,7 @@ read_sff [options] -i <SFF file(s)>
 
 ## Examples
 
-To read in 1 entry from a SFF file use [read\_sff] with the `-n` switch:
+To read in 1 entry from a SFF file use [read_sff] with the `-n` switch:
 (`SEQ` and `SCORES` truncated for brievity)
 
 ```
@@ -109,11 +109,11 @@ Y_POS: 1923
 
 ## See also
 
-[scores\_to\_dec]
+[scores_to_dec]
 
-[read\_454]
+[read_454]
 
-[write\_454]
+[write_454]
 
 ## Author
 
@@ -131,6 +131,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_sff] is part of the Biopieces framework.
+[read_sff] is part of the Biopieces framework.
 
 http://www.biopieces.org

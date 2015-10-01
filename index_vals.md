@@ -1,8 +1,8 @@
-# Biopiece: index\_vals
+# Biopiece: index_vals
 
 ## Description
 
-[index\_vals] ads an index (a forth running number) for the different values in the stream for a given key denoted
+[index_vals] ads an index (a forth running number) for the different values in the stream for a given key denoted
 with the `-k switch`. The values needn't be sorted.
 
 ## Usage
@@ -39,7 +39,7 @@ MID51   43015   44202   66
 MID54   8109    8393    69
 ```
 
-We can add an index to the MID column using [index\_vals] like this:
+We can add an index to the MID column using [index_vals] like this:
 
 ```
 read_tab -i test.tab | index_vals -k MID | write_tab -cxk MID,MID_INDEX,BEG,END,SCORE
@@ -59,9 +59,9 @@ MID54   0       8109    8393    69
 
 ## See also
 
-[read\_tab]
+[read_tab]
 
-[write\_tab]
+[write_tab]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[index\_vals] is part of the Biopieces framework.
+[index_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

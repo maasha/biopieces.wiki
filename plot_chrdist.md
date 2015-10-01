@@ -1,15 +1,15 @@
 ﻿#summary Plot chromosome distribution histogram.
 
-# Biopiece: plot\_chrdist
+# Biopiece: plot_chrdist
 
 ## Description
 
-[plot\_chrdist] uses CHR keys from Biopiece records in the stream to plot a chromosome
+[plot_chrdist] uses CHR keys from Biopiece records in the stream to plot a chromosome
 distribution indicating the number of records for each of the found chromosomes. Plotting
 is done using GNUplot which allows for different types of output the default one being
 crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_chrdist] to work. Read more here:
+GNUplot must be installed for [plot_chrdist] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -38,7 +38,7 @@ http://www.gnuplot.info/
 ## Examples
 
 To generate a ASCII graphics chromosome distrubution you merely need to pipe the stream
-through [plot\_chrdist]:
+through [plot_chrdist]:
 
 ```
 read_bed -i test.bed | plot_chrdist -x
@@ -92,7 +92,7 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_bed]
+[read_bed]
 
 ## Author
 
@@ -110,6 +110,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_chrdist] is part of the Biopieces framework.
+[plot_chrdist] is part of the Biopieces framework.
 
 http://www.biopieces.org

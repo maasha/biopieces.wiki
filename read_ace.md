@@ -1,10 +1,10 @@
 ﻿#summary Read ACE entries from one or more files.
 
-# Biopiece: read\_ace
+# Biopiece: read_ace
 
 ## Description
 
-[read\_ace] extracts reads from ACE files containing assembled reads. Padding information are currently not included, and reads overlapping the contig ends
+[read_ace] extracts reads from ACE files containing assembled reads. Padding information are currently not included, and reads overlapping the contig ends
 are skipped. The resulting records look like this:
 
 ```
@@ -89,6 +89,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_ace] is part of the Biopieces framework.
+[read_ace] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,8 +1,8 @@
-# Biopiece: calc\_bit\_scores
+# Biopiece: calc_bit_scores
 
 ## Description
 
-[calc\_bit\_scores] calculates the bit score for the sum of all residues per column
+[calc_bit_scores] calculates the bit score for the sum of all residues per column
 aligned sequences from the stream. The bit scores are calculated using Shannon's
 famous general formula for uncertainty as documentet:
 
@@ -42,8 +42,8 @@ ACGAAACTAGCATC
 ----AGCATCGACT
 ```
 
-To calculate the bit scores from the above alignment, read it in with [read\_fasta] and pipe the
-stream through [calc\_bit\_scores]:
+To calculate the bit scores from the above alignment, read it in with [read_fasta] and pipe the
+stream through [calc_bit_scores]:
 
 ```
 read_fasta -i aln.fna | calc_bit_scores | write_tab -x
@@ -53,13 +53,13 @@ read_fasta -i aln.fna | calc_bit_scores | write_tab -x
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[write\_tab]
+[write_tab]
 
-[create\_weight\_matrix]
+[create_weight_matrix]
 
-[plot\_seqlogo]
+[plot_seqlogo]
 
 ## Author
 
@@ -77,6 +77,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[calc\_bit\_scores] is part of the Biopieces framework.
+[calc_bit_scores] is part of the Biopieces framework.
 
 http://www.biopieces.org

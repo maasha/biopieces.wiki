@@ -1,10 +1,10 @@
 ﻿#summary Introduce indels into sequences in the stream.
 
-# Biopiece: indel\_seq
+# Biopiece: indel_seq
 
 ## Description
 
-[indel\_seq] introduces indels (insertions and deletions) into sequences in the stream based
+[indel_seq] introduces indels (insertions and deletions) into sequences in the stream based
 on either an exact number of indels, or a percentage of the sequence length. Insertions are
 introduced at random positions as duplication of the adjecent residues. Deletions are made
 at random positions.
@@ -37,7 +37,7 @@ Consider the following entry in the FASTA file `test.fna`:
 ATGTGCACATTCGACTAGCA
 ```
 
-Read in the sequence with [read\_fasta]:
+Read in the sequence with [read_fasta]:
 
 ```
 read_fasta -i test.fna | indel_seq -i 2
@@ -74,13 +74,13 @@ test        ATGTGCACATTCGACTAGCA
 
 ## See also
 
-[mutate\_seq]
+[mutate_seq]
 
-[read\_fasta]
+[read_fasta]
 
-[align\_seq]
+[align_seq]
 
-[write\_align]
+[write_align]
 
 ## Author
 
@@ -98,6 +98,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[indel\_seq] is part of the Biopieces framework.
+[indel_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

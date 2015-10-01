@@ -1,13 +1,13 @@
 ﻿#summary Analyzes the GC composition of sequences in the stream.
 
-# Biopiece: analyze\_gc
+# Biopiece: analyze_gc
 
 ## Description
 
-[analyze\_gc] analyzes the sequence specified by the SEQ key in each record and adds a
+[analyze_gc] analyzes the sequence specified by the SEQ key in each record and adds a
 `GC%` key with the percentage GC composition of that particular sequence.
 
-For more complex sequence analysis use [analyze\_seq].
+For more complex sequence analysis use [analyze_seq].
 
 ## Usage
 
@@ -33,7 +33,7 @@ Consider the file `test.fna` containing the single entry:
 ACGACGCATNNNNNNactgatcga
 ```
 
-To analyze this sequence, read the file using [read\_fasta]:
+To analyze this sequence, read the file using [read_fasta]:
 
 ```
 SEQ_NAME: test
@@ -44,7 +44,7 @@ SEQ_LEN: 24
 ```
 
 If you have a stack of sequences in one file and you want to determine the mean GC content
-of all the sequences, you can do it using the [mean\_vals] biopiece:
+of all the sequences, you can do it using the [mean_vals] biopiece:
 
 ```
 read_fasta -i test.fna | analyze_gc | mean_vals -k GC% -x
@@ -55,11 +55,11 @@ GC%_MEAN: 37.50
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[analyze\_seq]
+[analyze_seq]
 
-[mean\_vals]
+[mean_vals]
 
 ## Author
 
@@ -77,6 +77,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_gc] is part of the Biopieces framework.
+[analyze_gc] is part of the Biopieces framework.
 
 http://www.biopieces.org

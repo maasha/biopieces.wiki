@@ -45,7 +45,7 @@ To add a new key with the value of another key:
 ... | compute -e 'CHROMOSOME = CHR'
 ```
 
-To add a constant to a specific key, such as adding 50 to the key CHR\_BEG, do:
+To add a constant to a specific key, such as adding 50 to the key CHR_BEG, do:
 
 ```
 ... | compute -e 'CHR_BEG = CHR_BEG - 50'

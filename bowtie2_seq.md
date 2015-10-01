@@ -1,11 +1,11 @@
 ﻿#summary Use Bowtie to map sequences in the stream against a specified index.
 
-# Biopiece: bowtie2\_seq
+# Biopiece: bowtie2_seq
 
 ## Description
 
-[bowtie2\_seq] uses bowtie2 to map sequences in the stream against a specified index
-created with [create\_bowtie2\_index]. The resulting records are SAM type:
+[bowtie2_seq] uses bowtie2 to map sequences in the stream against a specified index
+created with [create_bowtie2_index]. The resulting records are SAM type:
 
 ```
 MAPQ: 42
@@ -23,7 +23,7 @@ S_END: 32767
 ---
 ```
 
-Bowtie2 must be installed for [bowtie2\_seq] to work. Read more about bowtie2 here:
+Bowtie2 must be installed for [bowtie2_seq] to work. Read more about bowtie2 here:
 
 http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 
@@ -48,15 +48,15 @@ http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 
 ## Examples
 
-In order to use [bowtie2\_seq] to map a stack of query sequences from a FASTA file to a
-specified genome previously formatted with [create\_bowtie2\_index], do:
+In order to use [bowtie2_seq] to map a stack of query sequences from a FASTA file to a
+specified genome previously formatted with [create_bowtie2_index], do:
 
 ```
 read_fasta -i query_sequences.fna | bowtie2_seq -i Bowtie/hg19
 ```
 
 To determine the distribution of template length from a paired-end library you need to
-make sure that the pairs are interleaved in the stream (use [order\_pairs), and then do:
+make sure that the pairs are interleaved in the stream (use [order_pairs), and then do:
 
 ```
 ... | order_pairs | bowtie2_seq -i Bowtie/hg19 -t paired | plot_distribution -k TLEN -x
@@ -64,17 +64,17 @@ make sure that the pairs are interleaved in the stream (use [order\_pairs), and 
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[create\_bowtie2\_index]
+[create_bowtie2_index]
 
-[order\_pairs]
+[order_pairs]
 
-[plot\_distribution]
+[plot_distribution]
 
-[bowtie\_seq]
+[bowtie_seq]
 
-[bwa\_seq]
+[bwa_seq]
 
 ## Author
 
@@ -92,6 +92,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[bowtie2\_seq] is part of the Biopieces framework.
+[bowtie2_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

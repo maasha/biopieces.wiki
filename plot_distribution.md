@@ -1,13 +1,13 @@
 ﻿#summary Plot the distribution of numerical values for a specified key.
 
-# Biopiece: plot\_distribution
+# Biopiece: plot_distribution
 
 ## Description
 
-[plot\_distribution] create a distribution plot of the values for a specified key from all records in the stream.
+[plot_distribution] create a distribution plot of the values for a specified key from all records in the stream.
 Plotting is done using GNUplot which allows for different types of output the default one being crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_distribution] to work. Read more here:
+GNUplot must be installed for [plot_distribution] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -92,11 +92,11 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[plot\_histogram]
+[plot_histogram]
 
-[plot\_lines]
+[plot_lines]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_distribution] is part of the Biopieces framework.
+[plot_distribution] is part of the Biopieces framework.
 
 http://www.biopieces.org

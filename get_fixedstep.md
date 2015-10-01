@@ -1,10 +1,10 @@
 ﻿#summary Extract fixedstep values from an indexed fixedstep file.
 
-# Biopiece: get\_fixedstep
+# Biopiece: get_fixedstep
 
 ## Description
 
-[get\_fixedstep].
+[get_fixedstep].
 The subsets can be obtained explicitly or from BED/PSL/BLAST entries in the stream.
 
 ## Usage
@@ -46,7 +46,7 @@ fixedStep chrom=chrY start=6524 step=1
 0.752
 ```
 
-First, we need an index which we make with [create\_fixedstep\_index]:
+First, we need an index which we make with [create_fixedstep_index]:
 
 ```
 read_fixedstep -i test.wig | create_fixedstep_index -d my_dir -i my_index -x
@@ -95,13 +95,13 @@ CHR: chrY
 
 ## See also
 
-[read\_fixedstep]
+[read_fixedstep]
 
-[create\_fixedstep\_index]
+[create_fixedstep_index]
 
-[write\_fixedstep]
+[write_fixedstep]
 
-[read\_bed]
+[read_bed]
 
 ## Author
 
@@ -119,6 +119,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_fixedstep] is part of the Biopieces framework.
+[get_fixedstep] is part of the Biopieces framework.
 
 http://www.biopieces.org

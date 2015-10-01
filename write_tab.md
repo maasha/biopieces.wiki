@@ -1,8 +1,8 @@
-# Biopiece: write\_tab
+# Biopiece: write_tab
 
 ## Description
 
-Outputting the data stream as a table can be done with [write\_tab]
+Outputting the data stream as a table can be done with [write_tab]
 which will write generate one row per record with the values as columns.
 
 ## Usage
@@ -99,10 +99,10 @@ GACTG	234
 AAATGCA	2342
 ```
 
-Keys from e.g. [read\_tab] V0, V1, V2 ... Vn, is automagically sorted numerically.
+Keys from e.g. [read_tab] V0, V1, V2 ... Vn, is automagically sorted numerically.
 
 Alternatively, if you have some keys that you don't want in the tabular output,
-use the `-K` switch. So to print all keys except SEQ and SEQ\_TYPE do:
+use the `-K` switch. So to print all keys except SEQ and SEQ_TYPE do:
 
 ```
 ... | write_tab -K Sequence -x
@@ -131,7 +131,7 @@ if you want commified numbers.
 
 ## See also
 
-[read\_tab]
+[read_tab]
 
 [grab]
 
@@ -151,6 +151,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_tab] is part of the Biopieces framework.
+[write_tab] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,10 +1,10 @@
 ﻿#summary Determine the frequencies for k-mers in sequences in the stream.
 
-# Biopiece: kmer\_freq
+# Biopiece: kmer_freq
 
 ## Description
 
-[kmer\_freq] can be used to determine the frequencies of k-mers of sequences in the stream.
+[kmer_freq] can be used to determine the frequencies of k-mers of sequences in the stream.
 The resulting records look like this:
 
 ```
@@ -40,7 +40,7 @@ Consider the following FASTA entry in the file `test.fna`:
 ATGCACATTGATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ```
 
-To find k-mer frequencies read in the sequence with [read\_fasta]:
+To find k-mer frequencies read in the sequence with [read_fasta]:
 
 ```
 read_fasta -i test.fna | kmer_freq -s 8
@@ -102,9 +102,9 @@ FREQ: 0.4
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[split\_seq]
+[split_seq]
 
 ## Author
 
@@ -122,6 +122,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[kmer\_freq] is part of the Biopieces framework.
+[kmer_freq] is part of the Biopieces framework.
 
 http://www.biopieces.org

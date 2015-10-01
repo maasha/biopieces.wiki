@@ -1,11 +1,11 @@
 ﻿#summary Count the number of records in the stream.
 
-# Biopiece: count\_records
+# Biopiece: count_records
 
 ## Description
 
-[count\_records] count the number of records in the stream and outputs the count as a
-record who's count is _not_ included. Using [count\_recrods] with the `-x` switch is
+[count_records] count the number of records in the stream and outputs the count as a
+record who's count is _not_ included. Using [count_recrods] with the `-x` switch is
 a lot faster because this prevents the need for parsing and emitting the records.
 
 ## Usage
@@ -42,7 +42,7 @@ RECORDS_COUNT: 1234
 
 ## See also
 
-[count\_vals]
+[count_vals]
 
 ## Author
 
@@ -60,6 +60,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[count\_records] is part of the Biopieces framework.
+[count_records] is part of the Biopieces framework.
 
 http://www.biopieces.org

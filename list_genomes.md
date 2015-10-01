@@ -1,8 +1,8 @@
-# Biopiece: list\_genomes
+# Biopiece: list_genomes
 
 ## Description
 
-Genomes are formatted with [format\_genome].
+Genomes are formatted with [format_genome].
 
 ## Usage
 
@@ -19,7 +19,7 @@ list_genomes [options]
 
 ## Examples
 
-To list available genomes and genome indexes of various types use [list\_genomes]:
+To list available genomes and genome indexes of various types use [list_genomes]:
 
 ```
 list_genomes
@@ -50,7 +50,7 @@ sacPom1 yes     no      yes     no      yes
 tetNig1 no      no      yes     no      no
 ```
 
-This information is based on the existence of relevant directories found in the BP\_DATA directory tree:
+This information is based on the existence of relevant directories found in the BP_DATA directory tree:
 
 ```
 BP_DATA/
@@ -125,7 +125,7 @@ BP_DATA/
 
 ## See also
 
-[format\_genome]
+[format_genome]
 
 ## Author
 
@@ -143,6 +143,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[list\_genomes] is part of the Biopieces framework.
+[list_genomes] is part of the Biopieces framework.
 
 http://www.biopieces.org

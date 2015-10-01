@@ -1,10 +1,10 @@
 ﻿#summary Find adaptors or part thereof in sequences in the stream.
 
-# Biopiece: find\_adaptor
+# Biopiece: find_adaptor
 
 ## Description
 
-If you want to find adaptor sequences in sequences in the stream you can use [find\_adaptor]. Adaptors are
+If you want to find adaptor sequences in sequences in the stream you can use [find_adaptor]. Adaptors are
 located by scanning each sequence from left to right allowing for ambiguity codes as well as mismatches,
 insertions, and deletions.
 
@@ -45,7 +45,7 @@ ADAPTOR_PAT_RIGHT: TCG
 ---
 ```
 
-Once adaptors are locted with [find\_adaptor] to remove adaptor sequence.
+Once adaptors are locted with [find_adaptor] to remove adaptor sequence.
 
 ## Usage
 
@@ -131,11 +131,11 @@ plot_distribution -k ADAPTOR_LEN_RIGTH -x
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[read\_sff]
+[read_sff]
 
-[clip\_adaptor]
+[clip_adaptor]
 
 ## Author
 
@@ -153,6 +153,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_adaptor] is part of the Biopieces framework.
+[find_adaptor] is part of the Biopieces framework.
 
 http://www.biopieces.org

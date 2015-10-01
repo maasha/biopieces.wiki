@@ -1,10 +1,10 @@
 ﻿#summary Find sequence names with pair end sequence data.
 
-# Biopiece: find\_pairs
+# Biopiece: find_pairs
 
 ## Description
 
-[find\_pairs] report sequence names of records with pair end sequence data where the sequence
+[find_pairs] report sequence names of records with pair end sequence data where the sequence
 names are either using the Illuina 1.5 scheme where names end on /1 or /2 or the Illumina 1.8 scheme
 where The names contain a space followed by `1` or `2` and then a `:`. Only the sequence names are
 output in interleaved order. The records look like this:
@@ -16,7 +16,7 @@ SEQ_NAME: HWI-ST575:107:C0HE6ACXX:5:1101:1832:2218 2:N:0:TAGCTG
 ---
 ```
 
-[find\_pairs] making that more
+[find_pairs] making that more
 efficient.
 
 ## Usage
@@ -37,7 +37,7 @@ efficient.
 ## Examples
 
 If you have two pair-end sequence files with the Illumina 1.5 or 1.8 scheme of naming pairs
-then you can locate paired records in two steps with [find\_pairs]:
+then you can locate paired records in two steps with [find_pairs]:
 
 Step 1:
 
@@ -53,11 +53,11 @@ read_fastq -i test1.fq,test2.fq | grab -E seq_names.tab | write_fastq -o test_pa
 
 ## See also
 
-[order\_pairs]
+[order_pairs]
 
-[read\_fastq]
+[read_fastq]
 
-[write\_fastq]
+[write_fastq]
 
 [grab]
 
@@ -77,6 +77,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[find\_pairs] is part of the Biopieces framework.
+[find_pairs] is part of the Biopieces framework.
 
 http://www.biopieces.org

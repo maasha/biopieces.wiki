@@ -117,7 +117,7 @@ A number of Biopieces depends on external tools in order to work, and these tool
   * velvetg
   * idba
   * ray
-  * scan\_for\_matches http://blog.theseed.org/servers/2010/07/scan-for-matches.html
+  * scan_for_matches http://blog.theseed.org/servers/2010/07/scan-for-matches.html
 
 After installation the location of the binaries should be added to the PATH environment variable.
 
@@ -192,7 +192,7 @@ fi
 
 ## Creating Directories
 
-You need to create the directories $BP\_DATA, $BP\_TMP, and $BP\_LOG if these don't
+You need to create the directories $BP_DATA, $BP_TMP, and $BP_LOG if these don't
 exist already:
 
 ```

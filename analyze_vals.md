@@ -1,10 +1,10 @@
 ﻿#summary Determine basic stats for records in the stream.
 
-# Biopiece: analyze\_vals
+# Biopiece: analyze_vals
 
 ## Description
 
-[analyze\_vals] analyzes all records in the stream and outputs a single record in the form:
+[analyze_vals] analyzes all records in the stream and outputs a single record in the form:
 
 ```
 KEY: SCORES
@@ -17,7 +17,7 @@ MEAN: 50.0
 ---
 ```
 
-[analyze\_vals] in pretty print mode.
+[analyze_vals] in pretty print mode.
 
 ## Usage
 
@@ -48,8 +48,8 @@ Dog     45
 Mouse   6
 ```
 
-To analyze the values of all columns, read in the table with [read\_tab] and then pipe
-to [analyze\_vals]:
+To analyze the values of all columns, read in the table with [read_tab] and then pipe
+to [analyze_vals]:
 
 ```
 read_tab -i test.tab | analyze_vals -x | write_tab -cpx
@@ -62,7 +62,7 @@ read_tab -i test.tab | analyze_vals -x | write_tab -cpx
 +-----+------------+-------+-----+-----+-----+------+
 ```
 
-To save the output of [analyze\_vals] in a file use the `-o` switch. This allows further analysis of records in
+To save the output of [analyze_vals] in a file use the `-o` switch. This allows further analysis of records in
 the stream if you also omit the `-x` switch:
 
 ```
@@ -77,7 +77,7 @@ read_tab -i test.tab | analyze_vals -o analysis.txt | write_tab -cpx
 +-------+-----+
 ```
 
-And the output of `analysis.txt` is a list of Biopiece records that can be read and pretty printed with [write\_tab]:
+And the output of `analysis.txt` is a list of Biopiece records that can be read and pretty printed with [write_tab]:
 
 ```
 write_tab -I analysis.txt -cpx
@@ -117,19 +117,19 @@ read_tab -i test.tab | analyze_vals -K V0 -x | write_tab -cpx
 
 ## See also
 
-[read\_tab]
+[read_tab]
 
-[write\_tab]
+[write_tab]
 
-[sum\_vals]
+[sum_vals]
 
-[min\_vals]
+[min_vals]
 
-[max\_vals]
+[max_vals]
 
-[mean\_vals]
+[mean_vals]
 
-[length\_vals]
+[length_vals]
 
 ## Author
 
@@ -147,6 +147,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_vals] is part of the Biopieces framework.
+[analyze_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

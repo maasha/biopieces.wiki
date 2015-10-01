@@ -1,10 +1,10 @@
 ﻿#summary Scan sequences in the stream for restricion enzyme binding sites
 
-# Biopiece: rescan\_seq
+# Biopiece: rescan_seq
 
 ## Description
 
-[rescan\_seq} uses information from REBASE to locate restriction enzyme (RE) binding sites.
+[rescan_seq} uses information from REBASE to locate restriction enzyme (RE) binding sites.
 
 The positions reported as values to the `RE_MATCHES` key denotes the beginning postion of the
 binding site (0-based), _not_ the cleavage site - which may be outside the binding site.
@@ -881,9 +881,9 @@ RE_MATCHES: 14;40
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[patscan\_seq]
+[patscan_seq]
 
 ## Author
 
@@ -901,6 +901,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[rescan\_seq] is part of the Biopieces framework.
+[rescan_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

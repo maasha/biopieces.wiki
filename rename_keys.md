@@ -1,11 +1,11 @@
-# Biopiece: rename\_keys
+# Biopiece: rename_keys
 
 ## Description
 
 Sometimes it is necessary to rename record keys to allow biopieces, who require
 specific record keys, to operate on the records. This could e.g. be BLAST records
-where there is both a subject ID (S\_ID) and a subject sequence (S\_SEQ) as well as
-a query ID (Q\_ID) and and a query sequence (Q\_SEQ). If you want to write either the
+where there is both a subject ID (S_ID) and a subject sequence (S_SEQ) as well as
+a query ID (Q_ID) and and a query sequence (Q_SEQ). If you want to write either the
 query sequence or the subject sequence as FASTA output, you will have to rename the
 record keys accordingly.
 
@@ -27,13 +27,13 @@ record keys accordingly.
 
 ## Examples
 
-To rename all record key Q\_ID to SEQ\_NAME do:
+To rename all record key Q_ID to SEQ_NAME do:
 
 ```
 ... | rename_keys -k Q_ID,SEQ_NAME
 ```
 
-If you need to rename more than one key, then pipe the stream though [rename\_keys] twice:
+If you need to rename more than one key, then pipe the stream though [rename_keys] twice:
 
 ```
 ... | rename_keys -k Q_ID,SEQ_NAME | rename_keys -k  Q_SEQ,SEQ
@@ -41,7 +41,7 @@ If you need to rename more than one key, then pipe the stream though [rename\_ke
 
 ## See also
 
-[blast\_seq]
+[blast_seq]
 
 ## Author
 
@@ -59,6 +59,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[rename\_keys] is part of the Biopieces framework.
+[rename_keys] is part of the Biopieces framework.
 
 http://www.biopieces.org

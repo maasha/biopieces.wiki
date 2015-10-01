@@ -1,5 +1,5 @@
 ﻿{{{
-> scan\_for\_matches:
+> scan_for_matches:
 
 > A Program to Scan Nucleotide or Protein Sequences for Matching Patterns
 
@@ -9,7 +9,7 @@
 > Argonne, IL 60439
 > USA
 
-Scan\_for\_matches is a utility that we have written to search for
+Scan_for_matches is a utility that we have written to search for
 patterns in DNA and protein sequences.  I wrote most of the code,
 although David Joerg and Morgan Price wrote sections of an
 earlier version.  The whole notion of pattern matching has a rich
@@ -33,15 +33,15 @@ Getting Started:
 
 > README                  -     This document
 > ggpunit.c               -     One of the two source files
-> scan\_for\_matches.c      -     The second source file
+> scan_for_matches.c      -     The second source file
 
-> run\_tests               -     A perl script to test things
-> show\_hits               -     A handy perl script
-> test\_dna\_input          -     Test sequences for DNA
-> test\_dna\_patterns       -     Test patterns for DNA scan
-> test\_output             -     Desired output from test
-> test\_prot\_input         -     Test protein sequences
-> test\_prot\_patterns      -     Test patterns for proteins
+> run_tests               -     A perl script to test things
+> show_hits               -     A handy perl script
+> test_dna_input          -     Test sequences for DNA
+> test_dna_patterns       -     Test patterns for DNA scan
+> test_output             -     Desired output from test
+> test_prot_input         -     Test protein sequences
+> test_prot_patterns      -     Test patterns for proteins
 > testit                  -     a perl script used for test
 
 
@@ -61,13 +61,13 @@ Getting Started:
 > you know where it is installed, edit the first line of files
 
 > testit
-> show\_hits
+> show_hits
 
 > replacing /usr/local/bin/perl with the appropriate location.  I
 > will assume that you can do this, although it is not critical (it
-> is needed only to test the installation and to use the "show\_hits"
+> is needed only to test the installation and to use the "show_hits"
 > utility).  Perl is not required to actually install and run
-> scan\_for\_matches.
+> scan_for_matches.
 
 > If you do not have Perl, I suggest you get it and install it (it
 > is a wonderful utility).  Information about Perl and how to get it
@@ -77,70 +77,70 @@ Getting Started:
 > To get started, you will need to compile the program.   I do this
 > using
 
-> gcc -O -o scan\_for\_matches  ggpunit.c scan\_for\_matches.c
+> gcc -O -o scan_for_matches  ggpunit.c scan_for_matches.c
 
 > If you do not use GNU C, use
 
-> cc -O -DCC -o scan\_for\_matches  ggpunit.c scan\_for\_matches.c
+> cc -O -DCC -o scan_for_matches  ggpunit.c scan_for_matches.c
 
 > which works on my Sun.
 
-> Once you have compiled scan\_for\_matches, you can verify that it
+> Once you have compiled scan_for_matches, you can verify that it
 > works with
 
-> clone% run\_tests tmp
-> clone% diff tmp test\_output
+> clone% run_tests tmp
+> clone% diff tmp test_output
 
 > You may get a few strange lines of the sort
 
-> clone% run\_tests tmp
+> clone% run_tests tmp
 > rm: tmp: No such file or directory
-> clone% diff tmp test\_output
+> clone% diff tmp test_output
 
 > These should cause no concern.  However, if the "diff" shows that
-> tmp and test\_output are different, contact me (you have a
+> tmp and test_output are different, contact me (you have a
 > problem).
 
-> You should now be able to use scan\_for\_matches by following the
+> You should now be able to use scan_for_matches by following the
 > instructions given below (which is all the normal user should have
 > to understand, once things are installed properly).
 
 > 
 
-How to run scan\_for\_matches:
+How to run scan_for_matches:
 
 > To run the program, you type need to create two files
 
   1. the first file contains the pattern you wish to scan for; I'll
-> > call this file pat\_file in what follows (but any name is ok)
+> > call this file pat_file in what follows (but any name is ok)
 
 
 > 2.  the second file contains a set of sequences to scan.  These
 > > should be in "fasta format".  Just look at the contents of
-> > test\_dna\_input to see examples of this format.  Basically,
+> > test_dna_input to see examples of this format.  Basically,
 > > each sequence begins with a line of the form
 
 
-> >sequence\_id
+> >sequence_id
 
 > and is followed by one or more lines containing the sequence.
 
 > Once these files have been created, you just use
 
-> scan\_for\_matches pat\_file < input\_file
+> scan_for_matches pat_file < input_file
 
 > to scan all of the input sequences for the given pattern.  As an
-> example, suppose that pat\_file contains a single line of the form
+> example, suppose that pat_file contains a single line of the form
 
 > p1=4...7 3...8 ~p1
 
 > Then,
 
-> scan\_for\_matches pat\_file < test\_dna\_input
+> scan_for_matches pat_file < test_dna_input
 
 > should produce two "hits".  When I run this on my machine, I get
 
-> clone% scan\_for\_matches pat\_file < test\_dna\_input
+> clone% scan_for_matches pat_file < test_dna_input
 > >tst1:[6,27]
 > cguaacc ggttaacc gguuacg
 > >tst2:[6,27]
@@ -182,7 +182,7 @@ Simple Patterns Built by Matching Ranges and Reverse Complements
 
 Searching Both Strands
 
-> Now for a short aside: scan\_for\_matches only searched the
+> Now for a short aside: scan_for_matches only searched the
 > sequences in the input file; it did not search the opposite
 > strand.  With a pattern of the sort we just used, there is not
 > need o search the opposite strand.  However, it is normally the
@@ -190,7 +190,7 @@ Searching Both Strands
 > opposite strand (i.e., the reverse complement of the sequence).
 > To do that, you would just use the "-c" command line.  For example,
 
-> scan\_for\_matches -c pat\_file < test\_dna\_input
+> scan_for_matches -c pat_file < test_dna_input
 
 > Hits on the opposite strand will show a beginning location greater
 > than te end location of the match.
@@ -284,14 +284,14 @@ How Patterns Are Matched
 > position is incremented by one, and everything starts again.  This
 > proceeds until either the current position goes past the end of
 > the sequence or all of the pattern units succeed.  On success,
-> scan\_for\_matches reports the "hit", the current position is set
+> scan_for_matches reports the "hit", the current position is set
 > just past the hit, and an attempt is made to find another hit.
 
 > If you wish to limit the scan to simply finding a maximum of, say,
   1. hits, you can use the -n option (-n 10 would set the limit to
   1. reported hits).  For example,
 
-> scan\_for\_matches -c -n 1 pat\_file < test\_dna\_input
+> scan_for_matches -c -n 1 pat_file < test_dna_input
 
 > would search for just the first hit (and would stop searching the
 > current sequences or any that follow in the input file).
@@ -424,7 +424,7 @@ One Minor Extension
 Matching Protein Sequences
 
 > Suppose that the input file contains protein sequences.  In this
-> case, you must invoke scan\_for\_matches with the "-p" option.  You
+> case, you must invoke scan_for_matches with the "-p" option.  You
 > cannot use aspects of the language that relate directly to
 > nucleotide sequences (e.g., the -c command line option or pattern
 > constructs referring to the reverse complement of a previously
@@ -441,17 +441,17 @@ Matching Protein Sequences
 > YWV D AA C YWV
 
 
-Using the show\_hits Utility
+Using the show_hits Utility
 
 > When viewing a large set of complex matches, you might find it
-> convenient to post-process the scan\_for\_matches output to get a
+> convenient to post-process the scan_for_matches output to get a
 > more readable version.  We provide a simple post-processor called
-> "show\_hits".  To see its effect, just pipe the output of a
-> scan\_for\_matches into show\_hits:
+> "show_hits".  To see its effect, just pipe the output of a
+> scan_for_matches into show_hits:
 
 > Normal Output:
 
-> clone% scan\_for\_matches -c pat\_file < tmp
+> clone% scan_for_matches -c pat_file < tmp
 > >tst1:[1,28]
 > gtacguaacc  ggttaac cgguuacgtac
 > >tst1:[28,1]
@@ -465,9 +465,9 @@ Using the show\_hits Utility
 > >tst3:[32,3]
 > gtacgtaacc g aagttaac cggttacgtac
 
-> Piped Through show\_hits:
+> Piped Through show_hits:
 
-> clone% scan\_for\_matches -c pat\_file < tmp | show\_hits
+> clone% scan_for_matches -c pat_file < tmp | show_hits
 > tst1:[1,28]:  gtacguaacc   ggttaac  cgguuacgtac
 > tst1:[28,1]:  gtacgtaacc   ggttaac  cggttacgtac
 > tst2:[2,31]:  CGTACGUAAC C GGTTAACC GGUUACGTACG
@@ -478,10 +478,10 @@ Using the show\_hits Utility
 
 
 > Optionally, you can specify which of the "fields" in the matches
-> you wish to sort on, and show\_hits will sort them.  The field
+> you wish to sort on, and show_hits will sort them.  The field
 > numbers start with 0.  So, you might get something like
 
-> clone% scan\_for\_matches -c pat\_file < tmp | show\_hits 2 1
+> clone% scan_for_matches -c pat_file < tmp | show_hits 2 1
 > tst2:[2,31]:  CGTACGUAAC C GGTTAACC GGUUACGTACG
 > tst2:[31,2]:  CGTACGTAAC C GGTTAACC GGTTACGTACG
 > tst3:[32,3]:  gtacgtaacc g aagttaac cggttacgtac
@@ -493,13 +493,13 @@ Using the show\_hits Utility
 > In this case, the hits have been sorted on fields 2 and 1 (that is,
 > the third and second matched subfields).
 
-> show\_hits is just one possible little post-processor, and you
+> show_hits is just one possible little post-processor, and you
 > might well wish to write a customized one for yourself.
 
 
 Reducing the Cost of a Search
 
-> The scan\_for\_matches utility uses a fairly simple search, and may
+> The scan_for_matches utility uses a fairly simple search, and may
 > consume large amounts of CPU time for complex patterns.  Someday,
 > I may decide to optimize the code.  However, until then, let me
 > mention one useful technique.
@@ -520,11 +520,11 @@ Reducing the Cost of a Search
 
 > 31...31 AGC 3...5 RYGC 7...7
 
-> Put the complex pattern in pat\_file1 and the simpler pattern in
-> pat\_file2.  Then use,
+> Put the complex pattern in pat_file1 and the simpler pattern in
+> pat_file2.  Then use,
 
-> scan\_for\_matches -c pat\_file2 < nucleotide\_database |
-> > scan\_for\_matches pat\_file1
+> scan_for_matches -c pat_file2 < nucleotide_database |
+> > scan_for_matches pat_file1
 
 
 > The output will show things like

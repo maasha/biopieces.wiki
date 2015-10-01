@@ -1,13 +1,13 @@
 ﻿#summary Calculate fixedstep entries from records in the stream.
 
-# Biopiece: calc\_fixedstep
+# Biopiece: calc_fixedstep
 
 ## Description
 
-[calc\_fixedstep] uses BED, PSL, or other entries in the data stream containing
+[calc_fixedstep] uses BED, PSL, or other entries in the data stream containing
 chromosome coordinates to create fixedstep entries from the SCORE field. The entries can
-be output with [write\_fixedstep] or used for the creation of Wiggle tracks in the
-UCSC genome browser with [upload\_to\_ucsc].
+be output with [write_fixedstep] or used for the creation of Wiggle tracks in the
+UCSC genome browser with [upload_to_ucsc].
 
 The fixedstep scores are calculated as the sum of the SCOREs of overlapping entries:
 
@@ -63,7 +63,7 @@ chr1   11   21
 chr1   12   22
 ```
 
-To calculate fixedstep entries first read them in with [read\_bed]:
+To calculate fixedstep entries first read them in with [read_bed]:
 
 ```
 read_bed -i test.bed | calc_fixedstep
@@ -96,19 +96,19 @@ REC_TYPE: fixed_step
 ---
 ```
 
-To output the fixedstep entries use [write\_fixedstep].
+To output the fixedstep entries use [write_fixedstep].
 
-To create a Wiggle track in the UCSC genome browser use [upload\_to\_ucsc].
+To create a Wiggle track in the UCSC genome browser use [upload_to_ucsc].
 
 ## See also
 
-[read\_bed]
+[read_bed]
 
-[read\_fixedstep]
+[read_fixedstep]
 
-[write\_fixedstep]
+[write_fixedstep]
 
-[upload\_to\_ucsc]
+[upload_to_ucsc]
 
 ## Author
 
@@ -126,6 +126,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[calc\_fixedstep] is part of the Biopieces framework.
+[calc_fixedstep] is part of the Biopieces framework.
 
 http://www.biopieces.org

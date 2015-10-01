@@ -1,10 +1,10 @@
 ﻿#summary Split sequences in the stream into subsequences.
 
-# Biopiece: split\_seq
+# Biopiece: split_seq
 
 ## Description
 
-[split\_seq] splits each sequences from records in the stream, into subsequences based on the word and step sizes.
+[split_seq] splits each sequences from records in the stream, into subsequences based on the word and step sizes.
 This results in overlapping or non-overlapping subsequences which are output as seperate records, while
 the original sequence is _not_ output to the stream. The positions (1-based) of the subsequences related to the
 original sequence is appended in brackets to each subsequence name.
@@ -39,7 +39,7 @@ Consider the following FASTA entry in the file `test.fna`
 ATGCACATTCGACTAGCA
 ```
 
-To read the sequence use [read\_fasta] using the `-w` switch to
+To read the sequence use [read_fasta] using the `-w` switch to
 chose a word size of 12:
 
 ```
@@ -94,7 +94,7 @@ SEQ_NAME: test[9-16]
 ---
 ```
 
-Or non-overlapping subsequences if the step\_size is equal to the word\_size:
+Or non-overlapping subsequences if the step_size is equal to the word_size:
 
 ```
 read_fasta -i test.fna | split_seq -w 9 -s 9
@@ -111,7 +111,7 @@ SEQ_NAME: test[10-18]
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
 ## Author
 
@@ -129,6 +129,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[split\_seq] is part of the Biopieces framework.
+[split_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

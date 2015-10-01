@@ -1,10 +1,10 @@
-﻿#summary Create an index from fixedstep entries in the stream for use with [get\_fixedstep].
+﻿#summary Create an index from fixedstep entries in the stream for use with [get_fixedstep].
 
-# Biopiece: create\_fixedstep\_index
+# Biopiece: create_fixedstep_index
 
 ## Description
 
-[create\_fixedstep\_index] creates a index of fixedstep entries in the stream.
+[create_fixedstep_index] creates a index of fixedstep entries in the stream.
 
 The resulting index will be:
 
@@ -48,9 +48,9 @@ You will then get the following files:
 
 ## See also
 
-[read\_fixedstep]
+[read_fixedstep]
 
-[get\_fixedstep]
+[get_fixedstep]
 
 ## Author
 
@@ -68,6 +68,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create\_fixedstep\_index] is part of the Biopieces framework.
+[create_fixedstep_index] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,8 +1,8 @@
-# Biopiece: read\_gff
+# Biopiece: read_gff
 
 ## Description
 
-[read\_gff] reads GFF (Generic Feature Format - version 3) data from one or
+[read_gff] reads GFF (Generic Feature Format - version 3) data from one or
 more files.
 
 For more about the GFF format:
@@ -36,7 +36,7 @@ Consider the following GFF entries in the file `test.gff`
 2L      FlyBase chromosome_band -204333 1326937 .       +       .       ID=band-21_chromosome_band;Name=band-21;
 ```
 
-Reading this file with [read\_gff] results in:
+Reading this file with [read_gff] results in:
 
 ```
 read_gff -i test.gff
@@ -56,7 +56,7 @@ SOURCE: FlyBase
 ```
 
 Notice how the ATT key has been split into key/value pairs that have been
-added to the record (ADD\_ID and ATT\_NAME).
+added to the record (ADD_ID and ATT_NAME).
 
 ## See also
 
@@ -76,6 +76,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_gff] is part of the Biopieces framework.
+[read_gff] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,13 +1,13 @@
 ﻿#summary Read 454 entries from FASTA and QUAL files.
 
-# Biopiece: read\_454
+# Biopiece: read_454
 
 ## Description
 
-[read\_454] read output from Roche's 454 sequencing platform.
+[read_454] read output from Roche's 454 sequencing platform.
 
 Roche's 454 data comes in two files per data set: Sequence data in a FASTA file and a file with pseudo FASTA entries
-containing the quality scores as a decimal number in the range 0-40 per base. [read\_454] simultaniously
+containing the quality scores as a decimal number in the range 0-40 per base. [read_454] simultaniously
 read in both files which must have the entries in the same order (default) and the decimal quality scores are encoded
 in a string of characters (each char = score + 64) similar to Illumina data.
 
@@ -46,7 +46,7 @@ TGAC
 26 36 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40
 ```
 
-To read in the data use [read\_454] like this:
+To read in the data use [read_454] like this:
 
 ```
 read_454 -i 454.fna -q 454.qual
@@ -60,7 +60,7 @@ SEQ_NAME: GG42H5Y01A9ZDB rank=0000022 x=406.5 y=2493.0 length=63
 
 ## See also
 
-[write\_454]
+[write_454]
 
 ## Author
 
@@ -78,6 +78,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_454] is part of the Biopieces framework.
+[read_454] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,4 +1,4 @@
-# Biopiece: transliterate\_seq
+# Biopiece: transliterate_seq
 
 ## Description
 
@@ -52,9 +52,9 @@ transliterate_seq -s nN -d
 
 ## See also
 
-[transliterate\_vals]
+[transliterate_vals]
 
-[uppercase\_seq]
+[uppercase_seq]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[transliterate\_seq] is part of the Biopieces framework.
+[transliterate_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

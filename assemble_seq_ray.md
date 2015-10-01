@@ -1,21 +1,21 @@
 ﻿#summary Assemble sequences in the stream using Ray.
 
-# Biopiece: assemble\_seq\_ray
+# Biopiece: assemble_seq_ray
 
 ## Description
 
-[assemble\_seq\_ray] assembles sequence in the stream using Ray and outputs the contig sequences
+[assemble_seq_ray] assembles sequence in the stream using Ray and outputs the contig sequences
 from the best assembly chosen as the one with the highest N50.
 
 A number of assemblies are created. Different k-mer lengths give very different assembly results and
 all uneven k-mer sizes from 19 to 31 are used per default.
 
-An assembly directory must be speficied, and [assemble\_seq\_ray] leaves the original assemblies
+An assembly directory must be speficied, and [assemble_seq_ray] leaves the original assemblies
 files in this directory.
 
 Consult the Ray documentation for more information.
 
-Ray and MPI must be installed in order for [assemble\_seq\_ray] to work.
+Ray and MPI must be installed in order for [assemble_seq_ray] to work.
 
 Read more here:
 
@@ -45,10 +45,10 @@ http://denovoassembler.sourceforge.net/index.html
 ## Examples
 
 In the below example illustrates a de-novo assembly of a Lactococcus lactus strain.
-The sequences are read with [read\_fastq] before
-being piped to [assemble\_seq\_ray]. Following the assembly, the contigs are written to
-file in FASTA format with [write\_fasta] and finally the contig sequences are analyzed
-with [analyze\_assembly]:
+The sequences are read with [read_fastq] before
+being piped to [assemble_seq_ray]. Following the assembly, the contigs are written to
+file in FASTA format with [write_fasta] and finally the contig sequences are analyzed
+with [analyze_assembly]:
 
 ```
 read_fastq -i Lactococcus_NCDO0505.fq |
@@ -66,21 +66,21 @@ COUNT: 5308
 ---
 ```
 
-Note that verbose output from [assemble\_seq\_ray] is enabled with the `-v` switch.
+Note that verbose output from [assemble_seq_ray] is enabled with the `-v` switch.
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[trim\_seq]
+[trim_seq]
 
-[write\_fasta]
+[write_fasta]
 
-[analyze\_assembly]
+[analyze_assembly]
 
-[asseble\_seq\_idba]
+[asseble_seq_idba]
 
-[asseble\_seq\_velvet]
+[asseble_seq_velvet]
 
 ## Author
 
@@ -98,6 +98,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble\_seq\_ray] is part of the Biopieces framework.
+[assemble_seq_ray] is part of the Biopieces framework.
 
 http://www.biopieces.org

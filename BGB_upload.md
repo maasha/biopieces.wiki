@@ -1,10 +1,10 @@
 ﻿#summary Upload data to a local Biopieces Genome Browser.
 
-# Biopiece: BGB\_upload
+# Biopiece: BGB_upload
 
 ## Description
 
-Use [BGB\_upload] to upload sequence or track to the Biopieces Genome Browser (BGB).
+Use [BGB_upload] to upload sequence or track to the Biopieces Genome Browser (BGB).
 
 ## Usage
 
@@ -42,11 +42,11 @@ read_kiss -i test.kiss | BGB_upload -c Bacteria -g S.aureus_M1 -a 2009-02-07 -t 
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[read\_kiss]
+[read_kiss]
 
-[BGB\_list]
+[BGB_list]
 
 ## Author
 
@@ -64,6 +64,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[BGB\_upload] is part of the Biopieces framework.
+[BGB_upload] is part of the Biopieces framework.
 
 http://www.biopieces.org

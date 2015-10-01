@@ -1,10 +1,10 @@
 ﻿#summary Analyze assembled sequences in the stream and output stats.
 
-# Biopiece: analyze\_assembly
+# Biopiece: analyze_assembly
 
 ## Description
 
-[analyze\_assembly] can be used to analyze a sequence assembly given as contig sequences in the
+[analyze_assembly] can be used to analyze a sequence assembly given as contig sequences in the
 stream and output some basic stats:
 
 ```
@@ -71,7 +71,7 @@ ATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ATGCACATTGATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ```
 
-To find the N50 read in the sequences with [read\_fasta]:
+To find the N50 read in the sequences with [read_fasta]:
 
 ```
 read_fasta -i test.fna | analyze_assembly
@@ -127,13 +127,13 @@ read_fasta -i test.fna | analyze_assembly -o stats.txt -x
 
 ## See also
 
-[mean\_vals]
+[mean_vals]
 
-[median\_vals]
+[median_vals]
 
-[analyze\_vals]
+[analyze_vals]
 
-[calc\_N50]
+[calc_N50]
 
 ## Author
 
@@ -151,6 +151,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_assembly] is part of the Biopieces framework.
+[analyze_assembly] is part of the Biopieces framework.
 
 http://www.biopieces.org

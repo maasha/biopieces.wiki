@@ -1,31 +1,31 @@
 ﻿#summary Upload data to local UCSC Genome Browser Database.
 
-# Biopiece: upload\_to\_ucsc
+# Biopiece: upload_to_ucsc
 
 ## Description
 
-[upload\_to\_ucsc] handles uploading data to the UCSC Genome Browser Database as custom tracks of
+[upload_to_ucsc] handles uploading data to the UCSC Genome Browser Database as custom tracks of
 BED, PSL, or Wiggle type. A variety of different data formats can be read with the appropriate
 Biopieces or the result from a number or other Biopieces can be used directly.
-[upload\_to\_ucsc] creates a table in the MySQL database and appends an entry in the `~/ucsc/my_tracks.ra` file.
+[upload_to_ucsc] creates a table in the MySQL database and appends an entry in the `~/ucsc/my_tracks.ra` file.
 
 The following data formats are supported:
 
-  * BED [read\_bed]
-  * PSL [read\_psl]
-  * BLAST [read\_blast\_tab]
-  * fixedStep [read\_fixedstep] (creates a Wiggle track)
+  * BED [read_bed]
+  * PSL [read_psl]
+  * BLAST [read_blast_tab]
+  * fixedStep [read_fixedstep] (creates a Wiggle track)
 
 Results from the following Biopieces can be uploaded directly to the UCSC Genome Browser:
 
-  * [patscan\_seq]
-  * [blat\_seq]
-  * [blast\_seq]
-  * [bowtie\_seq]
-  * [vmatch\_seq]
-  * [fold\_seq]
+  * [patscan_seq]
+  * [blat_seq]
+  * [blast_seq]
+  * [bowtie_seq]
+  * [vmatch_seq]
+  * [fold_seq]
 
-[upload\_to\_ucsc] requires a local mirror of the UCSC Genome Browser to be installed.
+[upload_to_ucsc] requires a local mirror of the UCSC Genome Browser to be installed.
 
 http://hgdownload.cse.ucsc.edu/downloads.html
 
@@ -57,7 +57,7 @@ http://hgdownload.cse.ucsc.edu/downloads.html
 
 ## Examples
 
-To read in a BED file, first read it with [read\_bed]:
+To read in a BED file, first read it with [read_bed]:
 
 ```
 read_bed -i test.bed | upload_to_ucsc -d danRer4 -t mah_test -x
@@ -100,7 +100,7 @@ fixedStep chrom=chr2L start=1 step=1
 1.863323
 ```
 
-To create a Wiggle track from this file, read it with [read\_fixedstep]:
+To create a Wiggle track from this file, read it with [read_fixedstep]:
 
 ```
 read_fixedstep -i test.fixedstep | upload_to_ucsc -d <database> -t <table> -x
@@ -111,27 +111,27 @@ Read more about Wiggle format here:
 http://genome.ucsc.edu/goldenPath/help/wiggle.html
 
 If you want to visualize RNA secondary structure the table name must include `rnaSecStr`.
-See [fold\_seq] for more information.
+See [fold_seq] for more information.
 
 ## See also
 
-[read\_bed]
+[read_bed]
 
-[read\_psl]
+[read_psl]
 
-[read\_blast\_tab]
+[read_blast_tab]
 
-[read\_fixedstep]
+[read_fixedstep]
 
-[patscan\_seq]
+[patscan_seq]
 
-[blat\_seq]
+[blat_seq]
 
-[blast\_seq]
+[blast_seq]
 
-[vmatch\_seq]
+[vmatch_seq]
 
-[fold\_seq]
+[fold_seq]
 
 ## Author
 
@@ -149,6 +149,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[upload\_to\_ucsc] is part of the Biopieces framework.
+[upload_to_ucsc] is part of the Biopieces framework.
 
 http://www.biopieces.org

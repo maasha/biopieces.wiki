@@ -1,15 +1,15 @@
 ﻿#summary Plot a simple histogram.
 
-# Biopiece: plot\_histogram
+# Biopiece: plot_histogram
 
 ## Description
 
-[plot\_histogram] uses a specified key to plot a histogram where each column is the
+[plot_histogram] uses a specified key to plot a histogram where each column is the
 value of the key, and the height of the column indicates the number of records with this value.
 Plotting is done using GNUplot which allows for different types of output the default one being
 crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_histogram] to work. Read more here:
+GNUplot must be installed for [plot_histogram] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -40,7 +40,7 @@ http://www.gnuplot.info/
 ## Examples
 
 To generate a ASCII graphics distrubution you merely need to pipe the stream
-through [plot\_histogram]:
+through [plot_histogram]:
 
 ```
 read_psl -i test.psl | plot_histogram -xk SCORE
@@ -94,9 +94,9 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_psl]
+[read_psl]
 
-[plot\_lendist]
+[plot_lendist]
 
 ## Author
 
@@ -114,6 +114,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_histogram] is part of the Biopieces framework.
+[plot_histogram] is part of the Biopieces framework.
 
 http://www.biopieces.org

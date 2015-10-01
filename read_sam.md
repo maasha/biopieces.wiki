@@ -1,10 +1,10 @@
 ﻿#summary Read SAM entries from one or more files.
 
-# Biopiece: read\_sam
+# Biopiece: read_sam
 
 ## Description
 
-[read\_sam] read in alignment entries from SAM files.
+[read_sam] read in alignment entries from SAM files.
 
 Currently only single end alignments can be parsed.
 
@@ -94,6 +94,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_sam] is part of the Biopieces framework.
+[read_sam] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,13 +1,13 @@
 ﻿#summary Write sequence type records to FASTA files according to a specified key.
 
-# Biopiece: write\_fasta\_files
+# Biopiece: write_fasta_files
 
 ## Description
 
-[write\_fasta\_files] writes sequences from the data stream to multiple FASTA files given a specified key.
+[write_fasta_files] writes sequences from the data stream to multiple FASTA files given a specified key.
 All FASTA type records containing the specified key will be written to files according to the value of the key.
 
-[write\_fasta\_files] supports gzip and bzip2 output (and wrapped output).
+[write_fasta_files] supports gzip and bzip2 output (and wrapped output).
 
 For more about the FASTA format:
 
@@ -109,9 +109,9 @@ Test_dir/
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[write\_fasta]
+[write_fasta]
 
 ## Author
 
@@ -129,6 +129,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_fasta\_files] is part of the Biopieces framework.
+[write_fasta_files] is part of the Biopieces framework.
 
 http://www.biopieces.org

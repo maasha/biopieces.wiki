@@ -1,10 +1,10 @@
 ﻿#summary merge pair-end sequences in the stream.
 
-# Biopiece: merge\_pair\_seq
+# Biopiece: merge_pair_seq
 
 ## Description
 
-[merge\_pair\_seq] merges paired sequences in the stream, if these are interleaved. Sequence names must be in
+[merge_pair_seq] merges paired sequences in the stream, if these are interleaved. Sequence names must be in
 either Illumina1.3/1.5 format trailing a `/1` or `/2` or Illumina1.8 containing ` 1:` or ` 2:`. Sequence names
 must match accordingly in order to merge sequences.
 
@@ -67,7 +67,7 @@ CCTCTTCGCTACCCATGCTT
 ??,<??B?BB?BBBBBFF?F
 ```
 
-To merge these interleaved pair-end sequences use [merge\_pair\_seq]:
+To merge these interleaved pair-end sequences use [merge_pair_seq]:
 
 ```
 read_fastq -e base_33 -i test.fq | merge_pair_seq 
@@ -97,9 +97,9 @@ SEQ_LEN_RIGHT: 20
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[join\_seq]
+[join_seq]
 
 ## Author
 
@@ -118,6 +118,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[merge\_pair\_seq] is part of the Biopieces framework.
+[merge_pair_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

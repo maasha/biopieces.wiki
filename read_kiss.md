@@ -1,6 +1,6 @@
 ﻿#summary Read KISS data from one or more files.
 
-# Biopiece: read\_kiss
+# Biopiece: read_kiss
 
 ## Description
 
@@ -8,18 +8,18 @@ KISS .
 
 The KISS format (Keep it Simple Stupid) is a text based data format for describing generic feature information in a simple format with one feature per line in 12 tab-separated columns:
 
-  1. S\_ID: Subject ID - e.g. chr12.
-  1. S\_BEG: Begin position of a feature relating to the subject sequence. 0-based.
-  1. S\_END: End position of a feature relating to the subject sequence.
-  1. Q\_ID: Query ID - e.g. a Solexa read ID e.g. a3\_2VCOjxwXsN1
+  1. S_ID: Subject ID - e.g. chr12.
+  1. S_BEG: Begin position of a feature relating to the subject sequence. 0-based.
+  1. S_END: End position of a feature relating to the subject sequence.
+  1. Q_ID: Query ID - e.g. a Solexa read ID e.g. a3_2VCOjxwXsN1
   1. SCORE: A float that can describe e.g. a BLAT score.
   1. STRAND: Denotes which strand a feature relates to. + or -.
   1. HITS: Number of times a feature is found in the subject sequence.
   1. ALIGN: Comma-separated list of alignment descriptors for mismatches, insertions, and deletions `*`).
-  1. BLOCK\_COUNT: Number of blocks in a feature (i.e. exons).
-  1. BLOCK\_BEGS: Comma-separated list of block begin positions. Offset is S\_BEG.
-  1. BLOCK\_LENS: Comma-separated list of block lengths.
-  1. BLOCK\_TYPE: Comma-separated list of block types (0=Gap,1=Non-gap,2=CDS,3=5'UTR,4=3'UTR).
+  1. BLOCK_COUNT: Number of blocks in a feature (i.e. exons).
+  1. BLOCK_BEGS: Comma-separated list of block begin positions. Offset is S_BEG.
+  1. BLOCK_LENS: Comma-separated list of block lengths.
+  1. BLOCK_TYPE: Comma-separated list of block types (0=Gap,1=Non-gap,2=CDS,3=5'UTR,4=3'UTR).
 
 Values in fields 4-12 are optional and empty fields must contain a '.'.
 
@@ -84,7 +84,7 @@ read_kiss -i '*.kiss'
 
 ## See also
 
-[write\_kiss]
+[write_kiss]
 
 ## Author
 
@@ -102,6 +102,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_kiss] is part of the Biopieces framework.
+[read_kiss] is part of the Biopieces framework.
 
 http://www.biopieces.org

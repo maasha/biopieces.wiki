@@ -1,6 +1,6 @@
 ﻿#summary Transliterate chars from values in stream.
 
-# Biopiece: transliterate\_vals
+# Biopiece: transliterate_vals
 
 ## Description
 
@@ -49,7 +49,7 @@ CTTGGTGCCCGTCACGCGCACTGCGTCGCCCTGAATGCTCGCCTGNNCCT
 ceceeee\e``cd^^Yb`b`cc``c\accccZT`YTbYb`Y\VZYBBa\Y
 ```
 
-Using [transliterate\_vals] we can do:
+Using [transliterate_vals] we can do:
 
 ```
 read_fastq -i test.fq |
@@ -75,7 +75,7 @@ OOOOOOOoOOOOOOOoOOOOOOOOOoOOOOOooOooOoOOooooo  Ooo
 
 ## See also
 
-[transliterate\_seq]
+[transliterate_seq]
 
 ## Author
 
@@ -93,6 +93,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[transliterate\_vals] is part of the Biopieces framework.
+[transliterate_vals] is part of the Biopieces framework.
 
 http://www.biopieces.org

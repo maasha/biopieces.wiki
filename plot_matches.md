@@ -1,17 +1,17 @@
 ﻿#summary Generate a dotplot of matches in the stream.
 
-# Biopiece: plot\_matches
+# Biopiece: plot_matches
 
 ## Description
 
-[plot\_matches] is used to create dotplots of matches in the stream. The matches are found using
-[match\_seq]. Default graphics are crufty ASCII and you probably want high resolution postscript
+[plot_matches] is used to create dotplots of matches in the stream. The matches are found using
+[match_seq]. Default graphics are crufty ASCII and you probably want high resolution postscript
 or SVG output instead with is easy using the `-t` switch. Plotting is done using GNUplot which
 allows for different types of output the default one being crufty ASCII graphics.
 
-[plot\_matches] uses `Q_BEG`, `Q_END`, `S_BEG`, `S_END`, and `STRAND` keys from the stream.
+[plot_matches] uses `Q_BEG`, `Q_END`, `S_BEG`, `S_END`, and `STRAND` keys from the stream.
 
-GNUplot must be installed for [plot\_chrdist] to work. Read more here:
+GNUplot must be installed for [plot_chrdist] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -39,8 +39,8 @@ http://www.gnuplot.info/
 
 ## Examples
 
-To create a dotplot of two _Helicobactor_ _pylori_ genomes first read in the sequence with [read\_fasta],
-then find all matches between the genomes using [match\_seq]:
+To create a dotplot of two _Helicobactor_ _pylori_ genomes first read in the sequence with [read_fasta],
+then find all matches between the genomes using [match_seq]:
 
 ```
 read_fasta -i H.pyl_26695.fna,H.pyl_j99.fna | match_seq | plot_matches -xt post -o dotplot.ps
@@ -59,9 +59,9 @@ http://www.inkscape.org/
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[match\_seq]
+[match_seq]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_matches] is part of the Biopieces framework.
+[plot_matches] is part of the Biopieces framework.
 
 http://www.biopieces.org

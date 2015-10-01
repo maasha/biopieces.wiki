@@ -1,18 +1,18 @@
 ﻿#summary Write features from stream in GFF format.
 
-# Biopiece: write\_gff
+# Biopiece: write_gff
 
 ## Description
 
-[write\_gff] write features from the data stream in GFF format (Generic Feature Format ver 3).
+[write_gff] write features from the data stream in GFF format (Generic Feature Format ver 3).
 
 Biopiece records containing the 9 keys required in the GFF format will be output:
 
-  1. Q\_ID
+  1. Q_ID
   1. SOURCE
   1. TYPE
-  1. Q\_BEG
-  1. Q\_END
+  1. Q_BEG
+  1. Q_END
   1. SCORE
   1. STRAND
   1. PHASE
@@ -61,7 +61,7 @@ http://www.sequenceontology.org/resources/gff3.html
 
 ## See also
 
-[read\_gff]
+[read_gff]
 
 ## Author
 
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_gff] is part of the Biopieces framework.
+[write_gff] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,11 +1,11 @@
 ﻿#summary Reverse sequences in the stream.
 
-# Biopiece: reverse\_seq
+# Biopiece: reverse_seq
 
 ## Description
 
-[reverse\_seq] reverses sequences in the stream which is useful for extracting subsequences
-[extract\_seq] also reverses
+[reverse_seq] reverses sequences in the stream which is useful for extracting subsequences
+[extract_seq] also reverses
 quality scores if a SCORES key is found.
 
 ## Usage
@@ -25,21 +25,21 @@ quality scores if a SCORES key is found.
 
 ## Examples
 
-To reverse sequences simply pipe the stream through [reverse\_seq]:
+To reverse sequences simply pipe the stream through [reverse_seq]:
 
 ```
 ... | reverse_seq
 ```
 
-To reverse complement sequence first reverse the sequence with [reverse\_seq] and then
-complement it using [complement\_seq] (or visa versa):
+To reverse complement sequence first reverse the sequence with [reverse_seq] and then
+complement it using [complement_seq] (or visa versa):
 
 ```
 ... | reverse_seq | complement_seq
 ```
 
-To obtain the last  e.g. five residues from all sequences, first use [reverse\_seq],
-and then re-reverse with [reverse\_seq]:
+To obtain the last  e.g. five residues from all sequences, first use [reverse_seq],
+and then re-reverse with [reverse_seq]:
 
 ```
 ... | reverse_seq | extract_seq -l 5 | reverse_seq
@@ -47,9 +47,9 @@ and then re-reverse with [reverse\_seq]:
 
 ## See also
 
-[complement\_seq]
+[complement_seq]
 
-[extract\_seq]
+[extract_seq]
 
 ## Author
 
@@ -67,6 +67,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[reverse\_seq] is part of the Biopieces framework.
+[reverse_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

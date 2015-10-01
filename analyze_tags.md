@@ -1,18 +1,18 @@
-# Biopiece: analyze\_tags
+# Biopiece: analyze_tags
 
 ## Description
 
-[analyze\_tags] creates a sequence tag length and clone count distribution.
+[analyze_tags] creates a sequence tag length and clone count distribution.
 The distribution consists of three columns or record keys:
 
-  * TAG\_LEN
-  * TAG\_COUNT
-  * TAG\_CLONES
+  * TAG_LEN
+  * TAG_COUNT
+  * TAG_CLONES
 
-The TAG\_LEN is either the SEQ\_LEN or BED\_LEN depending on the record type.
-The TAG\_COUNT is the number of tags with a given tab length. THE CLONE\_COUNT is sum of clones for a given TAG\_LEN.
-The CLONE\_COUNT for each tag is the last number following a `_` in the SEQ\_NAME
-or Q\_ID e.g. GPL4738\_GSM154618\_4\_8 has a clone count of 8.
+The TAG_LEN is either the SEQ_LEN or BED_LEN depending on the record type.
+The TAG_COUNT is the number of tags with a given tab length. THE CLONE_COUNT is sum of clones for a given TAG_LEN.
+The CLONE_COUNT for each tag is the last number following a `_` in the SEQ_NAME
+or Q_ID e.g. GPL4738_GSM154618_4_8 has a clone count of 8.
 
 ## Usage
 
@@ -56,8 +56,8 @@ TCACTGGGCTTTGTTTATCTCA
 TATCACAGCCAGCTTTGATGAGCT
 ```
 
-To read the sequences use [read\_fasta] and
-write the output with [write\_tab]:
+To read the sequences use [read_fasta] and
+write the output with [write_tab]:
 
 ```
 read_fasta -i test.fna | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONES
@@ -86,8 +86,8 @@ chr2L   8594716 8594743 GPL6817_GSM286603_19_2  145     +
 chr2L   16160570        16160597        GPL6817_GSM286603_19_2  145     +
 ```
 
-To read the BED entries use [read\_bed] and
-write the output with [write\_tab];
+To read the BED entries use [read_bed] and
+write the output with [write_tab];
 
 ```
 read_bed -i test.bed | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONES
@@ -102,11 +102,11 @@ read_bed -i test.bed | analyze_tags | write_tab -cxk TAG_LEN,TAG_COUNT,TAG_CLONE
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[read\_bed]
+[read_bed]
 
-[write\_tab]
+[write_tab]
 
 ## Author
 
@@ -124,6 +124,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_tags] is part of the Biopieces framework.
+[analyze_tags] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,10 +1,10 @@
 ﻿#summary Shuffle records in the stream.
 
-# Biopiece: shuffle\_records
+# Biopiece: shuffle_records
 
 ## Description
 
-[shuffle\_records] shuffles the records in the stream and output the records in
+[shuffle_records] shuffles the records in the stream and output the records in
 random order.
 
 Beware of memory usage since all records are loaded into memory for shuffling.
@@ -56,11 +56,11 @@ gggg
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[write\_fasta]
+[write_fasta]
 
-[random\_records]
+[random_records]
 
 ## Author
 
@@ -78,6 +78,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[shuffle\_records] is part of the Biopieces framework.
+[shuffle_records] is part of the Biopieces framework.
 
 http://www.biopieces.org

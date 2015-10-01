@@ -1,16 +1,16 @@
 ﻿#summary Plot one or more lines.
 
-# Biopiece: plot\_lines
+# Biopiece: plot_lines
 
 ## Description
 
-[plot\_lines] is somewhat unfinished, but is intended to be able to plot a list of values to specified keys
+[plot_lines] is somewhat unfinished, but is intended to be able to plot a list of values to specified keys
 as multiple lines. Alternatively, plot a key with a list of ; separated values.
 
 Plotting is done using GNUplot which allows for different types of output the default one being
 crufty ASCII graphics.
 
-GNUplot must be installed for [plot\_lines] to work. Read more here:
+GNUplot must be installed for [plot_lines] to work. Read more here:
 
 http://www.gnuplot.info/
 
@@ -46,7 +46,7 @@ Considere the following table in the file `test.tab`:
 38;37;36;36;36;35;35;35;34;33;33;19;16;17;16;18;19;15;13;13;12;13;12;12;11;11;10;9;9;8;8
 ```
 
-Now, reading in this data using [read\_tab] will result in the following Biopieces record:
+Now, reading in this data using [read_tab] will result in the following Biopieces record:
 
 ```
 read_tab -i test.tab                      
@@ -55,7 +55,7 @@ V0: 38;37;36;36;36;35;35;35;34;33;33;19;16;17;16;18;19;15;13;13;12;13;12;12;11;1
 ---
 ```
 
-This data is a ; separated list and can be plottet with ASCII graphics using [plot\_lines] with the `-l` switch:
+This data is a ; separated list and can be plottet with ASCII graphics using [plot_lines] with the `-l` switch:
 
 ```
 read_tab -i test.tab | plot_lines -l V0 -x
@@ -124,9 +124,9 @@ read_tab -i test.tab | plot_lines -l V0 -x
 
 ## See also
 
-[plot\_histogram]
+[plot_histogram]
 
-[plot\_lendist]
+[plot_lendist]
 
 ## Author
 
@@ -144,6 +144,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_lines] is part of the Biopieces framework.
+[plot_lines] is part of the Biopieces framework.
 
 http://www.biopieces.org

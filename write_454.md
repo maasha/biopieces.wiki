@@ -1,6 +1,6 @@
 ﻿#summary Write sequences and quality scores from stream to FASTA and QUAL files.
 
-# Biopiece: write\_454
+# Biopiece: write_454
 
 ## Description
 
@@ -56,9 +56,9 @@ cat test.qual
 
 ## See also
 
-[read\_454]
+[read_454]
 
-[write\_fasta]
+[write_fasta]
 
 ## Author
 
@@ -76,6 +76,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_454] is part of the Biopieces framework.
+[write_454] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,8 +1,8 @@
-# Biopiece: plot\_karyogram
+# Biopiece: plot_karyogram
 
 ## Description
 
-[plot\_karyogram] to see which) and
+[plot_karyogram] to see which) and
 it is possible to depict chromosome positions based on Biopiece records in the stream. The output
 is SVG (Scalable Vector Graphics) and you need a SVG viewer to see the plot such as Firefox or
 Inskape (Inkscape can also be used to modify the resulting image).
@@ -44,9 +44,9 @@ And the result will look like this:
 
 ## See also
 
-[list\_genomes]
+[list_genomes]
 
-[read\_bed]
+[read_bed]
 
 ## Author
 
@@ -64,6 +64,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[plot\_karyogram] is part of the Biopieces framework.
+[plot_karyogram] is part of the Biopieces framework.
 
 http://www.biopieces.org

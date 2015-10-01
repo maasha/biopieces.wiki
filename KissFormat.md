@@ -28,18 +28,18 @@ The GFF format is impossible to work with because of the requirement of parsing 
 
 The KISS format (Keep it Simple Stupid) is a text based data format for describing generic feature information in a simple format with one feature per line in 12 tab-separated columns:
 
-  1. S\_ID: Subject ID - e.g. chr12.
-  1. S\_BEG: Begin position of a feature relating to the subject sequence. 0-based.
-  1. S\_END: End position of a feature relating to the subject sequence.
-  1. Q\_ID: Query ID - e.g. a Solexa read ID e.g. a3\_2VCOjxwXsN1
+  1. S_ID: Subject ID - e.g. chr12.
+  1. S_BEG: Begin position of a feature relating to the subject sequence. 0-based.
+  1. S_END: End position of a feature relating to the subject sequence.
+  1. Q_ID: Query ID - e.g. a Solexa read ID e.g. a3_2VCOjxwXsN1
   1. SCORE: A float that can describe e.g. a BLAT score.
   1. STRAND: Denotes which strand a feature relates to. + or -.
   1. HITS: Number of times a feature is found in the subject sequence.
   1. ALIGN: Comma-separated list of alignment descriptors for mismatches, insertions, and deletions `*`).
-  1. BLOCK\_COUNT: Number of blocks in a feature (e.g. introns + exons).
-  1. BLOCK\_BEGS: Comma-separated list of block begin positions. Offset is S\_BEG.
-  1. BLOCK\_LENS: Comma-separated list of block lengths.
-  1. BLOCK\_TYPE: Comma-separated list of block types (0=Gap,1=Non-gap,2=CDS,3=5'UTR,4=3'UTR).
+  1. BLOCK_COUNT: Number of blocks in a feature (e.g. introns + exons).
+  1. BLOCK_BEGS: Comma-separated list of block begin positions. Offset is S_BEG.
+  1. BLOCK_LENS: Comma-separated list of block lengths.
+  1. BLOCK_TYPE: Comma-separated list of block types (0=Gap,1=Non-gap,2=CDS,3=5'UTR,4=3'UTR).
 
 Values in fields 4-12 are optional and empty fields must contain a '.'.
 
@@ -57,7 +57,7 @@ Descriptors should be sorted by offset postion.
 # The KISS format description
 
 
-## Mandatory fields: S\_ID, S\_BEG, and S\_END fields
+## Mandatory fields: S_ID, S_BEG, and S_END fields
 
 The mandatory Subject ID `S_ID` field is used to identify the subject sequence which could be `chr1`, `contig00001`, or
 `gi|255961261|ref|NC_007492.2| Pseudomonas fluorescens Pf0-1, complete genome`. There are no restrictions to this field except that tabs must be escaped.
@@ -81,7 +81,7 @@ Contig1: -------------------------------
 ```
 
 
-## The Q\_ID field
+## The Q_ID field
 
 The optional Query ID `Q_ID` field is used to identify the query sequnce which could be the ID of a mapped sequence such as a Solexa e.g. `a3_2VCOjxwXsN1` or a gene ID `NM_006140`. There are no restrictions to this field except that tabs must be escaped.
 
@@ -191,20 +191,20 @@ Q_SEQ: TCG-AAGAGCTACGCCT-AAGGC
 ```
 
 
-## The BLOCK\_COUNT field
+## The BLOCK_COUNT field
 
 The optional `BLOCK_COUNT` field is used to denote the number of blocks in gapped alignments such as mapped paired-end
 reads, or multi-exon genes. `BLOCK_COUNT` is a positive integer.
 
-## The BLOCK\_BEGS field
+## The BLOCK_BEGS field
 
 The optional `BLOCK_BEGS` field contains a comma-separated list of block begin positions with `S_BEG` as offset.
 
-## The BLOCK\_LENS field
+## The BLOCK_LENS field
 
 The optional `BLOCK_LENS` field contains a comma-separated list of block lengths.
 
-## The BLOCK\_TYPE field
+## The BLOCK_TYPE field
 
 The optional `BLOCK_TYPE` field contains a comma-separated list of block types. `BLOCK_TYPE` is a positive integer
 denoting the block type which are the following:

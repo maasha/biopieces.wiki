@@ -1,6 +1,6 @@
 ﻿#summary Denoise sequences with quality scores in the stream.
 
-# Biopiece: denoise\_seq
+# Biopiece: denoise_seq
 
 ## Description
 
@@ -8,12 +8,12 @@ Sequences from Next Generation Sequencing projects contain errors introduced by 
 during growth, amplification, and sequencing, but also errors introduced by the sequencing
 platforms such as miscalled bases and homopolymer errors. For amplicon type sequencing you
 can used the abundance of sequences from a particular region to level out these errors. This
-is done by [denoise\_seq] which clusters all sequences with quality scores from the stream
+is done by [denoise_seq] which clusters all sequences with quality scores from the stream
 using Usearch at a specified clustering identity threshold. These clusters are subsequenctly
 aligned using Ustar, and for each aligned cluster a consensus sequence is determined along with
 mean quality scores for included residues.
 
-[denoise\_seq] should be used on seperate amplicon experiments only (i.e. after demultiplexing).
+[denoise_seq] should be used on seperate amplicon experiments only (i.e. after demultiplexing).
 
 The consensus determination is controlled by a number of parameters. Consider the below alignment:
 
@@ -57,7 +57,7 @@ residues is below 15 (default value). Which could have been the case for column 
 Note that the above filters may remove the same residues, and that the execution order of the
 filters are the same order as listed above.
 
-The output of [denoise\_seq] is consensus sequences from each cluster with mean quality scores
+The output of [denoise_seq] is consensus sequences from each cluster with mean quality scores
 for each column. The cluster number is indicated by the `CLUSTER` key and the number of sequences
 in each cluster is indicated by the `CLUSTER_COUNT`:
 
@@ -71,11 +71,11 @@ CLUSTER_COUNT: 2
 ---
 ```
 
-Warning: [denoise\_seq] is in a testing phase and rapid changes can be expected. Notice that using
+Warning: [denoise_seq] is in a testing phase and rapid changes can be expected. Notice that using
 the `--verbose` switch will dump the aligned clusters allowing visual inspection. Lowercase residues
 in the verbose output are deleted during the determination of the consensus sequence.
 
-Usearch must be installed in order for [denoise\_seq] to work.
+Usearch must be installed in order for [denoise_seq] to work.
 
 Read more here:
 
@@ -105,7 +105,7 @@ http://www.drive5.com/usearch/
 
 ## Examples
 
-We can denoise an amplicon experiment in a FASTQ file using [denoise\_seq] like this:
+We can denoise an amplicon experiment in a FASTQ file using [denoise_seq] like this:
 
 ```
 read_fastq -i input.fq | denoise_seq | write_fastq -o clusters.fq
@@ -113,7 +113,7 @@ read_fastq -i input.fq | denoise_seq | write_fastq -o clusters.fq
 
 Thus denoised consensus sequences representing each of the clusters will be written to `clusters.fq`
 
-It is possible to run [denoise\_seq] iteratively for two or three rounds:
+It is possible to run [denoise_seq] iteratively for two or three rounds:
 
 ```
 read_fastq -i input.fq | denoise_seq | denoise_seq | denoise_seq | write_fastq -o clusters.fq
@@ -122,7 +122,7 @@ read_fastq -i input.fq | denoise_seq | denoise_seq | denoise_seq | write_fastq -
 **Warning** the behaviour of usearch with ambiguity codes is not clear so remove these from the input.
 Also, outputting ambiguity codes can be prevented by setting -r > 0.5.
 
-For iterative denoising, you can inflate the clusters using [duplicate\_record] to get the correct
+For iterative denoising, you can inflate the clusters using [duplicate_record] to get the correct
 cluster counts at the end:
 
 ```
@@ -136,15 +136,15 @@ write_fastq -o consensus.fq
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[write\_fastq]
+[write_fastq]
 
-[uclust\_seq]
+[uclust_seq]
 
-[split\_vals]
+[split_vals]
 
-[duplicate\_record]
+[duplicate_record]
 
 ## Author
 
@@ -162,6 +162,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[denoise\_seq] is part of the Biopieces framework.
+[denoise_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

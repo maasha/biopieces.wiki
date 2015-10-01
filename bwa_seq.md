@@ -1,13 +1,13 @@
 ﻿#summary Use BWA to map sequences in the stream against a specified or genome or index.
 
-# Biopiece: bwa\_seq
+# Biopiece: bwa_seq
 
 ## Description
 
-[bwa\_seq] uses BWA to map sequences in the stream against a
-specified index created with [format\_genome].
+[bwa_seq] uses BWA to map sequences in the stream against a
+specified index created with [format_genome].
 Sequences can originate from Solexa or FASTQ type entries only (no FASTA).
-[bwa\_seq].
+[bwa_seq].
 
 The resulting records are based on the SAM format (http://samtools.sourceforge.net/) and
 look like this:
@@ -28,7 +28,7 @@ MRNM: =
 ---
 ```
 
-BWA must be installed for [bwa\_seq] to work. Read more about BWA here:
+BWA must be installed for [bwa_seq] to work. Read more about BWA here:
 
 http://maq.sourceforge.net/
 
@@ -57,8 +57,8 @@ or
 
 ## Examples
 
-In order to use [bwa\_seq] to map a stack of query sequences from a FASTQ file to a
-specified index previously created with [create\_bwa\_index], do:
+In order to use [bwa_seq] to map a stack of query sequences from a FASTQ file to a
+specified index previously created with [create_bwa_index], do:
 
 ```
 read_fastq -i query_sequences.fq | bwa_seq -i ~/my_dir/myindex
@@ -66,15 +66,15 @@ read_fastq -i query_sequences.fq | bwa_seq -i ~/my_dir/myindex
 
 ## See also
 
-[format\_genome]
+[format_genome]
 
-[list\_genomes]
+[list_genomes]
 
-[create\_bwa\_index]
+[create_bwa_index]
 
-[read\_fastq]
+[read_fastq]
 
-[read\_solexa]
+[read_solexa]
 
 ## Author
 
@@ -92,6 +92,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[bwa\_seq] is part of the Biopieces framework.
+[bwa_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

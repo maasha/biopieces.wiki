@@ -1,13 +1,13 @@
 ﻿#summary Align sequences in the stream.
 
-# Biopiece: align\_seq
+# Biopiece: align_seq
 
 ## Description
 
-[align\_seq] creates an alignment of all sequences in the stream.
+[align_seq] creates an alignment of all sequences in the stream.
 
-[align\_seq] currently uses Muscle as alignment engine, and Muscle must be installed in
-order for [align\_seq] to work.
+[align_seq] currently uses Muscle as alignment engine, and Muscle must be installed in
+order for [align_seq] to work.
 
 For more about Muscle:
 
@@ -45,8 +45,8 @@ AGCATCGACT
 TAACAGGCACT
 ```
 
-In order to align these sequences read the file with [read\_fasta] and pipe the stream to
-[align\_seq]:
+In order to align these sequences read the file with [read_fasta] and pipe the stream to
+[align_seq]:
 
 ```
 read_fasta -i test.fna | align_seq
@@ -73,7 +73,7 @@ SEQ_NAME: test4
 ---
 ```
 
-The resulting alignment can then be written in FASTA format using [write\_fasta]:
+The resulting alignment can then be written in FASTA format using [write_fasta]:
 
 ```
 read_fasta -i test.fna | align_seq | write_fasta -x
@@ -90,7 +90,7 @@ ACGAAACTAGCATC
 ----AGCATCGACT
 ```
 
-Or you can write the alignment in pretty text format using [write\_align]:
+Or you can write the alignment in pretty text format using [write_align]:
 
 ```
 read_fasta -i test.fna | align_seq | write_align -x
@@ -104,7 +104,7 @@ test4            ----AGCATCGACT
 Consensus: 50%   ----A-C----ACT
 ```
 
-If there is only two aligned sequence in the stream, [write\_align] will output
+If there is only two aligned sequence in the stream, [write_align] will output
 a pairwise alignment in pretty text:
 
 ```
@@ -118,15 +118,15 @@ test2       ---GAATCGACT
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[write\_fasta]
+[write_fasta]
 
-[write\_align]
+[write_align]
 
-[invert\_align]
+[invert_align]
 
-[tile\_seq]
+[tile_seq]
 
 ## Author
 
@@ -144,6 +144,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[align\_seq] is part of the Biopieces framework.
+[align_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

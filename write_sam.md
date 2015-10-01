@@ -1,29 +1,29 @@
 ﻿#summary Write sequences from stream in SAM format.
 
-# Biopiece: write\_sam
+# Biopiece: write_sam
 
 ## Description
 
-[write\_sam] writes sequence from the data stream in SAM format if the stream
+[write_sam] writes sequence from the data stream in SAM format if the stream
 contains the following keys:
 
-  * Q\_ID
-  * S\_ID
-  * S\_BEG
+  * Q_ID
+  * S_ID
+  * S_BEG
   * MAPQ
   * CIGAR
   * SEQ
 
 possibly including these optional keys:
 
-  * Q\_ID2
-  * S\_BEG2
+  * Q_ID2
+  * S_BEG2
   * TLEN
   * SCORES
   * NM
   * MD
 
-[write\_sam] is provisional only - no header section is output.
+[write_sam] is provisional only - no header section is output.
 
 For more about the SAM format:
 
@@ -63,7 +63,7 @@ Write zipped entries to file 'test.sam.gz'.
 
 ## See also
 
-[read\_sam]
+[read_sam]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_sam] is part of the Biopieces framework.
+[write_sam] is part of the Biopieces framework.
 
 http://www.biopieces.org

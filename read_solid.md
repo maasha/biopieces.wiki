@@ -1,8 +1,8 @@
-# Biopiece: read\_solid
+# Biopiece: read_solid
 
 ## Description
 
-[read\_solid] reads and converts SOLID entries in color space to
+[read_solid] reads and converts SOLID entries in color space to
 nucleotide space.
 
 SOLID format consits of files with lines like the below one:
@@ -26,12 +26,12 @@ SEQ_QUAL: 6;13;27;12;15;6;12;9;4;24;25;14;15;22;4;18;27;19;13;4;4;5;6;12;11;24;8
 
 The keys explained:
 
-  * SCORE\_MEAN - The mean of all the quality scores in SEQ\_QUAL.
+  * SCORE_MEAN - The mean of all the quality scores in SEQ_QUAL.
   * SEQ - The sequence in nucleotide space.
-  * SEQ\_CS - The sequence in color space.
-  * SEQ\_LEN - Sequence length.
-  * SEQ\_NAME - Sequence length.
-  * SEQ\_QUAL - List of quality scores.
+  * SEQ_CS - The sequence in color space.
+  * SEQ_LEN - Sequence length.
+  * SEQ_NAME - Sequence length.
+  * SEQ_QUAL - List of quality scores.
 
 For more about the SOLID:
 
@@ -67,7 +67,7 @@ read_solid -i test.solid -q 10         #  Change quality score threshold to 10.
 
 ## See also
 
-[write\_solid]
+[write_solid]
 
 ## Author
 
@@ -85,6 +85,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_solid] is part of the Biopieces framework.
+[read_solid] is part of the Biopieces framework.
 
 http://www.biopieces.org

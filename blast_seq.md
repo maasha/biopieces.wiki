@@ -1,18 +1,18 @@
 ﻿#summary BLAST sequences in the stream against a specified database or genome.
 
-# Biopiece: blast\_seq
+# Biopiece: blast_seq
 
 ## Description
 
-[blast\_seq] uses NCBI's BLAST to BLAST all sequences in the stream against a
-specified database created either with [create\_blast\_index].
+[blast_seq] uses NCBI's BLAST to BLAST all sequences in the stream against a
+specified database created either with [create_blast_index].
 The sequence type of the query sequence is guessed automagically and the
 sequences type of the BLAST database is determined based on the suffix
 (`.n*` equals nucleotide while `.p*` equals protein). Based on the query
 sequence type and the index sequence type the BLAST program is guessed, but can
 be overridden using the `-p` switch (only necessary for tblastx).
 
-[blast\_seq] emit records like the below example:
+[blast_seq] emit records like the below example:
 
 ```
 STRAND: -
@@ -32,7 +32,7 @@ S_END: 37239
 ---
 ```
 
-NCBI BLAST/formatdb must be installed in order for [blast\_seq] to work.
+NCBI BLAST/formatdb must be installed in order for [blast_seq] to work.
 
 Read more here:
 
@@ -71,33 +71,33 @@ or
 ## Examples
 
 To BLAST sequence in a FASTA file against a BLAST index previously created
-with [create\_blast\_index], do:
+with [create_blast_index], do:
 
 ```
 read_fasta -i <FASTA file(s)> | blast_seq -d ~/my_blast_dir/my_blast_index
 ```
 
-To BLAST sequences against a genome previously formatted with [format\_genome], do:
+To BLAST sequences against a genome previously formatted with [format_genome], do:
 
 ```
 read_fasta -i <FASTA file(s)> | blast_seq -g <genome>
 ```
 
-To list avalible genomes use [list\_genomes].
+To list avalible genomes use [list_genomes].
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[create\_blast\_index]
+[create_blast_index]
 
-[format\_genome]
+[format_genome]
 
-[list\_genomes]
+[list_genomes]
 
-[write\_blast]
+[write_blast]
 
-[read\_blast\_tab]
+[read_blast_tab]
 
 ## Author
 
@@ -115,6 +115,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[blast\_seq] is part of the Biopieces framework.
+[blast_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

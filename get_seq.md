@@ -1,10 +1,10 @@
 ﻿#summary Extract a subsequence from an indexed sequence.
 
-# Biopiece: get\_seq
+# Biopiece: get_seq
 
 ## Description
 
-[get\_seq].
+[get_seq].
 The subsequences can be obtained explicitly or from BED/PSL/BLAST entries in the stream.
 
 ## Usage
@@ -47,7 +47,7 @@ ACATGAGAGCTTAGTACGTG
 TAAACATGAGAGCTTAGTAA
 ```
 
-First, we need a sequence index which we make with [create\_seq\_index]:
+First, we need a sequence index which we make with [create_seq_index]:
 
 ```
 read_fasta -i test.fna | create_seq_index -d my_dir -i my_index -x
@@ -105,7 +105,7 @@ SEQ_NAME: test2
 ---
 ```
 
-Finally, it is possible to get multiple sequences from the stream where [get\_seq] uses the
+Finally, it is possible to get multiple sequences from the stream where [get_seq] uses the
 value of `SEQ_NAME`, `BEG`, `END`, and `LEN` to extract subsequences.
 
 Consider the following table in `test.tab`:
@@ -156,15 +156,15 @@ LEN: 5
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[read\_tab]
+[read_tab]
 
-[create\_seq\_index]
+[create_seq_index]
 
-[get\_genome\_seq]
+[get_genome_seq]
 
-[extract\_seq]
+[extract_seq]
 
 ## Author
 
@@ -182,6 +182,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[get\_seq] is part of the Biopieces framework.
+[get_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

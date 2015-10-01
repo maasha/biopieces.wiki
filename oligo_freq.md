@@ -1,8 +1,8 @@
-# Biopiece: oligo\_freq
+# Biopiece: oligo_freq
 
 ## Description
 
-Use [oligo\_freq] if you want to determine the frequencies of subsequences or
+Use [oligo_freq] if you want to determine the frequencies of subsequences or
 oligo of a sequence - or of all sequence in the stream. This is useful if you
 e.g. want to determine the di-nucleotide frequency or a codon usage frequence
 table.
@@ -35,7 +35,7 @@ AAATG
 TGAAA
 ```
 
-To read the sequence use [read\_fasta] using the `-w` switch to
+To read the sequence use [read_fasta] using the `-w` switch to
 chose a word size of 3:
 
 ```
@@ -126,11 +126,11 @@ TGA     1       0.1667
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
 [grab]
 
-[write\_tab]
+[write_tab]
 
 ## Author
 
@@ -148,6 +148,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[oligo\_freq] is part of the Biopieces framework.
+[oligo_freq] is part of the Biopieces framework.
 
 http://www.biopieces.org

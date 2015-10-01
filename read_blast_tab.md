@@ -1,28 +1,28 @@
-# Biopiece: read\_blast\_tab
+# Biopiece: read_blast_tab
 
 ## Description
 
-[read\_blast\_tab] and written
-to file with [write\_blast] - or with `blastall` and the `-m 8` or `-m 9` switch.
+[read_blast_tab] and written
+to file with [write_blast] - or with `blastall` and the `-m 8` or `-m 9` switch.
 Each column in the table corresponds to the following keys:
 
-  1. Q\_ID        -  Query ID.
-  1. S\_ID        -  Subject ID.
+  1. Q_ID        -  Query ID.
+  1. S_ID        -  Subject ID.
   1. IDENT       -  Identity (%).
-  1. ALIGN\_LEN   -  Alignment length.
+  1. ALIGN_LEN   -  Alignment length.
   1. MISMATCHES  -  Number of mismatches.
   1. GAPS        -  Number of gaps.
-  1. Q\_BEG       -  Query begin.
-  1. Q\_END       -  Query end.
-  1. S\_BEG       -  Subject begin.
-  1. S\_END       -  Subject end.
-  1. E\_VAL       -  Expect value.
-  1. BIT\_SCORE   -  Bit score.
+  1. Q_BEG       -  Query begin.
+  1. Q_END       -  Query end.
+  1. S_BEG       -  Subject begin.
+  1. S_END       -  Subject end.
+  1. E_VAL       -  Expect value.
+  1. BIT_SCORE   -  Bit score.
 
 Furthermore, two extra keys are added to the record:
 
   * STRAND      -  Strand.
-  * REC\_TYPE    -  Record type.
+  * REC_TYPE    -  Record type.
 
 ## Usage
 
@@ -70,11 +70,11 @@ read_blast_tab -i '*.blast'
 
 ## See also
 
-[create\_blast\_index]
+[create_blast_index]
 
-[blast\_seq]
+[blast_seq]
 
-[write\_blast]
+[write_blast]
 
 ## Author
 
@@ -92,6 +92,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_blast\_tab] is part of the Biopieces framework.
+[read_blast_tab] is part of the Biopieces framework.
 
 http://www.biopieces.org

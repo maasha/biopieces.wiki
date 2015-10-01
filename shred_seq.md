@@ -1,10 +1,10 @@
 ﻿#summary Shred sequences in the stream into subsequences.
 
-# Biopiece: shred\_seq
+# Biopiece: shred_seq
 
 ## Description
 
-[shred\_seq] shred sequences into random subsequences of a specied length until a specified coverage is reached.
+[shred_seq] shred sequences into random subsequences of a specied length until a specified coverage is reached.
 The subsequences are alterately derived from the + and - strands.
 
 This is useful for generating artificial reads from contigs for use with different assembly software.
@@ -35,7 +35,7 @@ Consider the following FASTA entry in the file `test.fna`
 ATGCACATTCGACTAGCA
 ```
 
-To read the sequence use [read\_fasta] using the `-s` switch to
+To read the sequence use [read_fasta] using the `-s` switch to
 chose subsequences of size of 10 and `-c` to specify a coverage of 2:
 
 ```
@@ -61,9 +61,9 @@ SEQ_LEN: 10
 
 ## See also
 
-[split\_seq]
+[split_seq]
 
-[read\_fasta]
+[read_fasta]
 
 ## Author
 
@@ -81,6 +81,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[shred\_seq] is part of the Biopieces framework.
+[shred_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

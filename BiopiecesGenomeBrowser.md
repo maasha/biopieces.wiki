@@ -21,11 +21,11 @@ In BGB the addition of new genomes and manipulation of custom tracks are done us
 
 # Features
 
-  * Simple installation of new genomes using [BGB\_upload].
-  * Simple addition of custom tracks using [BGB\_upload].
-  * Simple removal of custom trakc using [BGB\_delete\_track].
-  * Intersection of custom tracks using [BGB\_intersect].
-  * All tracks can be listed with [BGB\_list].
+  * Simple installation of new genomes using [BGB_upload].
+  * Simple addition of custom tracks using [BGB_upload].
+  * Simple removal of custom trakc using [BGB_delete_track].
+  * Intersection of custom tracks using [BGB_intersect].
+  * All tracks can be listed with [BGB_list].
   * Simple Browser interface allowing moving, zooming, and centering.
   * Export of features as DNA sequence.
   * Searching for features using REGEXP.
@@ -93,7 +93,7 @@ Add the following line to your Apache servers main `httpd.conf` file:
 Include $BP_DIR/bp_conf/bp_httpd.conf
 ```
 
-Note that you must expand the $BP\_DIR to the full path.
+Note that you must expand the $BP_DIR to the full path.
 
 (stuff about certificates)
 

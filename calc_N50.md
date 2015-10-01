@@ -1,10 +1,10 @@
 ﻿#summary Calculate N50 for sequences in the stream.
 
-# Biopiece: calc\_N50
+# Biopiece: calc_N50
 
 ## Description
 
-[calc\_N50] can be used to calculate the N50 of sequences in the stream. N50 is typically used
+[calc_N50] can be used to calculate the N50 of sequences in the stream. N50 is typically used
 to decribe sequence assemblies.
 
 N50 is defined as the contig length such that using equal or longer contigs produces half the
@@ -49,7 +49,7 @@ ATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ATGCACATTGATGCACATTGATGCACATTGATGCACATTGATGCACATTG
 ```
 
-To find the N50 read in the sequences with [read\_fasta]:
+To find the N50 read in the sequences with [read_fasta]:
 
 ```
 read_fasta -i test.fna | calc_N50
@@ -95,11 +95,11 @@ read_fasta -i test.fna | calc_N50 -o N50.txt -x
 
 ## See also
 
-[mean\_vals]
+[mean_vals]
 
-[median\_vals]
+[median_vals]
 
-[analyze\_vals]
+[analyze_vals]
 
 ## Author
 
@@ -117,6 +117,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[calc\_N50] is part of the Biopieces framework.
+[calc_N50] is part of the Biopieces framework.
 
 http://www.biopieces.org

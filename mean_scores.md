@@ -1,16 +1,16 @@
 ﻿#summary Calculate the mean or local mean of quality SCORES in the stream.
 
-# Biopiece: mean\_scores
+# Biopiece: mean_scores
 
 ## Description
 
-[mean\_scores] calculates either the global or local mean value or quality SCORES
+[mean_scores] calculates either the global or local mean value or quality SCORES
 in the stream. The quality SCORES are encoded Phred style in character string.
 
-The global (default) behaviour calculates the SCORES\_MEAN as the sum of all the
+The global (default) behaviour calculates the SCORES_MEAN as the sum of all the
 scores over the length of the SCORES string.
 
-The local means SCORES\_MEAN\_LOCAL are calculated using means from a sliding window,
+The local means SCORES_MEAN_LOCAL are calculated using means from a sliding window,
 where the smallest mean is returned.
 
 Thus, subquality records, with either a overall too low mean quality or with local dip
@@ -81,11 +81,11 @@ Which indicates a local minimum was located at the stretch of KKKKK = 11+11+11+1
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[read\_fastq]
+[read_fastq]
 
-[mean\_vals]
+[mean_vals]
 
 ## Author
 
@@ -103,6 +103,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[mean\_scores] is part of the Biopieces framework.
+[mean_scores] is part of the Biopieces framework.
 
 http://www.biopieces.org

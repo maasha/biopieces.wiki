@@ -1,10 +1,10 @@
 ﻿#summary Assemble ordered overlapping pair-end sequences in the stream.
 
-# Biopiece: assemble\_pairs
+# Biopiece: assemble_pairs
 
 ## Description
 
-[assemble\_pairs] assembles overlapping pair-end sequences into single sequences that are output to the stream -
+[assemble_pairs] assembles overlapping pair-end sequences into single sequences that are output to the stream -
 the orginal sequences are not output. Assembly works by progressively considering all overlaps between the
 maximum considered overlap using the `-p` switch (default is the length of the shortest sequence) until the
 minimum required overlap supplied with the `-o` switch (default 1). For each overlap a percentage of mismatches
@@ -16,12 +16,12 @@ overlapping region is output in upper case and the remaining in lower case.
 
 Paired sequences must follow the Illuina 1.5 scheme where names end on /1 or /2 or the Illumina 1.8 scheme
 where the names contain a space followed by `1` or `2` and then a `:`. Futhermore, sequences must be in
-interleaved order in the stream - use [read\_fastq] for that.
+interleaved order in the stream - use [read_fastq] for that.
 
 The additional keys are added to records with merged sequences:
 
-  * OVERLAP\_LEN   - the length of the located overlap.
-  * HAMMING\_DIST  - the number of mismatches in the assembly.
+  * OVERLAP_LEN   - the length of the located overlap.
+  * HAMMING_DIST  - the number of mismatches in the assembly.
 
 ## Usage
 
@@ -44,7 +44,7 @@ The additional keys are added to records with merged sequences:
 ## Examples
 
 If you have two pair-end sequence files with the Illumina 1.5 or 1.8 scheme of naming pairs
-then you can assemble these using [assemble\_pairs] like this:
+then you can assemble these using [assemble_pairs] like this:
 
 ```
 read_fastq -i in1.fq -j in2.fq | assemble_pairs | write_fastq -o out.fq -x
@@ -52,9 +52,9 @@ read_fastq -i in1.fq -j in2.fq | assemble_pairs | write_fastq -o out.fq -x
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[write\_fastq]
+[write_fastq]
 
 ## Author
 
@@ -72,6 +72,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble\_pairs] is part of the Biopieces framework.
+[assemble_pairs] is part of the Biopieces framework.
 
 http://www.biopieces.org

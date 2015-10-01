@@ -1,10 +1,10 @@
 ﻿#summary Mask sequences in the stream based on quality scores.
 
-# Biopiece: mask\_seq
+# Biopiece: mask_seq
 
 ## Description
 
-[mask\_seq] masks sequences in the stream using either hard masking or soft masking (default). Hard masking is
+[mask_seq] masks sequences in the stream using either hard masking or soft masking (default). Hard masking is
 replacing residues with corresponding quality score below a specified cutoff with a `N`, while soft
 is replacing such residues with lower case. The sequences are values to SEQ keys and the quality
 scores are values to SCORES keys. The SCORES are encoded as ranges of ASCII characters from '@' to
@@ -42,8 +42,8 @@ TTGGTCGCTCGCTCCGCGACCTCAGATCAGACGTGGGCGAT
 @ABCDEFGHIJKLMNOPQRSTUVWhgfedcba`_^]\[ZYX
 ```
 
-We can read in these sequence using [read\_fastq] and then
-soft mask the sequence with [mask\_seq] like this:
+We can read in these sequence using [read_fastq] and then
+soft mask the sequence with [mask_seq] like this:
 
 ```
 read_fastq -i test.fq | mask_seq 
@@ -81,9 +81,9 @@ SCORES: @ABCDEFGHIJKLMNOPQRSTUVWhgfedcba`_^]\[ZYX
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[scores\_to\_dec]
+[scores_to_dec]
 
 ## Author
 
@@ -101,6 +101,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[mask\_seq] is part of the Biopieces framework.
+[mask_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

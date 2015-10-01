@@ -1,8 +1,8 @@
-# Biopiece: write\_ucsc\_config
+# Biopiece: write_ucsc_config
 
 ## Description
 
-[write\_ucsc\_config] writes track configuration records in the UCSC Genome Browser
+[write_ucsc_config] writes track configuration records in the UCSC Genome Browser
 track configuration format. The resulting entries will look like this:
 
 ```
@@ -49,11 +49,11 @@ Writing entries to file 'test.ra'.
 
 ## See also
 
-[read\_ucsc\_config]
+[read_ucsc_config]
 
-[remove\_ucsc\_track]
+[remove_ucsc_track]
 
-[upload\_to\_ucsc]
+[upload_to_ucsc]
 
 ## Author
 
@@ -71,6 +71,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[write\_ucsc\_config] is part of the Biopieces framework.
+[write_ucsc_config] is part of the Biopieces framework.
 
 http://www.biopieces.org

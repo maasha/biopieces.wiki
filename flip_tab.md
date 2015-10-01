@@ -1,4 +1,4 @@
-# Biopiece: flip\_tab
+# Biopiece: flip_tab
 
 ## Description
 
@@ -22,8 +22,8 @@ software to be able to read the table.
 
 ## Examples
 
-To flip a table in a file, first read in the table with [read\_tab],
-and finally write it again using [write\_tab]:
+To flip a table in a file, first read in the table with [read_tab],
+and finally write it again using [write_tab]:
 
 ```
 read_tab -i test.tab | flip_tab | write_tab -o flipped.tab -x
@@ -31,9 +31,9 @@ read_tab -i test.tab | flip_tab | write_tab -o flipped.tab -x
 
 ## See also
 
-[read\_tab]
+[read_tab]
 
-[write\_tab]
+[write_tab]
 
 ## Author
 
@@ -51,6 +51,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[flip\_tab] is part of the Biopieces framework.
+[flip_tab] is part of the Biopieces framework.
 
 http://www.biopieces.org

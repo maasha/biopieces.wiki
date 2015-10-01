@@ -1,11 +1,11 @@
 ﻿#summary Use Bowtie to map sequences in the stream against a specified or genome or index.
 
-# Biopiece: bowtie\_seq
+# Biopiece: bowtie_seq
 
 ## Description
 
-[bowtie\_seq] uses bowtie to map sequences in the stream against a
-specified index created with [format\_genome].
+[bowtie_seq] uses bowtie to map sequences in the stream against a
+specified index created with [format_genome].
 Sequences can originate from a FASTA type entries or from Solexa or FASTQ type
 entries in which case the quality scores will be utilized.
 
@@ -27,11 +27,11 @@ S_END: 10028
 ```
 
 The key ´SCORE´ denotes how many time this hit was located, which can then be used for outputting BED entries
-with [write\_bed].
+with [write_bed].
 
 The key ´DESCRIPTOR´ describes mismatch information.
 
-Bowtie must be installed for [bowtie\_seq] to work. Read more about bowtie here:
+Bowtie must be installed for [bowtie_seq] to work. Read more about bowtie here:
 
 http://bowtie-bio.sourceforge.net/index.shtml
 
@@ -62,28 +62,28 @@ or
 
 ## Examples
 
-In order to use [bowtie\_seq] to map a stack of query sequences from a FASTA file to a
-specified genome previously formatted with [format\_genome] to see
+In order to use [bowtie_seq] to map a stack of query sequences from a FASTA file to a
+specified genome previously formatted with [format_genome] to see
 availible genomes), do:
 
 ```
 read_fasta -i query_sequences.fna | bowtie_seq -g hg18
 ```
 
-In order to use [bowtie\_seq] to map a stack of query sequences from a FASTQ file to a
-specified index previously created with [create\_bowtie\_index], do:
+In order to use [bowtie_seq] to map a stack of query sequences from a FASTQ file to a
+specified index previously created with [create_bowtie_index], do:
 
 ```
 read_fastq -i query_sequences.fq | bowtie_seq -i ~/my_index/myindex
 ```
 
-In order to use [bowtie\_seq] to map a stack of query sequences from a Solexa file, do:
+In order to use [bowtie_seq] to map a stack of query sequences from a Solexa file, do:
 
 ```
 read_solexa -i query_sequences.solexa | bowtie_seq -g hg18
 ```
 
-The result can be written in BED format with [write\_bed]:
+The result can be written in BED format with [write_bed]:
 
 ```
 ... | bowtie_seq -g hg18 | write_bed -xo output.bed
@@ -91,19 +91,19 @@ The result can be written in BED format with [write\_bed]:
 
 ## See also
 
-[format\_genome]
+[format_genome]
 
-[list\_genomes]
+[list_genomes]
 
-[create\_bowtie\_index]
+[create_bowtie_index]
 
-[read\_fasta]
+[read_fasta]
 
-[read\_fastq]
+[read_fastq]
 
-[read\_solexa]
+[read_solexa]
 
-[write\_bed]
+[write_bed]
 
 ## Author
 
@@ -121,6 +121,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[bowtie\_seq] is part of the Biopieces framework.
+[bowtie_seq] is part of the Biopieces framework.
 
 http://www.biopieces.org

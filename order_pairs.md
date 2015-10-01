@@ -1,16 +1,16 @@
 ﻿#summary Order records with pair end sequence data.
 
-# Biopiece: order\_pairs
+# Biopiece: order_pairs
 
 ## Description
 
-[order\_pairs] order records with pair end sequence data where the sequence names are
+[order_pairs] order records with pair end sequence data where the sequence names are
 either using the Illuina 1.5 scheme where names end on /1 or /2 or the Illumina 1.8 scheme
 where The names contain a space followed by `1` or `2` and then a `:`. The records are
 output in inter leaved order - which is required for pair-end aware assembly programs.
-[order\_pairs] uses a hashing scheme for this and does not sort according to sequence name.
+[order_pairs] uses a hashing scheme for this and does not sort according to sequence name.
 
-Using [order\_pairs] is important after filtering steps where one record of a pair may have been
+Using [order_pairs] is important after filtering steps where one record of a pair may have been
 discarded. For each record the value to the `ORDER` key denotes if the record was **paired**
 or the record was **orphan** and you can use [grab] to filter the records accordingly.
 
@@ -59,14 +59,14 @@ ORDER: orphan 2
 ## Examples
 
 If you have two pair-end sequence files with the Illumina 1.5 or 1.8 scheme of naming pairs
-then you can order these with [order\_pairs] simply by doing:
+then you can order these with [order_pairs] simply by doing:
 
 ```
 read_fastq -i test1.fq,test2.fq | order_pairs | write_fastq -o combi.fq -x
 ```
 
 If you filter your sequences and discard a member of a pairs, you can run
-the data through [order\_pairs] to discard any unmatched records:
+the data through [order_pairs] to discard any unmatched records:
 
 ```
 read_fastq -i combi.fq |            # Read in Illumina data
@@ -79,17 +79,17 @@ write_fastq -o combi_trimmed.fq -x  # Write to new file
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[write\_fastq]
+[write_fastq]
 
-[trim\_seq]
+[trim_seq]
 
 [grab]
 
-[assemble\_seq\_idba]
+[assemble_seq_idba]
 
-[assemble\_seq\_velvet]
+[assemble_seq_velvet]
 
 ## Author
 
@@ -107,6 +107,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[order\_pairs] is part of the Biopieces framework.
+[order_pairs] is part of the Biopieces framework.
 
 http://www.biopieces.org

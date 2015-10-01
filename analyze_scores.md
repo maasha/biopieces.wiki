@@ -1,18 +1,18 @@
 ﻿#summary Analyze Illumina type SCORES in the stream.
 
-# Biopiece: analyze\_scores
+# Biopiece: analyze_scores
 
 ## Description
 
-[analyze\_scores] analyzes the Illumina quality scores encoded in ASCII in the stream and outputs
-some basic statistics like length and minimum, maximum, mean and median scores. [analyze\_scores]
+[analyze_scores] analyzes the Illumina quality scores encoded in ASCII in the stream and outputs
+some basic statistics like length and minimum, maximum, mean and median scores. [analyze_scores]
 add the following keys to the records with a SCORES key.
 
-  * SCORES\_LEN
-  * SCORES\_MIN
-  * SCORES\_MAX
-  * SCORES\_MEAN
-  * SCORES\_MEDIAN
+  * SCORES_LEN
+  * SCORES_MIN
+  * SCORES_MAX
+  * SCORES_MEAN
+  * SCORES_MEDIAN
 
 ## Usage
 
@@ -40,7 +40,7 @@ TTCGGCATCGGCGGCGACGTTGGCGGCGGGGCCGGGCGGGTCGANNNCAT
 GGFBGGEADFAFFDDD,-5AC5?!C:)7?#####################
 ```
 
-To analyze the scores, read the file using [read\_fastq]:
+To analyze the scores, read the file using [read_fastq]:
 
 ```
 read_fastq -i test.fq | analyze_scores
@@ -57,7 +57,7 @@ SCORES_MEDIAN: 16
 ---
 ```
 
-If you want to analyze multiple records use [analyze\_scores] like this:
+If you want to analyze multiple records use [analyze_scores] like this:
 
 ```
 read_fastq -i test_big.fq.bz2 -n 100  | analyze_scores | analyze_vals -x | write_tab -cpx
@@ -79,13 +79,13 @@ read_fastq -i test_big.fq.bz2 -n 100  | analyze_scores | analyze_vals -x | write
 
 ## See also
 
-[read\_fastq]
+[read_fastq]
 
-[analyze\_vals]
+[analyze_vals]
 
-[analyze\_seq]
+[analyze_seq]
 
-[write\_tab]
+[write_tab]
 
 ## Author
 
@@ -103,6 +103,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[analyze\_scores] is part of the Biopieces framework.
+[analyze_scores] is part of the Biopieces framework.
 
 http://www.biopieces.org

@@ -1,8 +1,8 @@
-# Biopiece: read\_psl
+# Biopiece: read_psl
 
 ## Description
 
-[read\_psl] read PSL data from file.
+[read_psl] read PSL data from file.
 The PSL format consists of up to 21 columns:
 
   1. MATCHES      -  Number of non-repeat matches.
@@ -14,24 +14,24 @@ The PSL format consists of up to 21 columns:
   1. SNUMINSERT   -  Number of inserts in subject.
   1. SBASEINSERT  -  Number of bases inserted in subject.
   1. STRAND       -  Strand.
-  1. Q\_ID         -  Query ID.
-  1. Q\_LEN        -  Query length.
-  1. Q\_BEG        -  Query begin.
-  1. Q\_END        -  Query end.
-  1. S\_ID         -  Subject ID.
-  1. S\_LEN        -  Subject length.
-  1. S\_BEG        -  Subject begin.
-  1. S\_END        -  Subject end.
+  1. Q_ID         -  Query ID.
+  1. Q_LEN        -  Query length.
+  1. Q_BEG        -  Query begin.
+  1. Q_END        -  Query end.
+  1. S_ID         -  Subject ID.
+  1. S_LEN        -  Subject length.
+  1. S_BEG        -  Subject begin.
+  1. S_END        -  Subject end.
   1. BLOCKCOUNT   -  Block count.
   1. BLOCKSIZES   -  Block sizes.
-  1. Q\_BEGS       -  Query sequence blocks begins.
-  1. S\_BEGS       -  Subject sequence blocks begins.
+  1. Q_BEGS       -  Query sequence blocks begins.
+  1. S_BEGS       -  Subject sequence blocks begins.
 
-[read\_psl] adds an additional two keys:
+[read_psl] adds an additional two keys:
 
   1. SCORE        -  Score calculated as in web BLAT results.
   1. SPAN         -  The span of the hit.
-  1. REC\_TYPE     -  Record type.
+  1. REC_TYPE     -  Record type.
 
 For more about the PSL format:
 
@@ -82,9 +82,9 @@ read_psl -i '*.psl'
 
 ## See also
 
-[blat\_seq]
+[blat_seq]
 
-[write\_psl]
+[write_psl]
 
 ## Author
 
@@ -102,6 +102,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_psl] is part of the Biopieces framework.
+[read_psl] is part of the Biopieces framework.
 
 http://www.biopieces.org

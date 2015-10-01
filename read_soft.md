@@ -1,9 +1,9 @@
-# Biopiece: read\_soft
+# Biopiece: read_soft
 
 ## Description
 
-[read\_soft] read in NCBI's SOFT format containing deep sequencing data in another NCBI style crap format.
-Parsing SOFT files with [read\_soft] results in the following type of Biopiece records:
+[read_soft] read in NCBI's SOFT format containing deep sequencing data in another NCBI style crap format.
+Parsing SOFT files with [read_soft] results in the following type of Biopiece records:
 
 ```
 SEQ: TGCTTGGACTACATATGGTTGAGGGTTGTA
@@ -13,8 +13,8 @@ SEQ_NAME: GPL4738_GSM154618_1_1250
 ```
 
   * SEQ is the sequence.
-  * SAMPLE\_TITLE is the title of the experiment.
-  * SEQ\_NAME is composed of the following four tokens joined by `_`:
+  * SAMPLE_TITLE is the title of the experiment.
+  * SEQ_NAME is composed of the following four tokens joined by `_`:
 
   1. Platform (GPL) which indicates what type of instrument was used.
   1. Sample ID (GSM) indicating what experiment this sequence belong to.
@@ -93,6 +93,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[read\_soft] is part of the Biopieces framework.
+[read_soft] is part of the Biopieces framework.
 
 http://www.biopieces.org

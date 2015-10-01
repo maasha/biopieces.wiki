@@ -1,8 +1,8 @@
-# Biopiece: create\_weight\_matrix
+# Biopiece: create_weight_matrix
 
 ## Description
 
-[create\_weight\_matrix] calculates the frequency of all residues per column in aligned
+[create_weight_matrix] calculates the frequency of all residues per column in aligned
 sequences from the stream - either as exact residue counts or percentages.
 
 ## Usage
@@ -38,8 +38,8 @@ ACGAAACTAGCATC
 ----AGCATCGACT
 ```
 
-To create a weight matrix from the above alignment, read it in with [read\_fasta] and pipe the
-stream through [create\_weight\_matrix]:
+To create a weight matrix from the above alignment, read it in with [read_fasta] and pipe the
+stream through [create_weight_matrix]:
 
 ```
 read_fasta -i aln.fna | create_weight_matrix
@@ -66,7 +66,7 @@ V14: 0
 ---
 ```
 
-To make sense pipe the result through [write\_tab] like this:
+To make sense pipe the result through [write_tab] like this:
 
 ```
 read_fasta -i aln.fna | create_weight_matrix | write_tab -x
@@ -81,7 +81,7 @@ T   0   0   0   2   0   0   0   2   3   0   0   0   1   4
 The above weight matrix shows the frequencies of all residue types (1st column) found at
 all positions throughout the alignment.
 
-To obtain the percentwise frequencies use the `-p` switch to [create\_weight\_matrix]:
+To obtain the percentwise frequencies use the `-p` switch to [create_weight_matrix]:
 
 ```
 read_fasta -i aln.fna | create_weight_matrix -p | write_tab -x
@@ -95,9 +95,9 @@ T    0    0    0    40   0    0    0    40   60   0    0    0    20   80
 
 ## See also
 
-[read\_fasta]
+[read_fasta]
 
-[write\_tab]
+[write_tab]
 
 ## Author
 
@@ -115,6 +115,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[create\_weight\_matrix] is part of the Biopieces framework.
+[create_weight_matrix] is part of the Biopieces framework.
 
 http://www.biopieces.org

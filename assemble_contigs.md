@@ -1,31 +1,31 @@
 ﻿#summary Assemble contigs from mapping results in the stream.
 
-# Biopiece: assemble\_contigs
+# Biopiece: assemble_contigs
 
 ## Description
 
-Do not confuse this Biopiece with [assemble\_tag\_contigs].
+Do not confuse this Biopiece with [assemble_tag_contigs].
 
-[assemble\_contigs] can be used to compile contigs from hits in the stream. These hits
-can be found by mapping reads to a reference genome using [bowtie\_seq] or other mapping
+[assemble_contigs] can be used to compile contigs from hits in the stream. These hits
+can be found by mapping reads to a reference genome using [bowtie_seq] or other mapping
 tools that output the following keys:
 
   * STRAND
-  * S\_ID
-  * Q\_ID
-  * S\_BEG
-  * S\_END
+  * S_ID
+  * Q_ID
+  * S_BEG
+  * S_END
 
 or for mate-pair type hits:
 
   * STRAND
-  * S\_ID
-  * Q\_ID1
-  * Q\_ID2
-  * S\_BEG1
-  * S\_END1
-  * S\_BEG2
-  * S\_END2
+  * S_ID
+  * Q_ID1
+  * Q_ID2
+  * S_BEG1
+  * S_END1
+  * S_BEG2
+  * S_END2
 
 
 The resulting contigs are composed of records like this:
@@ -79,6 +79,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[assemble\_contigs] is part of the Biopieces framework.
+[assemble_contigs] is part of the Biopieces framework.
 
 http://www.biopieces.org
