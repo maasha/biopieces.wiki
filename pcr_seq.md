@@ -1,5 +1,3 @@
-﻿#summary Runs virtual PCR on sequences in the stream.
-
 # Biopiece: pcr_seq
 
 ## Description

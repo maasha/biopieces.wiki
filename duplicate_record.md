@@ -1,5 +1,3 @@
-﻿#summary Duplicate records in the stream using the value to a specified key.
-
 # Biopiece: duplicate_record
 
 ## Description

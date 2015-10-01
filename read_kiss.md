@@ -1,5 +1,3 @@
-﻿#summary Read KISS data from one or more files.
-
 # Biopiece: read_kiss
 
 ## Description

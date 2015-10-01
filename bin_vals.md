@@ -1,5 +1,3 @@
-﻿#summary Bins values to a specfied key from records in the stream.
-
 # Biopiece: bin_vals
 
 ## Description

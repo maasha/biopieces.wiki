@@ -1,5 +1,3 @@
-﻿#summary Extract a subsequence from an indexed sequence.
-
 # Biopiece: get_seq
 
 ## Description

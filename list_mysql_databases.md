@@ -1,5 +1,3 @@
-﻿#summary Display all MySQL databases.
-
 # Biopiece: list_mysql_databases
 
 ## Description

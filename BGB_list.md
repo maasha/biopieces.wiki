@@ -1,5 +1,3 @@
-﻿#summary List Biopieces Genome Browser tracks.
-
 # Biopiece: BGB_list
 
 ## Description

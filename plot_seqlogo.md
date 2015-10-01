@@ -1,5 +1,3 @@
-﻿#summary Create a sequence logo from an alignment in the stream.
-
 # Biopiece: plot_seqlogo
 
 ## Description

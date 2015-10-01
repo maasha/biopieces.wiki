@@ -1,5 +1,3 @@
-﻿#summary Run Uclust on sequences in the stream.
-
 # Biopiece: uclust_seq
 
 ## Description

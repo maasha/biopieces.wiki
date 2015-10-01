@@ -1,5 +1,3 @@
-﻿#summary Upload data to a local Biopieces Genome Browser.
-
 # Biopiece: BGB_upload
 
 ## Description

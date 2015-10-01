@@ -1,5 +1,3 @@
-﻿#summary Find and remove primers from sequences in the stream.
-
 # Biopiece: remove_primers
 
 ## Description
@@ -114,7 +112,7 @@ REVERSE_LEN: 21
 If we look for a reverse primer that is not found we get:
 
 ```
-read_fasta -i test.fna | remove_primers -f ACTGAGCTAGCAGCGGTGCG -r TTTTTTTTTTTTTTTTTTTT 
+read_fasta -i test.fna | remove_primers -f ACTGAGCTAGCAGCGGTGCG -r TTTTTTTTTTTTTTTTTTTT
 SEQ_NAME: test
 SEQ: ccgcaaacgacggtgaccaggcgcaggcggcgagcaccgcattctgcggTGCTGGACTGGGTGGAGCACatcaa
 SEQ_LEN: 74

@@ -1,5 +1,3 @@
-﻿#summary Analyzes mismatches and indels from ALIGN descriptors in the stream.
-
 # Biopiece: analyze_snp
 
 ## Description

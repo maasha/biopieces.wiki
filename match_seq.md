@@ -1,5 +1,3 @@
-﻿#summary Find all matches between sequences in the stream.
-
 # Biopiece: match_seq
 
 ## Description

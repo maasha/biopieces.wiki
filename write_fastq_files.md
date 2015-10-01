@@ -1,5 +1,3 @@
-﻿#summary Write sequence type records to FASTQ files according to a specified key.
-
 # Biopiece: write_fastq_files
 
 ## Description
@@ -64,7 +62,7 @@ the trailing number - and then write files based on these by using
 [[write_fastq_files]]:
 
 ```
-read_fastq -i test.fastq | split_vals -k SEQ_NAME -d '/' | write_fastq_files -d Test_dir -k SEQ_NAME_1 
+read_fastq -i test.fastq | split_vals -k SEQ_NAME -d '/' | write_fastq_files -d Test_dir -k SEQ_NAME_1
 
 SCORES: ffeaffd`ce`eecccKLT`bT^]bYHV^BBBBBBBBBBBBBBBBBBBBB
 SEQ: TTCGGCATCGGCGGCGACGTTGGCGGCGGGGCCGGGCGGGTCGANNNCAT

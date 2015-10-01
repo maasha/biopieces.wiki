@@ -1,5 +1,3 @@
-﻿#summary Find open reading frames (ORFs) in sequences in the stream.
-
 # Biopiece: find_orfs
 
 ## Description

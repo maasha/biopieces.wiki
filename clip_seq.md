@@ -1,5 +1,3 @@
-﻿#summary Clip sequences in the stream based on soft masked sequences.
-
 # Biopiece: clip_seq
 
 ## Description

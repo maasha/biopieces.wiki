@@ -1,5 +1,3 @@
-﻿#summary Align sequences in the stream.
-
 # Biopiece: align_seq
 
 ## Description

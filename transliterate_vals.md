@@ -1,5 +1,3 @@
-﻿#summary Transliterate chars from values in stream.
-
 # Biopiece: transliterate_vals
 
 ## Description

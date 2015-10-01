@@ -1,7 +1,3 @@
-﻿#summary Biopieces Genome Browser - a light weight genome browser
-
-
-
 # Motivation
 
 The Biopieces Genome Browser (BGB) was developed for browsing prokaryotic genomes, but should be scalable and

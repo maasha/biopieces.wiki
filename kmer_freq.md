@@ -1,5 +1,3 @@
-﻿#summary Determine the frequencies for k-mers in sequences in the stream.
-
 # Biopiece: kmer_freq
 
 ## Description

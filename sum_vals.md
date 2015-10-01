@@ -1,5 +1,3 @@
-﻿#summary Calculate the total sums for the values of given keys.
-
 # Biopiece: sum_vals
 
 ## Description

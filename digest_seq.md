@@ -1,5 +1,3 @@
-﻿#summary Split sequences in the stream at a given restriction enzyme's cleavage sites.
-
 # Biopiece: digest_seq
 
 ## Description

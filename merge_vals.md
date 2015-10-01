@@ -1,5 +1,3 @@
-﻿#summary Merge values of keys in a record.
-
 # Biopiece: merge_vals
 
 ## Description

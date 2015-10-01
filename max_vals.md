@@ -1,5 +1,3 @@
-﻿#summary Find the maximum values in the stream for given keys.
-
 # Biopiece: max_vals
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Calculate N50 for sequences in the stream.
-
 # Biopiece: calc_N50
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Determines the length of each sequence in the stream.
-
 # Biopiece: length_seq
 
 ## Description
@@ -36,7 +34,7 @@ We can read in this table using [[read_tab]] and then pipe the
 stream though [[length_seq]]:
 
 ```
-read_tab -i test.tab | length_seq 
+read_tab -i test.tab | length_seq
 
 SEQ: ACGACGAGCATGCA
 SEQ_NAME: test1

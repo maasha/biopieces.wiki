@@ -1,5 +1,3 @@
-﻿#summary Calculate fixedstep entries from records in the stream.
-
 # Biopiece: calc_fixedstep
 
 ## Description

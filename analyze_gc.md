@@ -1,5 +1,3 @@
-﻿#summary Analyzes the GC composition of sequences in the stream.
-
 # Biopiece: analyze_gc
 
 ## Description

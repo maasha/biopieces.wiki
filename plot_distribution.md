@@ -1,5 +1,3 @@
-﻿#summary Plot the distribution of numerical values for a specified key.
-
 # Biopiece: plot_distribution
 
 ## Description

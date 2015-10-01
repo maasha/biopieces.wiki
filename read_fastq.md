@@ -1,5 +1,3 @@
-﻿#summary Read FASTQ entries from one or more files.
-
 # Biopiece: read_fastq
 
 ## Description

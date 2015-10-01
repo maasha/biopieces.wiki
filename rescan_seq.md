@@ -1,5 +1,3 @@
-﻿#summary Scan sequences in the stream for restricion enzyme binding sites
-
 # Biopiece: rescan_seq
 
 ## Description
@@ -25,7 +23,7 @@ The following extract from REBASE shows what RE that can be scanned for:
 # REBASE enzyme patterns for EMBOSS (embossre.enz)
 #
 # Format:
-# 
+#
 # name<ws>pattern<ws>len<ws>ncuts<ws>blunt<ws>c1<ws>c2<ws>c3<ws>c4
 #
 # Where:

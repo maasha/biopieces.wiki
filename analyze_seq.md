@@ -1,5 +1,3 @@
-﻿#summary Analyzes the sequence composition of sequences in the stream.
-
 # Biopiece: analyze_seq
 
 ## Description

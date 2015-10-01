@@ -1,5 +1,3 @@
-﻿#summary Mask sequences in the stream based on quality scores.
-
 # Biopiece: mask_seq
 
 ## Description
@@ -46,7 +44,7 @@ We can read in these sequence using [[read_fastq]] and then
 soft mask the sequence with [[mask_seq]] like this:
 
 ```
-read_fastq -i test.fq | mask_seq 
+read_fastq -i test.fq | mask_seq
 
 SCORES: @ABCDEFGHIJKLMNOPQRSTUVWhgfedcba`_^]\[ZYX
 SEQ: ttggtcgctcgctccgcgacCTCAGATCAGACGTGGGCGAT

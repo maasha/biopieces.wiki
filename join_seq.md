@@ -1,5 +1,3 @@
-﻿#summary Join sequences in the stream.
-
 # Biopiece: join_seq
 
 ## Description

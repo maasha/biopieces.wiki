@@ -1,5 +1,3 @@
-﻿#summary Plot chromosome distribution histogram.
-
 # Biopiece: plot_chrdist
 
 ## Description

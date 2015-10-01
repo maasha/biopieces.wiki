@@ -1,5 +1,3 @@
-﻿#summary Remove MySQL database tables.
-
 # Biopiece: remove_mysql_tables
 
 ## Description

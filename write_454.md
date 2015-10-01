@@ -1,5 +1,3 @@
-﻿#summary Write sequences and quality scores from stream to FASTA and QUAL files.
-
 # Biopiece: write_454
 
 ## Description
@@ -43,15 +41,15 @@ Do
 And obtain the two files with the content:
 
 ```
-cat test.fna 
+cat test.fna
 >GG42H5Y01A9ZDB rank=0000022 x=406.5 y=2493.0 length=63
 ACGTCATGGGCAATCCTGAGCCAACTCATGGAAATGGATAGGTGCAGAGACTCAATGGCTGAC
 
-cat test.qual 
+cat test.qual
 >GG42H5Y01A9ZDB rank=0000022 x=406.5 y=2493.0 length=63
 40 40 40 40 40 40 40 37 37 34 25 25 25 25 23 23 32 36 40 32 31
 31 29 29 33 34 34 34 34 14 14 14 14 14 31 24 24 31 32 25 24 27
-26 36 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 
+26 36 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40 40
 ```
 
 ## See also

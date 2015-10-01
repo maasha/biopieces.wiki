@@ -1,5 +1,3 @@
-﻿#summary Use BWA to map sequences in the stream against a specified or genome or index.
-
 # Biopiece: bwa_seq
 
 ## Description

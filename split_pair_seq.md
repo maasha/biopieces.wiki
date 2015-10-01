@@ -1,5 +1,3 @@
-﻿#summary split pair-end sequences in the stream.
-
 # Biopiece: split_pair_seq
 
 ## Description
@@ -54,7 +52,7 @@ SEQ_LEN_RIGHT: 20
 These can be split using [[split_pair_seq]]:
 
 ```
-... merge_pair_seq | split_pair_seq 
+... merge_pair_seq | split_pair_seq
 
 SEQ_NAME: M01168:16:000000000-A1R9L:1:1101:14862:1868 1:N:0:14
 SEQ: TGGGGAATATTGGACAATGG

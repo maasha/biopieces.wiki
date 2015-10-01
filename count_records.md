@@ -1,5 +1,3 @@
-﻿#summary Count the number of records in the stream.
-
 # Biopiece: count_records
 
 ## Description

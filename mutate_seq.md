@@ -1,5 +1,3 @@
-﻿#summary Introduce mutations into sequences in the stream.
-
 # Biopiece: mutate_seq
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary merge pair-end sequences in the stream.
-
 # Biopiece: merge_pair_seq
 
 ## Description
@@ -70,7 +68,7 @@ CCTCTTCGCTACCCATGCTT
 To merge these interleaved pair-end sequences use [[merge_pair_seq]]:
 
 ```
-read_fastq -e base_33 -i test.fq | merge_pair_seq 
+read_fastq -e base_33 -i test.fq | merge_pair_seq
 
 SEQ_NAME: M01168:16:000000000-A1R9L:1:1101:14862:1868 1:N:0:14
 SEQ: TGGGGAATATTGGACAATGGCCTGTTTGCTACCCACGCTT

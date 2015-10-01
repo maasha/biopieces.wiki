@@ -1,5 +1,3 @@
-﻿#summary Write sequences from stream in SAM format.
-
 # Biopiece: write_sam
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Assemble sequences in the stream using IDBA-UD.
-
 # Biopiece: assemble_seq_idba
 
 ## Description

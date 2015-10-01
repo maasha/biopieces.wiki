@@ -1,5 +1,3 @@
-﻿#summary Denoise sequences with quality scores in the stream.
-
 # Biopiece: denoise_seq
 
 ## Description

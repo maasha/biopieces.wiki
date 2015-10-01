@@ -1,5 +1,3 @@
-﻿#summary Reverse sequences in the stream.
-
 # Biopiece: reverse_seq
 
 ## Description

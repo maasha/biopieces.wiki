@@ -1,5 +1,3 @@
-﻿#summary Read Genbank entries from one or more files.
-
 # Biopiece: read_genbank
 
 ## Description

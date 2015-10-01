@@ -1,5 +1,3 @@
-﻿#summary Find genes in prokaryotic genomic sequences in the stream.
-
 # Biopiece: find_genes
 
 ## Description

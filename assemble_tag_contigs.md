@@ -1,5 +1,3 @@
-﻿#summary Assemble tag contigs from overlapping BED type records in the stream.
-
 # Biopiece: assemble_tag_contigs
 
 ## Description

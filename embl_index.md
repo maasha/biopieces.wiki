@@ -1,5 +1,3 @@
-﻿#summary Scan EMBL files and output file indexing information.
-
 # Biopiece: embl_index
 
 ## Description

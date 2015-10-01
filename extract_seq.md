@@ -1,5 +1,3 @@
-﻿#summary Extract subsequence from sequences in stream.
-
 # Biopiece: extract_seq
 
 ## Description

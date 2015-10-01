@@ -1,5 +1,3 @@
-﻿#summary Upload data to local UCSC Genome Browser Database.
-
 # Biopiece: upload_to_ucsc
 
 ## Description

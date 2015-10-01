@@ -1,5 +1,3 @@
-﻿#summary Swap lowercase sequence to uppercase and visa versa for all sequences in the stream.
-
 # Biopiece: swapcase_seq
 
 ## Description

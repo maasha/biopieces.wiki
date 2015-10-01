@@ -1,5 +1,3 @@
-﻿#summary Locates and removes a specified adaptor sequence from sequences in stream.
-
 # Biopiece: remove_adaptor
 
 ## Description
@@ -61,7 +59,7 @@ To locate the following standard Solexa 3' adaptor TCGTATGCCGTCTTCTGCTTG use [[r
 with the first part of the adaptor and allow for two mismatches with the `-m` switch:
 
 ```
-read_fasta -i test.fna| remove_adaptor -a TCGTATGCC -m 2 
+read_fasta -i test.fna| remove_adaptor -a TCGTATGCC -m 2
 ```
 
 The resulting output will have the adaptor sequence removed if it was found. Also an

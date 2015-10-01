@@ -1,5 +1,3 @@
-﻿#summary Monitor status of running Biopieces.
-
 # Biopiece: biostat
 
 ## Description

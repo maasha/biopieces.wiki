@@ -1,5 +1,3 @@
-﻿#summary Classify records with taxonomy information.
-
 # Biopiece: classify_taxonomy
 
 ## Description

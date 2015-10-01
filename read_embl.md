@@ -1,5 +1,3 @@
-﻿#summary Read EMBL entries from one or more files.
-
 # Biopiece: read_embl
 
 ## Description

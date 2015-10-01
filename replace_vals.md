@@ -1,5 +1,3 @@
-﻿#summary Replace values to a specied key for each record in the stream.
-
 # Biopiece: replace_vals
 
 ## Description

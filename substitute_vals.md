@@ -1,5 +1,3 @@
-﻿#summary Substitute values to keys in the stream.
-
 # Biopiece: substitute_vals
 
 ## Description
@@ -46,15 +44,15 @@ To remove all numbers use [[substitute_vals]] like this:
 read_fasta -i test.fna | substitute_vals -s '\d' -r '' -g
 
 SEQ: AGNCTTTTCATTCTGACTGCAACGGGCAATACCTGCCGTGAGTAAATNNN
-SEQ_LEN: 
+SEQ_LEN:
 SEQ_NAME: test
 ---
 SEQ: TGGGCGTTNNNNNGCAGGTAAATAGGCTTCTGTNNGACGTACTATAACGT
-SEQ_LEN: 
+SEQ_LEN:
 SEQ_NAME: test
 ---
 SEQ: NNNNATAGTACTACAGTAACGAAAGTCNNGGATTTTTCTGAAGAGCTTTA
-SEQ_LEN: 
+SEQ_LEN:
 SEQ_NAME: test
 ---
 ```

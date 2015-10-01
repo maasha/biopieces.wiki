@@ -1,5 +1,3 @@
-﻿#summary Assemble ordered overlapping pair-end sequences in the stream.
-
 # Biopiece: assemble_pairs
 
 ## Description

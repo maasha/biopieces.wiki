@@ -1,8 +1,3 @@
-﻿#summary A collection of Howtos
-#labels Featured
-
-
-
 # Biopieces setup and test
 
 ## Howto update Biopieces
@@ -438,8 +433,8 @@ pipeline. These contain a Y in the sequence name as in "filtered? Yes!". We need
 like this:
 
 ```
-read_fastq -i data.fq.gz | 
-grab -ip ':Y:' -k SEQ_NAME | 
+read_fastq -i data.fq.gz |
+grab -ip ':Y:' -k SEQ_NAME |
 write_fastq -Zo data_filt.fq.gz -x
 ```
 
@@ -456,7 +451,7 @@ according to the barcode name with [[write_fasta_files]] like this:
 ```
 read_sff -i data.sff |      # Read the data from a SFF file
 find_barcodes -p 4 -m 2 |   # Look for barcode at position 4 and allow for 2 mismatches
-write_fasta_files -d Output_dir -k BARCODE_NAME -x   # Write FASTA files 
+write_fasta_files -d Output_dir -k BARCODE_NAME -x   # Write FASTA files
 ```
 
 And the resulting files will end up in the `Output_dir`:
@@ -565,7 +560,7 @@ it is possible to filter on the left or right seqeunce length and, in the merged
 local areas of suboptimal quality. Finally, the merged sequences are split and:
 
 ```
-read_fastq -i interleaved.fq | 
+read_fastq -i interleaved.fq |
 trim_seq -m 25 -l 3 |
 find_adaptor -l 6 -L 6 -f ACACGACGCTCTTCCGATCT -r AGATCGGAAGAGCACACGTC |
 clip_adaptor |
@@ -676,7 +671,7 @@ read_sam -i mapping_result.sam |
 find_SNPs |
 grab -e "REC_TYPE eq SNP" |
 sort_records -rk SNP_COUNTn |
-write_tab -cx 
+write_tab -cx
 ```
 
 Which will yield a table outlined below, from where it is easy to distinguish real SNPs from the
@@ -1189,42 +1184,42 @@ After stripping down the part of the code omitting the parts that were specific 
 
 ```
   1 #!/usr/bin/env perl
-  2 
+  2
   3 # Copyright (C) 2007-2009 Martin A. Hansen.
-  4 
+  4
   5 # This program is free software; you can redistribute it and/or
   6 # modify it under the terms of the GNU General Public License
   7 # as published by the Free Software Foundation; either version 2
   8 # of the License, or (at your option) any later version.
-  9 
+  9
  10 # This program is distributed in the hope that it will be useful,
  11 # but WITHOUT ANY WARRANTY; without even the implied warranty of
  12 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  13 # GNU General Public License for more details.
- 14 
+ 14
  15 # You should have received a copy of the GNU General Public License
  16 # along with this program; if not, write to the Free Software
  17 # Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
- 18 
+ 18
  19 # http://www.gnu.org/copyleft/gpl.html
- 20 
- 21 
+ 20
+ 21
  22 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> DESCRIPTION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 23 
+ 23
  24 # Split the values of a key into new key/value pairs.
- 25 
+ 25
  26 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 27 
+ 27
  28 use warnings;
  29 use strict;
  30 use Maasha::Biopieces;
- 31 
- 32 
+ 31
+ 32
  33 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 34 
- 35 
+ 34
+ 35
  36 my ( $options, $in, $out, $record, @vals, $i );
- 37 
+ 37
  38 $options = Maasha::Biopieces::parse_options(
  39     [
  40         { long => 'key',     short => 'k', type => 'string', mandatory => 'yes', default => undef, allowed => undef, disallowed => undef },
@@ -1232,37 +1227,37 @@ After stripping down the part of the code omitting the parts that were specific 
  42         { long => 'delimit', short => 'd', type => 'string', mandatory => 'no',  default => '_',   allowed => undef, disallowed => undef },
  43     ]
  44 );
- 45 
+ 45
  46 $in  = Maasha::Biopieces::read_stream( $options->{ "stream_in" } );
  47 $out = Maasha::Biopieces::write_stream( $options->{ "stream_out" } );
- 48 
+ 48
  49 while ( $record = Maasha::Biopieces::get_record( $in ) )
  50 {
  51     Maasha::Biopieces::put_record( $record, $out );
  52 }   
- 53 
+ 53
  54 Maasha::Biopieces::close_stream( $in );
  55 Maasha::Biopieces::close_stream( $out );
- 56 
- 57 
+ 56
+ 57
  58 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 59 
- 60 
+ 59
+ 60
  61 BEGIN
  62 {
  63     Maasha::Biopieces::status_set();
  64 }   
- 65 
- 66 
+ 65
+ 66
  67 END
  68 {
  69     Maasha::Biopieces::status_log();
  70 }   
- 71 
- 72 
+ 71
+ 72
  73 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 74 
- 75 
+ 74
+ 75
  76 __END__
 ```
 
@@ -1423,51 +1418,51 @@ The [[swapcase_seq]] Biopiece is very simple and the code is showed below:
 
 ```
   1 #!/usr/bin/env ruby
-  2 
+  2
   3 # Copyright (C) 2007-2011 Martin A. Hansen.
-  4 
+  4
   5 # This program is free software; you can redistribute it and/or
   6 # modify it under the terms of the GNU General Public License
   7 # as published by the Free Software Foundation; either version 2
   8 # of the License, or (at your option) any later version.
-  9 
+  9
  10 # This program is distributed in the hope that it will be useful,
  11 # but WITHOUT ANY WARRANTY; without even the implied warranty of
  12 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  13 # GNU General Public License for more details.
- 14 
+ 14
  15 # You should have received a copy of the GNU General Public License
  16 # along with this program; if not, write to the Free Software
  17 # Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
- 18 
+ 18
  19 # http://www.gnu.org/copyleft/gpl.html
- 20 
+ 20
  21 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 22 
+ 22
  23 # This program is part of the Biopieces framework (www.biopieces.org).
- 24 
+ 24
  25 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> DESCRIPTION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 26 
+ 26
  27 # Swap lower case sequence to uppercase and visa versa for all sequences in the stream.
- 28 
+ 28
  29 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 30 
- 31 
+ 30
+ 31
  32 require 'maasha/biopieces'
- 33 
+ 33
  34 options = Biopieces.options_parse(ARGV, cast = [])
- 35 
+ 35
  36 Biopieces.open(options[:stream_in], options[:stream_out]) do |input, output|
  37   input.each_record do |record|
  38     record[:SEQ].swapcase! if record.has_key? :SEQ
  39     output.puts record
  40   end
  41 end
- 42 
- 43 
+ 42
+ 43
  44 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
- 45 
- 46 
+ 45
+ 46
  47 __END__
 ```
 

@@ -1,5 +1,3 @@
-﻿#summary Create a histogram with mean sequence quality scores.
-
 # Biopiece: plot_scores
 
 ## Description

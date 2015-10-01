@@ -1,5 +1,3 @@
-﻿#summary Find SNPs in SAM type records in the stream.
-
 # Biopiece: find_SNPs
 
 ## Description

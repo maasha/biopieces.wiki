@@ -1,5 +1,3 @@
-﻿#summary Remove columns with indels only from aligned sequences in the stream.
-
 # Biopiece: remove_indel_columns
 
 ## Description

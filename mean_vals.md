@@ -1,5 +1,3 @@
-﻿#summary Find the mean values in the stream for given keys.
-
 # Biopiece: mean_vals
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Write features from stream in GFF format.
-
 # Biopiece: write_gff
 
 ## Description

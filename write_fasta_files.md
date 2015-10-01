@@ -1,5 +1,3 @@
-﻿#summary Write sequence type records to FASTA files according to a specified key.
-
 # Biopiece: write_fasta_files
 
 ## Description

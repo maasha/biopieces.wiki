@@ -1,5 +1,3 @@
-﻿#summary Read SAM entries from one or more files.
-
 # Biopiece: read_sam
 
 ## Description

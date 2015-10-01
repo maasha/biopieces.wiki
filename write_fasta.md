@@ -1,5 +1,3 @@
-﻿#summary Write sequences from stream in FASTA format.
-
 # Biopiece: write_fasta
 
 ## Description

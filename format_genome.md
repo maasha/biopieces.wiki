@@ -1,5 +1,3 @@
-﻿#summary Format a genome creating specified indexes.
-
 # Biopiece: format_genome
 
 ## Description

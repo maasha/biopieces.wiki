@@ -1,5 +1,3 @@
-﻿#summary Find and remove barcodes in sequences in the stream.
-
 # Biopiece: find_barcodes
 
 ## Description

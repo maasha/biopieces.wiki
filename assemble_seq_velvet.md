@@ -1,5 +1,3 @@
-﻿#summary Assemble sequences in the stream using Velvet.
-
 # Biopiece: assemble_seq_velvet
 
 ## Description

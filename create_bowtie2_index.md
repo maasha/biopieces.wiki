@@ -1,5 +1,3 @@
-﻿#summary Create a Bowtie2 index from sequences in stream.
-
 # Biopiece: create_bowtie2_index
 
 ## Description

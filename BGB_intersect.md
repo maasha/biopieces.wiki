@@ -1,5 +1,3 @@
-﻿#summary Intersects two tracks in the Biopieces Genome Browser.
-
 # Biopiece: BGB_intersect
 
 ## Description

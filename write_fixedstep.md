@@ -1,5 +1,3 @@
-﻿#summary Write fixedStep from records in the stream.
-
 # Biopiece: write_fixedstep
 
 ## Description

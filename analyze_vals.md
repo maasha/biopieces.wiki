@@ -1,5 +1,3 @@
-﻿#summary Determine basic stats for records in the stream.
-
 # Biopiece: analyze_vals
 
 ## Description

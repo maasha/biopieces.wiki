@@ -1,5 +1,3 @@
-﻿#summary Count sequences from the stream and select only unique sequences.
-
 # Biopiece: uniq_seq
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary BLAT sequences in the stream against a genome.
-
 # Biopiece: blat_seq
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Read tabular data.
-
 # Biopiece: read_tab
 
 ## Description
@@ -174,7 +172,7 @@ Cat        AAATGCA     2342
 ...then the fields in this line will be used as keys:
 
 ```
-read_tab -i test.tab 
+read_tab -i test.tab
 
 Organism: Human
 Count: 23524

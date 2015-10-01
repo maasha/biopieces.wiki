@@ -1,5 +1,3 @@
-﻿#summary Intersect records in the stream based on overlapping intervals contained in values to specific keys.
-
 # Biopiece: intersect_records
 
 ## Description

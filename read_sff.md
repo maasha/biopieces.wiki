@@ -1,5 +1,3 @@
-﻿#summary Read SFF entries from one or more files.
-
 # Biopiece: read_sff
 
 ## Description
@@ -56,7 +54,7 @@ To read in 1 entry from a SFF file use [[read_sff]] with the `-n` switch:
 (`SEQ` and `SCORES` truncated for brievity)
 
 ```
-read_sff -n 1 -i test.sff 
+read_sff -n 1 -i test.sff
 
 SEQ_NAME: FQIBXOY01DRIMT
 SEQ: TCAGTCATATTTTT...

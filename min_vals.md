@@ -1,5 +1,3 @@
-﻿#summary Find the minimum values in the stream for given keys.
-
 # Biopiece: min_vals
 
 ## Description

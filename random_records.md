@@ -1,5 +1,3 @@
-﻿#summary Select a number of random records from the stream.
-
 # Biopiece: random_records
 
 ## Description

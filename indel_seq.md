@@ -1,5 +1,3 @@
-﻿#summary Introduce indels into sequences in the stream.
-
 # Biopiece: indel_seq
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Write Biopice records to a MySQL database.
-
 # Biopiece: write_mysql
 
 ## Description
@@ -61,7 +59,7 @@ Consider the following table in the file `test.tab`:
 We can read this table with [[read_tab]] and scoop it into MySQL like this:
 
 ```
-read_tab -i test.tab -k count,animal | write_mysql -d animals_db -t animals 
+read_tab -i test.tab -k count,animal | write_mysql -d animals_db -t animals
 ```
 
 Now the database should appear when using [[list_mysql_databases]]:
@@ -110,7 +108,7 @@ animal: dog
 To append to a existing table use the `-A` switch:
 
 ```
-read_tab -i test.tab -k count,animal | write_mysql -d animals_db -t animals 
+read_tab -i test.tab -k count,animal | write_mysql -d animals_db -t animals
 ```
 
 And inspect like before:

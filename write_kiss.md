@@ -1,5 +1,3 @@
-﻿#summary Write KISS entries from stream.
-
 # Biopiece: write_kiss
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Find adaptors or part thereof in sequences in the stream.
-
 # Biopiece: find_adaptor
 
 ## Description

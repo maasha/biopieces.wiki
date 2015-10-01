@@ -1,5 +1,3 @@
-﻿#summary Assemble contigs from mapping results in the stream.
-
 # Biopiece: assemble_contigs
 
 ## Description

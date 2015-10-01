@@ -1,5 +1,3 @@
-﻿#summary Create a BLAST index from sequences in stream for use with [[blast_seq]].
-
 # Biopiece: create_blast_index
 
 ## Description

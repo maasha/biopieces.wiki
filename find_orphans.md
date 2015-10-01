@@ -1,5 +1,3 @@
-﻿#summary Find paired end orphan in records with sequence data.
-
 # Biopiece: find_orphans
 
 ## Description

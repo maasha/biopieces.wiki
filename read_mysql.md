@@ -1,5 +1,3 @@
-﻿#summary Read records from a MySQL query.
-
 # Biopiece: read_mysql
 
 ## Description

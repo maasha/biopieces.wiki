@@ -1,5 +1,3 @@
-﻿#summary Find similar sequences between query sequences from the stream and a database.
-
 # Biopiece: findsim_seq
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Performs computations on records in stream.
-
 # Biopiece: compute
 
 ## Description

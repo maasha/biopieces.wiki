@@ -1,5 +1,3 @@
-﻿#summary Extract fixedstep values from an indexed fixedstep file.
-
 # Biopiece: get_fixedstep
 
 ## Description

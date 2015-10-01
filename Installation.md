@@ -1,7 +1,3 @@
-﻿#summary Installation intructions for Biopieces
-#labels Featured
-
-
 # New installer
 
 A new experimental Biopieces installer have been released and can be found on the [[Downloads]](http://code.google.com/p/biopieces/downloads/list) page.

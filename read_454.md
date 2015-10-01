@@ -1,5 +1,3 @@
-﻿#summary Read 454 entries from FASTA and QUAL files.
-
 # Biopiece: read_454
 
 ## Description

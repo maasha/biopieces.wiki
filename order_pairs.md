@@ -1,5 +1,3 @@
-﻿#summary Order records with pair end sequence data.
-
 # Biopiece: order_pairs
 
 ## Description

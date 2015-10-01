@@ -1,5 +1,3 @@
-﻿#summary Read ACE entries from one or more files.
-
 # Biopiece: read_ace
 
 ## Description

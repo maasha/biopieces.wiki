@@ -1,5 +1,3 @@
-﻿#summary Plot one or more lines.
-
 # Biopiece: plot_lines
 
 ## Description

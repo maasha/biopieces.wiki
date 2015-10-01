@@ -1,5 +1,3 @@
-﻿#summary Shuffle records in the stream.
-
 # Biopiece: shuffle_records
 
 ## Description

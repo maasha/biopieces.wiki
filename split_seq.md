@@ -1,5 +1,3 @@
-﻿#summary Split sequences in the stream into subsequences.
-
 # Biopiece: split_seq
 
 ## Description

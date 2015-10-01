@@ -1,5 +1,3 @@
-﻿#summary Plot a simple histogram.
-
 # Biopiece: plot_histogram
 
 ## Description

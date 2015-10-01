@@ -1,5 +1,3 @@
-﻿#summary Delete a Biopieces Genome Browser track.
-
 # Biopiece: BGB_delete_track
 
 ## Description

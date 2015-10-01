@@ -1,5 +1,3 @@
-﻿#summary Find homopolymers in sequences in the stream.
-
 # Biopiece: find_homopolymers
 
 ## Description

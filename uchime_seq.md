@@ -1,5 +1,3 @@
-﻿#summary Identify chimeric sequences in the stream with Uchime.
-
 # Biopiece: uchime_seq
 
 ## Description

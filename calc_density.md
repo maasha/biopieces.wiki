@@ -1,5 +1,3 @@
-﻿#summary Count BED entries or accumulate SCOREs of BD entries within each sliding window over chromosome.
-
 # Biopiece: calc_density
 
 ## Description

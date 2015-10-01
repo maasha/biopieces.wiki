@@ -1,5 +1,3 @@
-﻿#summary Generate a plot of PhastCons profiles based on chromosome coordinates in the stream.
-
 # Biopiece: plot_phastcons_profiles
 
 ## Description

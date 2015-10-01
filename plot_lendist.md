@@ -1,5 +1,3 @@
-﻿#summary Plot a length distribution histogram.
-
 # Biopiece: plot_lendist
 
 ## Description

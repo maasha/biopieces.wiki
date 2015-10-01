@@ -1,5 +1,3 @@
-﻿#summary Usearch sequences in the stream against a specified database.
-
 # Biopiece: usearch_seq
 
 ## Description
@@ -44,10 +42,10 @@ http://www.drive5.com/usearch/
 ```
 [-?          | --help]               #  Print full usage description.
 [-p <string> | --program=<string>]   #  Usearch program <global|local> - Default=global
-[-d <file!>  | --database=<file!>]   #  Database to search (FASTA file). 
+[-d <file!>  | --database=<file!>]   #  Database to search (FASTA file).
 [-i <float>  | --identity=<float>]   #  Minimum identity between 0 and 1.
 [-e <float>  | --e_val=<float>]      #  Maximum E-value.
-[-m <uint>   | --maxaccepts=<uint>]  #  Maximum hits to report         - Default=0 (all) 
+[-m <uint>   | --maxaccepts=<uint>]  #  Maximum hits to report         - Default=0 (all)
 [-c <uint>   | --cpus=<uint>]        #  Number of CPUs to use          - Default=1
 [-I <file!>  | --stream_in=<file!>]  #  Read input from stream file    - Default=STDIN
 [-O <file>   | --stream_out=<file>]  #  Write output to stream file    - Default=STDOUT
@@ -59,13 +57,13 @@ http://www.drive5.com/usearch/
 Conducting a global search:
 
 ```
-read_fasta -i query.fna | usearch_seq -d database.fna -i 0.97 
+read_fasta -i query.fna | usearch_seq -d database.fna -i 0.97
 ```
 
 and a local search:
 
 ```
-read_fasta -i query.fna | usearch_seq -p local -d database.fna -i 0.9 
+read_fasta -i query.fna | usearch_seq -p local -d database.fna -i 0.9
 ```
 
 ## See also

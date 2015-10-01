@@ -1,5 +1,3 @@
-﻿#summary Find gaps in sequences in the stream.
-
 # Biopiece: find_gaps
 
 ## Description

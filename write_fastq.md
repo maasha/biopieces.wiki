@@ -1,5 +1,3 @@
-﻿#summary Write sequences from stream in FASTQ format.
-
 # Biopiece: write_fastq
 
 ## Description

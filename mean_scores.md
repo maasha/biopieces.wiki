@@ -1,5 +1,3 @@
-﻿#summary Calculate the mean or local mean of quality SCORES in the stream.
-
 # Biopiece: mean_scores
 
 ## Description

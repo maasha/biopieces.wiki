@@ -1,5 +1,3 @@
-﻿#summary Clip sequences in the stream based on ADAPTOR keys.
-
 # Biopiece: clip_adaptor
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary  Determines the distance between mapped mate-pair sequence matches.
-
 # Biopiece: mate_pair_dist
 
 ## Description

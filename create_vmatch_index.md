@@ -1,5 +1,3 @@
-﻿#summary Create a Vmatch index from sequences in stream for use with [[vmatch_seq]].
-
 # Biopiece: create_vmatch_index
 
 ## Description

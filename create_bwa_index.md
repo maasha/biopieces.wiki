@@ -1,5 +1,3 @@
-﻿#summary Create a BWA index from sequences in stream for use with [[bwa_seq]].
-
 # Biopiece: create_bwa_index
 
 ## Description

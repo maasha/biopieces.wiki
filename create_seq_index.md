@@ -1,5 +1,3 @@
-﻿#summary Create an index from sequences in stream for use with [[get_seq]].
-
 # Biopiece: create_seq_index
 
 ## Description

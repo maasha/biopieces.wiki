@@ -1,5 +1,3 @@
-﻿#summary Generate a dotplot of matches in the stream.
-
 # Biopiece: plot_matches
 
 ## Description

@@ -1,8 +1,4 @@
-﻿#summary Introduction to Biopieces
-#labels Featured
 # Biopieces Introduction
-
-
 
 ## Introduction
 
@@ -291,7 +287,7 @@ the terminal window. Now we perform the most basic analysis - we count the recor
 [[count_records]]:
 
 ```
-read_fasta --data_in=test.fna | count_records 
+read_fasta --data_in=test.fna | count_records
 
 SEQ: AGATTGAGATTATACTTGCAGCACCCGTCC
 SEQ_LEN: 30
@@ -402,7 +398,7 @@ Now the `COUNT_RECORD` entry is saved to the file `count.txt` and the sequence t
 can verify the content of `count.txt` using the UNIX command `cat`:
 
 ```
-cat count.txt 
+cat count.txt
 
 RECORDS_COUNT: 3
 ---
@@ -437,7 +433,7 @@ SEQ_LEN: 30
 Now the `COUNT_RECORD` is saved to `count.txt` like before, and the FASTA entries are saved to `test2.fna` which we can verify with `cat`:
 
 ```
-cat test2.fna 
+cat test2.fna
 
 >test1
 AGATTGAGATTATACTTGCAGCACCCGTCC

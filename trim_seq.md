@@ -1,5 +1,3 @@
-﻿#summary Trim sequence ends removing residues with a low quality score.
-
 # Biopiece: trim_seq
 
 ## Description
@@ -43,7 +41,7 @@ gatcgatcgtacgagcagcatctgacgtatcgatcgttgattagttgctagctatgcagtctacgacgagcatgctagct
 To trim both ends simply do:
 
 ```
-read_fastq -i test.fq | trim_seq 
+read_fastq -i test.fq | trim_seq
 
 SEQ_NAME: test
 SEQ: tctgacgtatcgatcgttgattagttgctagctatgcagtctacgacgagcatgctagctag

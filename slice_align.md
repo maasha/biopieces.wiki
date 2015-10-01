@@ -1,5 +1,3 @@
-﻿#summary Slice aligned sequences in the stream to obtain subsequences.
-
 # Biopiece: slice_align
 
 ## Description

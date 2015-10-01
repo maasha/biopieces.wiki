@@ -1,6 +1,3 @@
-﻿#labels Featured
-
-
 # Frequently Asked Questions
 
 ## How to get help?

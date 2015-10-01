@@ -1,5 +1,3 @@
-﻿#summary Find the median values in the stream for given keys.
-
 # Biopiece: median_vals
 
 ## Description

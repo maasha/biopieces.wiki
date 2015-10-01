@@ -1,5 +1,3 @@
-﻿#summary Plot the nucleotide distribution in percent of sequences in the stream.
-
 # Biopiece: plot_nucleotide_distribution
 
 ## Description

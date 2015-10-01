@@ -1,5 +1,3 @@
-﻿#summary Create an index from fixedstep entries in the stream for use with [[get_fixedstep]].
-
 # Biopiece: create_fixedstep_index
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary  Count records in the stream and prints a dot for each number of records and a record count per 100 dots.
-
 # Biopiece: progress_meter
 
 ## Description

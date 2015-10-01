@@ -1,5 +1,3 @@
-﻿#summary Scan sequences in the stream for patterns using patscan.
-
 # Biopiece: patscan_seq
 
 ## Description

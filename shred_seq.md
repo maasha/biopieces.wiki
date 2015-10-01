@@ -1,5 +1,3 @@
-﻿#summary Shred sequences in the stream into subsequences.
-
 # Biopiece: shred_seq
 
 ## Description

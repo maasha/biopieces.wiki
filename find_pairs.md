@@ -1,5 +1,3 @@
-﻿#summary Find sequence names with pair end sequence data.
-
 # Biopiece: find_pairs
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Assemble sequences in the stream using Ray.
-
 # Biopiece: assemble_seq_ray
 
 ## Description

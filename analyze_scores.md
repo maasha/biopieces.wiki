@@ -1,5 +1,3 @@
-﻿#summary Analyze Illumina type SCORES in the stream.
-
 # Biopiece: analyze_scores
 
 ## Description

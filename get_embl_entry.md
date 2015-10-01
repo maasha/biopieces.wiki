@@ -1,5 +1,3 @@
-﻿#summary Get an EMBL entry from the MySQL database and flatfiles.
-
 # Biopiece: get_embl_entry
 
 ## Description

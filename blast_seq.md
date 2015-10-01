@@ -1,5 +1,3 @@
-﻿#summary BLAST sequences in the stream against a specified database or genome.
-
 # Biopiece: blast_seq
 
 ## Description

@@ -1,13 +1,6 @@
-﻿#summary The KISS format - a simple text based data format in 12 tab-separated columns
-
-
-
-
 # The KISS format
 
-
 ## Background
-
 
 The KISS format is derived from the UCSC BED format, but with important differences allowing it to carry e.g. alignment information thus making it ideal for describing the
 mapping of short sequence matches from Next Generation Sequencing, but also the layout of multi-exon genes.

@@ -1,5 +1,3 @@
-﻿#summary HMMER search sequences in the stream against a specified database.
-
 # Biopiece: hmmer_seq
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary BLAST pairs of sequences in the stream against each other.
-
 # Biopiece: blast_seq_pair
 
 ## Description

@@ -1,5 +1,3 @@
-﻿#summary Use Bowtie to map sequences in the stream against a specified or genome or index.
-
 # Biopiece: bowtie_seq
 
 ## Description

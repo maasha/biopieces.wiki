@@ -1,5 +1,3 @@
-﻿#summary Analyze assembled sequences in the stream and output stats.
-
 # Biopiece: analyze_assembly
 
 ## Description

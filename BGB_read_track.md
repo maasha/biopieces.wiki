@@ -1,5 +1,3 @@
-﻿#summary Read Biopieces Genome Browser track into the stream.
-
 # Biopiece: BGB_read_track
 
 ## Description
