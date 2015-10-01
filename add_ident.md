@@ -3,7 +3,7 @@
 ## Description
 
 For records without an identifier, or where the identifier is non-unique,
-a new identifier can be added with [[[add_ident]]] - or existing identifiers can be replaced.
+a new identifier can be added with [[add_ident]] - or existing identifiers can be replaced.
 
 ## Usage
 
@@ -35,7 +35,7 @@ Mouse      GACTG       234
 Cat        AAATGCA     2342
 ```
 
-We use [[[read_tab]]] to get the Sequence column, and the [[[add_ident]]] to generate a unique identifier for each record:
+We use [[read_tab]] to get the Sequence column, and the [[add_ident]] to generate a unique identifier for each record:
 
 ```
 read_tab -i test.tab -s 1 -c 1 -k SEQ | add_ident
@@ -54,7 +54,7 @@ SEQ: AAATGCA
 ---
 ```
 
-However, if you want to output the sequence with [[[write_fasta]]] then the new key
+However, if you want to output the sequence with [[write_fasta]] then the new key
 ID can be replaced with the required SEQ_NAME using the `-k` switch:
 
 ```
@@ -116,9 +116,9 @@ SEQ_NAME: ID_00000008
 
 ## See also
 
-[[[read_tab]]]
+[[read_tab]]
 
-[[[write_fasta]]]
+[[write_fasta]]
 
 ## Author
 
@@ -136,6 +136,6 @@ http://www.gnu.org/copyleft/gpl.html
 
 ## Help
 
-[[[add_ident]]] is part of the Biopieces framework.
+[[add_ident]] is part of the Biopieces framework.
 
 http://www.biopieces.org
