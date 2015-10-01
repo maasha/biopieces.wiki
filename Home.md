@@ -30,8 +30,8 @@ There are currently ~190 Biopieces.
 
 * To learn more about Biopieces have a look at the [Biopieces Introduction](Introduction).
 * To browse the available Biopieces see the top right side bar.
-* If you want to install the Biopieces go to the Biopieces [Installation Instructions](Installation.md).
-* If you want to contribute Biopieces go to the [Biopieces HowTo](HowTo.md).
+* If you want to install the Biopieces go to the Biopieces [Installation Instructions](Installation).
+* If you want to contribute Biopieces go to the [Biopieces HowTo](HowTo).
 * Browse publications using Biopieces [here](http://scholar.google.dk/scholar?hl=en&q=biopieces).
 
 For important messages, questions, discussion, and suggestions join the [Biopieecs Google Group](http://groups.google.com/group/biopieces).
