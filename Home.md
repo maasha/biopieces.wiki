@@ -28,7 +28,7 @@ The advantage of the Biopieces is that a user can easily solve simple and comple
 
 There are currently ~190 Biopieces.
 
-* To learn more about Biopieces have a look at the [Biopieces Introduction](Introduction.md).
+* To learn more about Biopieces have a look at the [Biopieces Introduction](Introduction).
 * To browse the available Biopieces see the top right side bar.
 * If you want to install the Biopieces go to the Biopieces [Installation Instructions](Installation.md).
 * If you want to contribute Biopieces go to the [Biopieces HowTo](HowTo.md).
