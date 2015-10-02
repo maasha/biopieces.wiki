@@ -496,7 +496,7 @@ write_fastq -Zo data_etrim.fq.gz -x
 ## Howto identify quality scores with local minima
 
 Some sequences may contain a region with suboptimal sequence after end trimming (see
-[Howto trim sequence ends]). These can be identified by running a sliding window over the
+[Howto trim sequence ends](#Howto-trim-sequence-ends)). These can be identified by running a sliding window over the
 sequence to locate local minima, and if any such is found, the sequence can be discarded. We use
 [[mean_scores]]:
 
