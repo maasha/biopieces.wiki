@@ -5,8 +5,8 @@
 [[digest_seq]] split sequences in the stream at a given restriction enzyme's cleavage sites. For each digestion product
 a new record is created and output to the stream. [[digest_seq]] requires two arguments:
 
-  .1 The restriction enzyme recognition pattern
-  .1 Cut position relative to the above match
+  1. The restriction enzyme recognition pattern
+  1. Cut position relative to the above match
 
 E.g. the common restriction enzyme BamHI recognizes the pattern `GGATCC` and the cut position for this enzyme is 1 indicating
 that the cleavage site is after the first `G`:

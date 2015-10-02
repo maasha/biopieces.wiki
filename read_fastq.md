@@ -4,10 +4,10 @@
 
 [[read_fastq]] read in sequence entries from FASTQ files. Each sequence entry consists of 4 lines:
 
-  .1 sequence name after @
-  .1 sequence
-  .1 quality score name after + (optional)
-  .1 quality scores in ASCII
+  1. sequence name after @
+  1. sequence
+  1. quality score name after + (optional)
+  1. quality scores in ASCII
 
 It is possible to read in pair-end sequence data from different files using the `-j` switch in such a way the
 sequences become interleaved in the stream.

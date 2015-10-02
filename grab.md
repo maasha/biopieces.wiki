@@ -111,14 +111,14 @@ You can also use [[grab]] to locate records that fulfill a numerical property us
 witch takes an expression in three parts. The first part is the key that holds the value we want
 to evaluate, the second part holds one if these eight operators:
 
-  .1 Greater than: >
-  .1 Greater than or equal to: >=
-  .1 Less than: <
-  .1 Less than or equal to: <=
-  .1 Equal to: =
-  .1 Not equal to: !=
-  .1 String wise equal to: eq
-  .1 String wise not equal to: ne
+  1. Greater than: >
+  1. Greater than or equal to: >=
+  1. Less than: <
+  1. Less than or equal to: <=
+  1. Equal to: =
+  1. Not equal to: !=
+  1. String wise equal to: eq
+  1. String wise not equal to: ne
 
 And finally comes the number used in the evaluation. So to [[grab]] all records with a sequence
 length greater than 30:

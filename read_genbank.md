@@ -4,9 +4,9 @@
 
 [[read_genbank]] read in entries from Genbank files. A Genbank entry consists of three main parts:
 
-  .1 Generic info (such as accession number, species, references, taxonimy, version, etc.)
-  .1 Feature table (containing info on features within each Genbank entry)
-  .1 Sequence
+  1. Generic info (such as accession number, species, references, taxonimy, version, etc.)
+  1. Feature table (containing info on features within each Genbank entry)
+  1. Sequence
 
 [[read_genbank]] per default read all these informations, but it is possible to specify which
 parts of the Generic info, Feature table, and Sequence that is read - which results in great
