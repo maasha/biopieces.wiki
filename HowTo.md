@@ -59,7 +59,7 @@ If the error is not reproducable with a small data set (i.e. using a few records
 most likely a problem with the data, like a truncated input file or a missing sequence - or with
 computer resources like memory or disk space.
 
-If you believe, you have found a bug in Biopieces please report [[here]](http://code.google.com/p/biopieces/issues/list)
+If you believe, you have found a bug in Biopieces please report [here](http://github.com/maasha/biopieces/issues)
 and please give a reproducable example with a minimal data set.
 
 # Record manipulations
