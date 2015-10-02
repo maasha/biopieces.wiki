@@ -5,18 +5,18 @@
 [[write_bed]] outputs BED (Browser Extensible Data) records from the stream.
 The BED format consists of up to 12 columns, where the first three are mandatory.
 
-  # CHR - the name of the chromosome.
-  # CHR_BEG  - the chromosome begin position.
-  # CHR_END  - the chromosome end position.
-  # Q_ID - the name of the feature.
-  # SCORE - a score between 0 and 1000.
-  # STRAND - the orientation of the feature.
-  # THICK_BEG - begin position of 'thick' drawing used for UTRs.
-  # THICK_END - end position of 'thick' drawing used for UTRs.
-  # ITEMRGB - RGB color code for feature.
-  # BLOCKCOUNT - number of exon blocks.
-  # BLOCKSIZES - list of block sizes.
-  # Q_BEGS - list of block begins.
+  .1 CHR - the name of the chromosome.
+  .1 CHR_BEG  - the chromosome begin position.
+  .1 CHR_END  - the chromosome end position.
+  .1 Q_ID - the name of the feature.
+  .1 SCORE - a score between 0 and 1000.
+  .1 STRAND - the orientation of the feature.
+  .1 THICK_BEG - begin position of 'thick' drawing used for UTRs.
+  .1 THICK_END - end position of 'thick' drawing used for UTRs.
+  .1 ITEMRGB - RGB color code for feature.
+  .1 BLOCKCOUNT - number of exon blocks.
+  .1 BLOCKSIZES - list of block sizes.
+  .1 Q_BEGS - list of block begins.
 
 Records can be written to BED format if the REC_TYPE is either:
 

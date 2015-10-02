@@ -4,15 +4,15 @@ Before you install Biopieces you need a number of prerequisites in order for the
 
 ## Overview
 
-  # Make sure Perl and required Perl modules are installed
-  # Make sure that Ruby and required Ruby gems are installed
-  # Make sure that Python is installed
-  # Install external tools
-  # Checkout Biopieces code from repository
-  # Checkout Biopieces wiki pages from repository
-  # Configure Biopieces
-  # Create required directories
-  # Run tests.
+  .1 Make sure Perl and required Perl modules are installed
+  .1 Make sure that Ruby and required Ruby gems are installed
+  .1 Make sure that Python is installed
+  .1 Install external tools
+  .1 Checkout Biopieces code from repository
+  .1 Checkout Biopieces wiki pages from repository
+  .1 Configure Biopieces
+  .1 Create required directories
+  .1 Run tests.
 
 ## Prerequisites
 

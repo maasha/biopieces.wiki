@@ -6,18 +6,18 @@
 to file with [[write_blast]] - or with `blastall` and the `-m 8` or `-m 9` switch.
 Each column in the table corresponds to the following keys:
 
-  # Q_ID        -  Query ID.
-  # S_ID        -  Subject ID.
-  # IDENT       -  Identity (%).
-  # ALIGN_LEN   -  Alignment length.
-  # MISMATCHES  -  Number of mismatches.
-  # GAPS        -  Number of gaps.
-  # Q_BEG       -  Query begin.
-  # Q_END       -  Query end.
-  # S_BEG       -  Subject begin.
-  # S_END       -  Subject end.
-  # E_VAL       -  Expect value.
-  # BIT_SCORE   -  Bit score.
+  .1 Q_ID        -  Query ID.
+  .1 S_ID        -  Subject ID.
+  .1 IDENT       -  Identity (%).
+  .1 ALIGN_LEN   -  Alignment length.
+  .1 MISMATCHES  -  Number of mismatches.
+  .1 GAPS        -  Number of gaps.
+  .1 Q_BEG       -  Query begin.
+  .1 Q_END       -  Query end.
+  .1 S_BEG       -  Subject begin.
+  .1 S_END       -  Subject end.
+  .1 E_VAL       -  Expect value.
+  .1 BIT_SCORE   -  Bit score.
 
 Furthermore, two extra keys are added to the record:
 

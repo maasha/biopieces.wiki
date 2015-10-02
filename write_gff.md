@@ -6,15 +6,15 @@
 
 Biopiece records containing the 9 keys required in the GFF format will be output:
 
-  # Q_ID
-  # SOURCE
-  # TYPE
-  # Q_BEG
-  # Q_END
-  # SCORE
-  # STRAND
-  # PHASE
-  # ATT
+  .1 Q_ID
+  .1 SOURCE
+  .1 TYPE
+  .1 Q_BEG
+  .1 Q_END
+  .1 SCORE
+  .1 STRAND
+  .1 PHASE
+  .1 ATT
 
 Moreover, the keys beginning with `ATT_` will be compiled correctly as a list of tag=value pairs
 that constitutes the attribute field.
