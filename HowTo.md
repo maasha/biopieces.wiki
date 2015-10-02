@@ -1567,12 +1567,12 @@ OK otherwise it is a FAIL. Biopieces for parsing different types of data will no
 from a stream file, but rather from a sample file with the appropriate data using the `-i` switch
 e.g. a FASTA file in the case of [[read_fasta]]. Similary, Biopieces for writing different types of
 data will be outputting that data using the `-o` switch. Sample files are loced in
-`$BP_DIR/bp_test/in` and result files in `$BP_DIR/bp_test/out` while the actual test files are
-located in `$BP_DIR/bp_test/test`. A minimal structure of the `$BP_DIR/bp_test` directory is showed
+`$BP_DIR/tests/in` and result files in `$BP_DIR/tests/out` while the actual test files are
+located in `$BP_DIR/tests/test`. A minimal structure of the `$BP_DIR/tests` directory is showed
 below:
 
 ```
-$BP_DIR/bp_test/
+$BP_DIR/tests/
 |-- in
 |   |-- align_seq.in
 |   |-- grab.in
@@ -1597,12 +1597,12 @@ $BP_DIR/bp_test/
 `-- test_all
 ```
 
-The tests are written as shell scripts, but are really simple. Lets look at the test for [[align_seq]] located here `$BP_DIR/bp_test/test/test_align_seq`:
+The tests are written as shell scripts, but are really simple. Lets look at the test for [[align_seq]] located here `$BP_DIR/tests/test/test_align_seq`:
 
 ```
 #!/bin/bash
 
-source "$BP_DIR/bp_test/lib/test.sh"
+source "$BP_DIR/tests/lib/test.sh"
 
 run "$bp -I $in -O $tmp"
 assert_no_diff $tmp $out.1
@@ -1616,7 +1616,7 @@ command. The `run` command allows us to write a Biopiece command in short hand. 
 example we will in fact run the command:
 
 ```
-align_seq -I /Users/maasha/biopieces/bp_test/in/align_seq.in -O /Users/maasha/BP_TMP/align_seq.out.1
+align_seq -I /Users/maasha/biopieces/tests/in/align_seq.in -O /Users/maasha/BP_TMP/align_seq.out.1
 ```
 
 The `$bp` variable contains the name of the Biopiece based on the name convention used (the
@@ -1633,15 +1633,15 @@ Finally, the `rm` command is used to remove the `$tmp` file.
 Here is an example of the output of the testing suite:
 
 ```
-maasha@mel:~$ $BP_DIR/bp_test/test_all
+maasha@mel:~$ $BP_DIR/tests/test_all
 
-Testing align_seq -I /Users/maasha/biopieces/bp_test/in/align_seq.in -O /Users/maasha/BP_TMP/align_seq.out.1 ... OK
-Testing grab -I /Users/maasha/biopieces/bp_test/in/grab.in -p SEQ -O /Users/maasha/BP_TMP/grab.out.1 ... OK
-Testing grab -I /Users/maasha/biopieces/bp_test/in/grab.in -p SEQ,COUNT -O /Users/maasha/BP_TMP/grab.out.2 ... OK
-Testing read_fasta -i /Users/maasha/biopieces/bp_test/in/read_fasta.in -O /Users/maasha/BP_TMP/read_fasta.out.1 ... OK
-Testing read_fasta -i /Users/maasha/biopieces/bp_test/in/read_fasta.in -n 1 -O /Users/maasha/BP_TMP/read_fasta.out.2 ... OK
-Testing write_fasta -I /Users/maasha/biopieces/bp_test/in/write_fasta.in -o /Users/maasha/BP_TMP/write_fasta.out.1 -x ... OK
-Testing write_fasta -I /Users/maasha/biopieces/bp_test/in/write_fasta.in -w 4 -o /Users/maasha/BP_TMP/write_fasta.out.2 -x ... OK
+Testing align_seq -I /Users/maasha/biopieces/tests/in/align_seq.in -O /Users/maasha/BP_TMP/align_seq.out.1 ... OK
+Testing grab -I /Users/maasha/biopieces/tests/in/grab.in -p SEQ -O /Users/maasha/BP_TMP/grab.out.1 ... OK
+Testing grab -I /Users/maasha/biopieces/tests/in/grab.in -p SEQ,COUNT -O /Users/maasha/BP_TMP/grab.out.2 ... OK
+Testing read_fasta -i /Users/maasha/biopieces/tests/in/read_fasta.in -O /Users/maasha/BP_TMP/read_fasta.out.1 ... OK
+Testing read_fasta -i /Users/maasha/biopieces/tests/in/read_fasta.in -n 1 -O /Users/maasha/BP_TMP/read_fasta.out.2 ... OK
+Testing write_fasta -I /Users/maasha/biopieces/tests/in/write_fasta.in -o /Users/maasha/BP_TMP/write_fasta.out.1 -x ... OK
+Testing write_fasta -I /Users/maasha/biopieces/tests/in/write_fasta.in -w 4 -o /Users/maasha/BP_TMP/write_fasta.out.2 -x ... OK
 Biopieces tested: 4   Tests run: 7   OK: 7   FAIL: 0   Time: 1 secs
 ```
 
