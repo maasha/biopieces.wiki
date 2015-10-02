@@ -84,47 +84,12 @@ http://www.ee.surrey.ac.uk/Teaching/Unix/
 
 And when you are ready to move on - move on:
 
-The Biopiece [[list_biopieces]] lists all the Biopieces along with a summary:
-
-```
-list_biopieces
-
-align_seq             Align sequences in stream using Muscle.
-analyze_seq           Analysis the residue composition of each sequence in stream.
-analyze_vals          Determine type, count, min, max, sum and mean for values in stream.
-blast_seq             BLAST sequences in stream against a specified database.
-blat_seq              BLAT sequences in stream against a specified genome.
-complement_seq        Complement sequences in stream.
-count_records         Count the number of records in stream.
-count_seq             Count sequences in stream.
-count_vals            Count the number of times values of given keys exists in stream.
-create_blast_index    Create a BLAST database from sequences in stream for use with BLAST.
-...
-```
-
-To list the Biopieces for writing different formats, you can use UNIX's **grep** like this:
-
-```
-$ list_biopieces | grep write
-write_align           Write aligned sequences in pretty alignment format.
-write_bed             Write records from stream as BED lines.
-write_blast           Write BLAST records from stream in BLAST tabular format (-m8 and 9).
-write_fasta           Write sequences in FASTA format.
-write_psl             Write records from stream in PSL format.
-write_tab             Write records from stream as tab separated table.
-...
-```
-
 In order to find out how a specific Biopiece works, you just type the program name without any
 arguments and press return and the usage of the Biopiece will be displayed. E.g. [[read_fasta]]
 `<return>`:
 
 ```
 Biopiece: read_fasta
-
-Summary
-
-Read FASTA entries from one or more files.
 
 Usage
 
@@ -150,10 +115,6 @@ get this:
 
 ```
 Biopiece: read_fasta
-
-Summary
-
-Read FASTA entries from one or more files.
 
 Description
 
@@ -234,9 +195,9 @@ Or you can go the the appropriate wiki page [[read_fasta]] at
 
 http://www.biopieces.org/
 
-Which currently points to Google Code:
+Which currently points to Github:
 
-http://code.google.com/p/biopieces/wiki/read_fasta
+http://github.com/maasha/biopieces/wiki/read_fasta
 
 
 ## The Data Stream
