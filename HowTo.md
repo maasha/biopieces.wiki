@@ -1,13 +1,5 @@
 # Biopieces setup and test
 
-## Howto update Biopieces
-
-Biopieces are continuously updated, and it is highly recommended to keep your own version up to date, since there is no such thing as stable releases. Updating Biopieces is a two step process where the code and the wiki is updated separately using subversion. There is an alias for this so simply run the following command:
-
-```
-bp_update
-```
-
 ## Howto test Biopieces
 
 Biopieces comes with a testing suite for testing all (well, only a few for now) Biopieces with all
