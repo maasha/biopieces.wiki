@@ -1120,13 +1120,13 @@ The usage information exists in one wiki file per Biopiece. For an example the w
 [[align_seq]] is located here:
 
 ```
-~/biopieces/bp_usage/align_seq.wiki
+~/biopieces/wiki/align_seq.md
 ```
 
 or using the `$BP_DIR` environment variable:
 
 ```
-$BP_DIR/bp_usage/align_seq.wiki
+$BP_DIR/wiki/align_seq.md
 ```
 
 The basename of the wiki page **must be the same as the Biopieces** i.e. `align_seq` for the above
