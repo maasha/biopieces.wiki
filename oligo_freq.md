@@ -10,7 +10,7 @@ table.
 ## Usage
 
 ```
-... | oligo_freq [[options]]
+... | oligo_freq [options]
 ```
 
 ## Options

@@ -34,7 +34,7 @@ S_POS: 1368
 ## Usage
 
 ```
-... | analyze_snp [[options]]
+... | analyze_snp [options]
 ```
 
 ## Options

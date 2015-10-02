@@ -20,7 +20,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username
 ## Usage
 
 ```
-... | write_mysql [[options]] <-d database> <-t table>
+... | write_mysql [options] <-d database> <-t table>
 ```
 
 ## Options

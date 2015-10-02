@@ -39,7 +39,7 @@ BARCODE_MISMATCHES: 0
 ## Usage
 
 ```
-... | find_barcodes [[options]]
+... | find_barcodes [options]
 ```
 
 ## Options

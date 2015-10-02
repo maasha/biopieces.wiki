@@ -33,7 +33,7 @@ http://samtools.sourceforge.net/SAM1.pdf
 ## Usage
 
 ```
-read_sam [[options]] -i <SAM file(s)>
+read_sam [options] -i <SAM file(s)>
 ```
 
 ## Options

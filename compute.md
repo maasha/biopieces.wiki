@@ -9,7 +9,7 @@ values of sets of keys.
 ## Usage
 
 ```
-... | compute [[options]]
+... | compute [options]
 ```
 
 ## Options

@@ -15,7 +15,7 @@ http://www.gnuplot.info/
 ## Usage
 
 ```
-... | plot_lendist [[options]]
+... | plot_lendist [options]
 ```
 
 ## Options

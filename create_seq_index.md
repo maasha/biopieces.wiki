@@ -16,7 +16,7 @@ index_dir/index_name.index
 ## Usage
 
 ```
-... | create_seq_index [[options]]
+... | create_seq_index [options]
 ```
 
 ## Options

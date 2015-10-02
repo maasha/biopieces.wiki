@@ -14,7 +14,7 @@ http://www.gnuplot.info/
 ## Usage
 
 ```
-... | plot_histogram [[options]]
+... | plot_histogram [options]
 ```
 
 ## Options

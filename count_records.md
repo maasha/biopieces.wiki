@@ -9,7 +9,7 @@ a lot faster because this prevents the need for parsing and emitting the records
 ## Usage
 
 ```
-... | count_records [[options]]
+... | count_records [options]
 ```
 
 ## Options

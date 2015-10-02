@@ -23,7 +23,7 @@ http://blog.theseed.org/servers/2010/07/scan-for-matches.html
 ## Usage
 
 ```
-... | pcr_seq [[options]]
+... | pcr_seq [options]
 ```
 
 ## Options

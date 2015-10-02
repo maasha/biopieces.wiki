@@ -11,7 +11,7 @@ http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 ## Usage
 
 ```
-... | create_bowtie2_index [[options]] -d <my_dir> -i <my_index>
+... | create_bowtie2_index [options] -d <my_dir> -i <my_index>
 ```
 
 ## Options

@@ -14,7 +14,7 @@ index_dir/index_name.wig
 ## Usage
 
 ```
-... | create_fixedstep_index [[options]]
+... | create_fixedstep_index [options]
 ```
 
 ## Options

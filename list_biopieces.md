@@ -9,7 +9,7 @@ http://code.google.com/p/biopieces/w/list
 ## Usage
 
 ```
-list_biopieces [[options]]
+list_biopieces [options]
 ```
 
 ## Options

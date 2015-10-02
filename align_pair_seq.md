@@ -13,7 +13,7 @@ the right and left search space is recursed into.
 ## Usage
 
 ```
-... | align_pair_seq [[options]]
+... | align_pair_seq [options]
 ```
 
 ## Options

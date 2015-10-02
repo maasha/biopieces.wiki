@@ -15,11 +15,11 @@ http://www.mysql.com/
 ## Usage
 
 ```
-remove_mysql_tables [[options]] <-d <database>>  <-t <tables>>
+remove_mysql_tables [options] <-d <database>>  <-t <tables>>
 
 or
 
-... | remove_mysql_tables [[options]] <-d <database>> <-k <keys>>
+... | remove_mysql_tables [options] <-d <database>> <-k <keys>>
 ```
 
 ## Options

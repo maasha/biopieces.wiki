@@ -24,7 +24,7 @@ The additional keys are added to records with merged sequences:
 ## Usage
 
 ```
-... | assemble_pairs [[options]]
+... | assemble_pairs [options]
 ```
 
 ## Options

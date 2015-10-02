@@ -10,7 +10,7 @@ This is useful for generating artificial reads from contigs for use with differe
 ## Usage
 
 ```
-... | shred_seq [[options]]
+... | shred_seq [options]
 ```
 
 ## Options

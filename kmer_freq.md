@@ -16,7 +16,7 @@ FREQ: 0.0204
 ## Usage
 
 ```
-... | kmer_freq [[options]]
+... | kmer_freq [options]
 ```
 
 ## Options

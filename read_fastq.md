@@ -44,7 +44,7 @@ http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 ## Usage
 
 ```
-read_fastq [[options]] -i <FASTQ file(s)>
+read_fastq [options] -i <FASTQ file(s)>
 ```
 
 ## Options

@@ -48,7 +48,7 @@ Once adaptors are locted with [[find_adaptor]] to remove adaptor sequence.
 ## Usage
 
 ```
-... | find_adaptor <-f adaptor | -r adaptor> [[options]]
+... | find_adaptor <-f adaptor | -r adaptor> [options]
 ```
 
 ## Options

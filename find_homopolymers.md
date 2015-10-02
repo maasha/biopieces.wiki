@@ -18,7 +18,7 @@ HOMOPOL_POS: 19
 ## Usage
 
 ```
-... | find_homopolymers [[options]]
+... | find_homopolymers [options]
 ```
 
 ## Options

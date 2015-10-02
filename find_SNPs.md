@@ -23,7 +23,7 @@ in the subject sequence.
 ## Usage
 
 ```
-... | find_SNPs [[options]]
+... | find_SNPs [options]
 ```
 
 ## Options

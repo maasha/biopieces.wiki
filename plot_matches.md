@@ -16,7 +16,7 @@ http://www.gnuplot.info/
 ## Usage
 
 ```
-... | plot_matches [[options]]
+... | plot_matches [options]
 ```
 
 ## Options

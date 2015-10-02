@@ -9,7 +9,7 @@ Quality scores are clipped as well if present.
 ## Usage
 
 ```
-... | clip_adaptor [[options]]
+... | clip_adaptor [options]
 ```
 
 ## Options

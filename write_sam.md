@@ -30,7 +30,7 @@ http://samtools.sourceforge.net/SAM1.pdf
 ## Usage
 
 ```
-... | write_sam [[options]]
+... | write_sam [options]
 ```
 
 ## Options

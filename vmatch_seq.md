@@ -15,11 +15,11 @@ http://www.vmatch.de/
 ## Usage
 
 ```
-... | vmatch_seq [[options]] -g <genome> 
+... | vmatch_seq [options] -g <genome> 
 
 or
 
-... | vmatch_seq [[options]] -i <index> 
+... | vmatch_seq [options] -i <index> 
 ```
 
 ## Options

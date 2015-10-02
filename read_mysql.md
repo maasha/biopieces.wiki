@@ -15,7 +15,7 @@ http://www.mysql.com/
 ## Usage
 
 ```
-read_mysql [[options]] <-d <database>> <-q <query>>
+read_mysql [options] <-d <database>> <-q <query>>
 ```
 
 ## Options

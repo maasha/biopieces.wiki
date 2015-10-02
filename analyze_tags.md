@@ -17,7 +17,7 @@ or Q_ID e.g. GPL4738_GSM154618_4_8 has a clone count of 8.
 ## Usage
 
 ```
-... | analyze_tags [[options]]
+... | analyze_tags [options]
 ```
 
 ## Options

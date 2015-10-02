@@ -128,7 +128,7 @@ Read FASTA entries from one or more files.
 
 Usage
 
-   read_fasta [[options]] -i <FASTA file(s)>
+   read_fasta [options] -i <FASTA file(s)>
 
 Options
 
@@ -174,7 +174,7 @@ http://en.wikipedia.org/wiki/Fasta_format
 
 Usage
 
-   read_fasta [[options]] -i <FASTA file(s)>
+   read_fasta [options] -i <FASTA file(s)>
 
 Options
 

@@ -10,7 +10,7 @@ Note that [[uniq_seq]] if necessary.
 ## Usage
 
 ```
-... | uniq_seq [[options]]
+... | uniq_seq [options]
 ```
 
 ## Options

@@ -14,7 +14,7 @@ http://www.gnuplot.info/
 ## Usage
 
 ```
-... | plot_chrdist [[options]]
+... | plot_chrdist [options]
 ```
 
 ## Options

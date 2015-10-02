@@ -10,7 +10,7 @@ occur at the same position.
 ## Usage
 
 ```
-... | mutate_seq [[options]]
+... | mutate_seq [options]
 ```
 
 ## Options

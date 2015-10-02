@@ -14,7 +14,7 @@ Also, the GNUplot gem for Ruby is required - run: `gem install gnuplot`
 ## Usage
 
 ```
-... | plot_distribution -k <key> [[options]]
+... | plot_distribution -k <key> [options]
 ```
 
 ## Options

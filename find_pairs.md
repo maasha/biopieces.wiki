@@ -20,7 +20,7 @@ efficient.
 ## Usage
 
 ```
-... | find_pairs [[options]]
+... | find_pairs [options]
 ```
 
 ## Options

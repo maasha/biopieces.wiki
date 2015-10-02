@@ -10,11 +10,11 @@ listed using [[list_genomes]].
 ## Usage
 
 ```
-get_genome_phastcons [[options]] -g <genome>
+get_genome_phastcons [options] -g <genome>
 
 or
 
-... | get_genome_phastcons [[options]] -g <genome>
+... | get_genome_phastcons [options] -g <genome>
 ```
 
 ## Options

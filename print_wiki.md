@@ -17,7 +17,7 @@ http://code.google.com/p/support/wiki/WikiSyntax
 ## Usage
 
 ```
-print_usage [[options]] -i <wiki file>
+print_usage [options] -i <wiki file>
 ```
 
 ## Options

@@ -8,11 +8,11 @@ The subsets can be obtained explicitly or from BED/PSL/BLAST entries in the stre
 ## Usage
 
 ```
-get_fixedstep [[options]] <-i index> <-c chrom> <-b chrom begin> <-e chrom end>
+get_fixedstep [options] <-i index> <-c chrom> <-b chrom begin> <-e chrom end>
 
 or
 
-... | get_fixedstep [[options]] <-i index>
+... | get_fixedstep [options] <-i index>
 ```
 
 ## Options

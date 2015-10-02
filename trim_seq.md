@@ -12,7 +12,7 @@ or both.
 ## Usage
 
 ```
-... | trim_seq [[options]]
+... | trim_seq [options]
 ```
 
 ## Options

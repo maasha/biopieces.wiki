@@ -12,7 +12,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 ## Usage
 
 ```
-BGB_read_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [[options]]
+BGB_read_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [options]
 ```
 
 ## Options

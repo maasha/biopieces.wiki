@@ -10,7 +10,7 @@ For more complex sequence analysis use [[analyze_seq]].
 ## Usage
 
 ```
-... | analyze_gc [[options]]
+... | analyze_gc [options]
 ```
 
 ## Options

@@ -14,7 +14,7 @@ http://www.vmatch.de/
 ## Usage
 
 ```
-... | create_vmatch_index [[options]]
+... | create_vmatch_index [options]
 ```
 
 ## Options

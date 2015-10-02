@@ -37,7 +37,7 @@ http://genome.ucsc.edu/goldenPath/help/wiggle.html
 ## Usage
 
 ```
-... | calc_fixexstep [[options]]
+... | calc_fixexstep [options]
 ```
 
 ## Options

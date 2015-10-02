@@ -40,7 +40,7 @@ http://www.sequenceontology.org/resources/gff3.html
 ## Usage
 
 ```
-... | write_gff [[options]]
+... | write_gff [options]
 ```
 
 ## Options

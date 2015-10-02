@@ -39,11 +39,11 @@ Read more here:
 ## Usage
 
 ```
-... | blast_seq [[options]] -d <database>
+... | blast_seq [options] -d <database>
 
 or
 
-... | blast_seq [[options]] -g <genome>
+... | blast_seq [options] -g <genome>
 ```
 
 ## Options

@@ -27,7 +27,7 @@ http://bozeman.mbt.washington.edu/consed/distributions/README.14.0.txt
 ## Usage
 
 ```
-read_ace [[options]] -i <ACE file(s)>
+read_ace [options] -i <ACE file(s)>
 ```
 
 ## Options

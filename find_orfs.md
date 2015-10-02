@@ -24,7 +24,7 @@ NOTE: find_orfs requires SEQ_NAME
 ## Usage
 
 ```
-... | find_orfs [[options]]
+... | find_orfs [options]
 ```
 
 ## Options

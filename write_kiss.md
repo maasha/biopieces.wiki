@@ -39,7 +39,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 ## Usage
 
 ```
-... | write_kiss [[options]]
+... | write_kiss [options]
 ```
 
 ## Options

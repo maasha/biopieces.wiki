@@ -10,7 +10,7 @@ Beware of memory usage since all records are loaded into memory for shuffling.
 ## Usage
 
 ```
-... | shuffle_records [[options]]
+... | shuffle_records [options]
 ```
 
 ## Options

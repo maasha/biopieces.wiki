@@ -19,7 +19,7 @@ http://www.drive5.com/muscle/
 ## Usage
 
 ```
-... | tile_seq [[options]]
+... | tile_seq [options]
 ```
 
 ## Options

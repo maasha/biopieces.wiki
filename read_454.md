@@ -12,7 +12,7 @@ in a string of characters (each char = score + 64) similar to Illumina data.
 ## Usage
 
 ```
-read_454 [[options]] -i <FASTA file> -q <quality file>
+read_454 [options] -i <FASTA file> -q <quality file>
 ```
 
 ## Options

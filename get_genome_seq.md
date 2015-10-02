@@ -11,11 +11,11 @@ Use [[list_genomes]] to see available genome sequences.
 ## Usage
 
 ```
-get_genome_seq [[options]] <-g genome> <-c chr> <-b beg> <-e end|-l len>
+get_genome_seq [options] <-g genome> <-c chr> <-b beg> <-e end|-l len>
 
 or
 
-... | get_genome_seq [[options]] <-g genome>
+... | get_genome_seq [options] <-g genome>
 ```
 
 ## Options

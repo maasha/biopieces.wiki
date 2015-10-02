@@ -13,7 +13,7 @@ The maximum bit score is 2 and 4 for nucleotide and protein sequences, respectiv
 ## Usage
 
 ```
-... | calc_bit_scores [[options]]
+... | calc_bit_scores [options]
 ```
 
 ## Options

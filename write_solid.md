@@ -13,7 +13,7 @@ http://solid.appliedbiosystems.com/
 ## Usage
 
 ```
-... | write_solid [[options]]
+... | write_solid [options]
 ```
 
 ## Options

@@ -24,7 +24,7 @@ http://genome.ucsc.edu/goldenPath/help/customTrack.html
 ## Usage
 
 ```
-... | write_ucsc_config [[options]]
+... | write_ucsc_config [options]
 ```
 
 ## Options

@@ -36,7 +36,7 @@ Read more here:
 ## Usage
 
 ```
-... | blast_seq_pair [[options]]
+... | blast_seq_pair [options]
 ```
 
 ## Options

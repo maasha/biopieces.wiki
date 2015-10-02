@@ -43,7 +43,7 @@ S_END: 20937
 ## Usage
 
 ```
-... | assemble_contigs [[options]]
+... | assemble_contigs [options]
 ```
 
 ## Options

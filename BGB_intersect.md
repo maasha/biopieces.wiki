@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-... | BGB_intersect [[options]]
+... | BGB_intersect [options]
 ```
 
 ## Options

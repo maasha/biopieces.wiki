@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-... | swapcase_seq [[options]]
+... | swapcase_seq [options]
 ```
 
 ## Options

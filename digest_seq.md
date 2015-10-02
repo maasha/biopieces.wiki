@@ -28,7 +28,7 @@ To obtain the reverse-complement products use [[reverse_seq]].
 ## Usage
 
 ```
-... | digest_seq [[options]]
+... | digest_seq [options]
 ```
 
 ## Options

@@ -21,7 +21,7 @@ The sequences in the stream are _replaced_ with the sliced subsequences.
 ## Usage
 
 ```
-... | slice_align [[options]]
+... | slice_align [options]
 ```
 
 ## Options

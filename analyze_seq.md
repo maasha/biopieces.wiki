@@ -11,7 +11,7 @@ where this is non-sense).
 ## Usage
 
 ```
-... | analyze_seq [[options]]
+... | analyze_seq [options]
 ```
 
 ## Options

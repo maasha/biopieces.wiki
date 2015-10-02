@@ -8,11 +8,11 @@ The subsequences can be obtained explicitly or from BED/PSL/BLAST entries in the
 ## Usage
 
 ```
-get_seq [[options]] <-i index> <-s seq_name>
+get_seq [options] <-i index> <-s seq_name>
 
 or
 
-... | get_seq [[options]] <-i index>
+... | get_seq [options] <-i index>
 ```
 
 ## Options

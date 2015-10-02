@@ -8,7 +8,7 @@
 ## Usage
 
 ```
-... | write_blast [[options]]
+... | write_blast [options]
 ```
 
 ## Options

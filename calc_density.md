@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-... | calc_density [[options]]
+... | calc_density [options]
 ```
 
 ## Options

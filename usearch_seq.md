@@ -34,7 +34,7 @@ http://www.drive5.com/usearch/
 ## Usage
 
 ```
-... | usearch_seq [[options]]
+... | usearch_seq [options]
 ```
 
 ## Options

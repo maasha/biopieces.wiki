@@ -8,7 +8,7 @@ and is useful for things as converting sequence from RNA to DNA or removing inde
 ## Usage
 
 ```
-... | transliterate_vals [[options]]
+... | transliterate_vals [options]
 ```
 
 ## Options

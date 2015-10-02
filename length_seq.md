@@ -8,7 +8,7 @@
 ## Usage
 
 ```
-... | length_seq [[options]]
+... | length_seq [options]
 ```
 
 ## Options

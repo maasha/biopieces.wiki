@@ -24,7 +24,7 @@ See [[read_bed]] for more information about BED records.
 ## Usage
 
 ```
-... | analyze_bed [[options]]
+... | analyze_bed [options]
 ```
 
 ## Options

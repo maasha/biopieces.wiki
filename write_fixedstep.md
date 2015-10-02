@@ -42,7 +42,7 @@ http://genome.ucsc.edu/goldenPath/help/wiggle.html
 ## Usage
 
 ```
-... | write_fixedstep [[options]]
+... | write_fixedstep [options]
 ```
 
 ## Options

@@ -9,7 +9,7 @@ index, but using the `-K` switch allows specifying a list of keys to use instead
 ## Usage
 
 ```
-... | split_vals [[options]]
+... | split_vals [options]
 ```
 
 ## Options

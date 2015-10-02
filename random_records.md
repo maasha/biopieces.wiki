@@ -13,7 +13,7 @@ data sets.
 ## Usage
 
 ```
-... | random_records [[options]]
+... | random_records [options]
 ```
 
 ## Options

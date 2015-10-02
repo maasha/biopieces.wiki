@@ -14,7 +14,7 @@ If quality scores are present in as values to the `SCORES` key, these are split 
 ## Usage
 
 ```
-... | split_seq [[options]]
+... | split_seq [options]
 ```
 
 ## Options

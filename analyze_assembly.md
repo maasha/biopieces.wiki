@@ -36,7 +36,7 @@ http://prodigal.ornl.gov/
 ## Usage
 
 ```
-... | analyze_assembly [[options]]
+... | analyze_assembly [options]
 ```
 
 ## Options

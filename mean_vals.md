@@ -8,7 +8,7 @@ record with keys of the type `<key>_MEAN` with the mean as values.
 ## Usage
 
 ```
-... | mean_vals [[options]]
+... | mean_vals [options]
 ```
 
 ## Options

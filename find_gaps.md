@@ -16,7 +16,7 @@ S_LEN: 12222
 ## Usage
 
 ```
-... | find_gaps [[options]]
+... | find_gaps [options]
 ```
 
 ## Options

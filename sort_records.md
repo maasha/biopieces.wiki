@@ -8,7 +8,7 @@ If values from the first key collides, then the next key's value is used, and so
 ## Usage
 
 ```
-... | sort_records [[options]]
+... | sort_records [options]
 ```
 
 ## Options

@@ -16,7 +16,7 @@ http://www.gnuplot.info/
 ## Usage
 
 ```
-... | plot_phastcons_profiles [[options]]
+... | plot_phastcons_profiles [options]
 ```
 
 ## Options

@@ -17,7 +17,7 @@ Also, the GNUplot gem for Ruby is required - run: `gem install gnuplot`
 ## Usage
 
 ```
-... | plot_nucleotide_distribution [[options]]
+... | plot_nucleotide_distribution [options]
 ```
 
 ## Options

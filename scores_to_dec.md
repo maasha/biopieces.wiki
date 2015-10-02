@@ -13,7 +13,7 @@ http://en.wikipedia.org/wiki/FASTQ_format
 ## Usage
 
 ```
-... | scores_to_dec [[options]]
+... | scores_to_dec [options]
 ```
 
 ## Options

@@ -82,7 +82,7 @@ http://www.drive5.com/usearch/
 ## Usage
 
 ```
-... | denoise_seq [[options]]
+... | denoise_seq [options]
 ```
 
 ## Options

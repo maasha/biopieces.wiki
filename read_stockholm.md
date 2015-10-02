@@ -12,7 +12,7 @@ http://en.wikipedia.org/wiki/Stockholm_format
 ## Usage
 
 ```
-read_stockholm [[options]] -i <Stockholm file(s)>
+read_stockholm [options] -i <Stockholm file(s)>
 ```
 
 ## Options

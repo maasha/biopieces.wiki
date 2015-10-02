@@ -8,7 +8,7 @@ record with keys of the type `<key>_SUM` with the sum as values.
 ## Usage
 
 ```
-... | sum_vals [[options]]
+... | sum_vals [options]
 ```
 
 ## Options

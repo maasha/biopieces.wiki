@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-... | remove_indels [[options]]
+... | remove_indels [options]
 ```
 
 ## Options

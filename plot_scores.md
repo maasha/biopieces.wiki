@@ -20,7 +20,7 @@ Also, the GNUplot gem for Ruby is required - run: `gem install gnuplot`
 ## Usage
 
 ```
-... | plot_scores [[options]]
+... | plot_scores [options]
 ```
 
 ## Options

@@ -9,7 +9,7 @@ quality SCORE string (Solexa style) found in sequence records.
 ## Usage
 
 ```
-... | extract_seq [[options]]
+... | extract_seq [options]
 ```
 
 ## Options

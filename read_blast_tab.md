@@ -27,7 +27,7 @@ Furthermore, two extra keys are added to the record:
 ## Usage
 
 ```
-read_blast_tab [[options]] -i <BLAST tabular file(s)>
+read_blast_tab [options] -i <BLAST tabular file(s)>
 ```
 
 ## Options

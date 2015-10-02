@@ -18,7 +18,7 @@ http://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/
 ## Usage
 
 ```
-... | assemble_seq_idba [[options]] <dir>
+... | assemble_seq_idba [options] <dir>
 ```
 
 ## Options

@@ -55,7 +55,7 @@ perl -e 'map { $old = $_; $new = $old; $new =~ s/h_sapiens/hg18/; rename( $old, 
 ## Usage
 
 ```
-... | format_genome [[options]] <-g <genome>>
+... | format_genome [options] <-g <genome>>
 ```
 
 ## Options

@@ -10,7 +10,7 @@ is used, then non-unique records are located.
 ## Usage
 
 ```
-... | uniq_vals [[options]]
+... | uniq_vals [options]
 ```
 
 ## Options

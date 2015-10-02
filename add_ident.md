@@ -8,7 +8,7 @@ a new identifier can be added with [[add_ident]] - or existing identifiers can b
 ## Usage
 
 ```
-... | add_ident [[options]]
+... | add_ident [options]
 ```
 
 ## Options

@@ -41,7 +41,7 @@ TYPE: orphan
 ## Usage
 
 ```
-... | find_orphans [[options]]
+... | find_orphans [options]
 ```
 
 ## Options

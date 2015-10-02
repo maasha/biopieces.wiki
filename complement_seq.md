@@ -8,7 +8,7 @@ results in reverse/complemented sequence.
 ## Usage
 
 ```
-... | complement_seq [[options]]
+... | complement_seq [options]
 ```
 
 ## Options

@@ -28,7 +28,7 @@ http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 ## Usage
 
 ```
-... | bowtie2_seq [[options]] <-i index>
+... | bowtie2_seq [options] <-i index>
 ```
 
 ## Options

@@ -15,7 +15,7 @@ http://www.gnuplot.info/
 ## Usage
 
 ```
-... | plot_lines [[options]]
+... | plot_lines [options]
 ```
 
 ## Options

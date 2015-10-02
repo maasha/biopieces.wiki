@@ -9,7 +9,7 @@ soft-masked sequence to hard-masked.
 ## Usage
 
 ```
-... | transliterate_seq [[options]]
+... | transliterate_seq [options]
 ```
 
 ## Options

@@ -11,7 +11,7 @@ capital letters and gaps or missing sequence is shown as `_`.
 ## Usage
 
 ```
-... | invert_align [[options]]
+... | invert_align [options]
 ```
 
 ## Options

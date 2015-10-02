@@ -11,7 +11,7 @@ The original BED entry is _not_ output.
 ## Usage
 
 ```
-... | split_bed [[options]]
+... | split_bed [options]
 ```
 
 ## Options

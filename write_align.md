@@ -17,7 +17,7 @@ in the column are conserved if there is a letter present.
 ## Usage
 
 ```
-... | write_align [[options]]
+... | write_align [options]
 ```
 
 ## Options

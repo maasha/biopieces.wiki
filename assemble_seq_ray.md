@@ -22,7 +22,7 @@ http://denovoassembler.sourceforge.net/index.html
 ## Usage
 
 ```
-... | assemble_seq_ray [[options]] <dir>
+... | assemble_seq_ray [options] <dir>
 ```
 
 ## Options

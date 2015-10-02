@@ -40,7 +40,7 @@ http://solid.appliedbiosystems.com/
 ## Usage
 
 ```
-read_solid [[options]] -i <SOLID file(s)>
+read_solid [options] -i <SOLID file(s)>
 ```
 
 ## Options

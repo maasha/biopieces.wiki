@@ -14,7 +14,7 @@ bin = ( value / bin_size ).to_integer * bin_size
 ## Usage
 
 ```
-... | bin_vals [[options]]
+... | bin_vals [options]
 ```
 
 ## Options

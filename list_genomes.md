@@ -7,7 +7,7 @@ Genomes are formatted with [[format_genome]].
 ## Usage
 
 ```
-list_genomes [[options]]
+list_genomes [options]
 ```
 
 ## Options

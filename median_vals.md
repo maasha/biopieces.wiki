@@ -14,7 +14,7 @@ http://en.wikipedia.org/wiki/Median
 ## Usage
 
 ```
-... | median_vals [[options]]
+... | median_vals [options]
 ```
 
 ## Options

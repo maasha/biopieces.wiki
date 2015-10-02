@@ -8,7 +8,7 @@ software to be able to read the table.
 ## Usage
 
 ```
-... | flip_tab [[options]]
+... | flip_tab [options]
 ```
 
 ## Options

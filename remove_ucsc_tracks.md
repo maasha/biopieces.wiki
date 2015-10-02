@@ -14,11 +14,11 @@ A backup configuration file is created with the a `~` suffix.
 ## Usage
 
 ```
-remove_ucsc_tracks [[options]] <-d <database>> <-t <tracks>>
+remove_ucsc_tracks [options] <-d <database>> <-t <tracks>>
 
 or
 
-... | remove_ucsc_tracks [[options]] <-d <database>> <-k <keys>>
+... | remove_ucsc_tracks [options] <-d <database>> <-k <keys>>
 ```
 
 ## Options

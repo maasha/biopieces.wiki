@@ -10,7 +10,7 @@ the `read_*` type all have the `-n` switch which works similarly.
 ## Usage
 
 ```
-... | head_records [[options]]
+... | head_records [options]
 ```
 
 ## Options

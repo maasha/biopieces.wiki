@@ -15,7 +15,7 @@ add the following keys to the records with a SCORES key.
 ## Usage
 
 ```
-... | analyze_scores [[options]]
+... | analyze_scores [options]
 ```
 
 ## Options

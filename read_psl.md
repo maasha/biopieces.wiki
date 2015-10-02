@@ -40,7 +40,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format2
 ## Usage
 
 ```
-read_psl [[options]] -i <PSL file(s)>
+read_psl [options] -i <PSL file(s)>
 ```
 
 ## Options

@@ -1111,7 +1111,7 @@ that you as a developer only need to call the [[print_wiki]] Biopiece to render 
 independent of programming language:
 
 ```
-print_wiki [[options]] -i <usage file.wiki>
+print_wiki [options] -i <usage file.wiki>
 ```
 
 See [[print_wiki]] for more details.

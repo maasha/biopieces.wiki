@@ -22,7 +22,7 @@ SEQ_NAME: M01168:16:000000000-A1R9L:1:1101:13906:2139 1:N:0:14
 ## Usage
 
 ```
-... | merge_pair_seq [[options]]
+... | merge_pair_seq [options]
 ```
 
 ## Options

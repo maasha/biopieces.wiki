@@ -35,7 +35,7 @@ http://www.wwpdb.org/documentation/format33/v3.3.html
 ## Usage
 
 ```
-read_pdb [[options]] -i <PDB file>
+read_pdb [options] -i <PDB file>
 ```
 
 ## Options

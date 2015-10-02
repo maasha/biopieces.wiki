@@ -12,7 +12,7 @@ possible to change the delimiter of the columns using the `-d` switch.
 ## Usage
 
 ```
-... | replace_vals -k <key> [[options]]
+... | replace_vals -k <key> [options]
 ```
 
 ## Options

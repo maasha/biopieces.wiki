@@ -10,7 +10,7 @@ caching the count to disk for every 5 million records, however, the disk caching
 ## Usage
 
 ```
-... | count_vals [[options]]
+... | count_vals [options]
 ```
 
 ## Options

@@ -38,7 +38,7 @@ http://genome.ucsc.edu/goldenPath/help/wiggle.html
 ## Usage
 
 ```
-read_fixedstep [[options]] -i <fixedstep file(s)>
+read_fixedstep [options] -i <fixedstep file(s)>
 ```
 
 ## Options

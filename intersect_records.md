@@ -11,7 +11,7 @@ switch is set which results in non-intersecting records being emitted.
 ## Usage
 
 ```
-... | intersect_records <-k key> [[options]]
+... | intersect_records <-k key> [options]
 ```
 
 ## Options

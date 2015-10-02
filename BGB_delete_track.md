@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-BGB_delete_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [[options]]
+BGB_delete_track <-u user> <-c clade> <-g genome> <-a assembly> <-t track> [options]
 ```
 
 ## Options

@@ -32,7 +32,7 @@ http://www.ncbi.nlm.nih.gov/Traces/trace.cgi?cmd=show&f=formats&m=doc&s=format#s
 ## Usage
 
 ```
-read_sff [[options]] -i <SFF file(s)>
+read_sff [options] -i <SFF file(s)>
 ```
 
 ## Options

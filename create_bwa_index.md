@@ -11,7 +11,7 @@ http://maq.sourceforge.net/bwa-man.shtml
 ## Usage
 
 ```
-... | create_bwa_index [[options]]
+... | create_bwa_index [options]
 ```
 
 ## Options

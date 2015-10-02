@@ -9,7 +9,7 @@ of the stream through [[shuffle_seq]].
 ## Usage
 
 ```
-... | shuffle_seq [[options]]
+... | shuffle_seq [options]
 ```
 
 ## Options

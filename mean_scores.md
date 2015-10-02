@@ -17,7 +17,7 @@ in quality, can then be filtered using [[grab]].
 ## Usage
 
 ```
-... | mean_scores [[options]]
+... | mean_scores [options]
 ```
 
 ## Options

@@ -9,7 +9,7 @@ to the record.
 ## Usage
 
 ```
-... | length_vals [[options]]
+... | length_vals [options]
 ```
 
 ## Options

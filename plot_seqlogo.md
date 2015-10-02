@@ -20,7 +20,7 @@ http://www.inkscape.org
 ## Usage
 
 ```
-... | plot_seqlogo [[options]]
+... | plot_seqlogo [options]
 ```
 
 ## Options

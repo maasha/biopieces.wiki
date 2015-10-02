@@ -14,7 +14,7 @@ http://en.wikipedia.org/wiki/FASTQ_format
 ## Usage
 
 ```
-... | write_fastq_files [[options]]
+... | write_fastq_files [options]
 ```
 
 ## Options

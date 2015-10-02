@@ -23,7 +23,7 @@ values will be _overwritten_.
 ## Usage
 
 ```
-... | merge_records [[options]]
+... | merge_records [options]
 ```
 
 ## Options

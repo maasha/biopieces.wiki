@@ -14,7 +14,7 @@ http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 ## Usage
 
 ```
-... | write_fastq [[options]]
+... | write_fastq [options]
 ```
 
 ## Options

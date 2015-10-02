@@ -8,7 +8,7 @@ Flags are available for case insensitive and global search.
 ## Usage
 
 ```
-... | substitute_vals --search=<regex> --replace=<regex> [[options]]
+... | substitute_vals --search=<regex> --replace=<regex> [options]
 ```
 
 ## Options

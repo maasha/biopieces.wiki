@@ -40,7 +40,7 @@ DIST: 1210
 ## Usage
 
 ```
-... | mate_pair_dist [[options]]
+... | mate_pair_dist [options]
 ```
 
 ## Options

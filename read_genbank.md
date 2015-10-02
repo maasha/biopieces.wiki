@@ -27,7 +27,7 @@ from the Generic info section is crude.
 ## Usage
 
 ```
-read_genbank [[options]] -i <Genbank file(s)>
+read_genbank [options] -i <Genbank file(s)>
 ```
 
 ## Options

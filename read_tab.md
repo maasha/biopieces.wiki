@@ -11,7 +11,7 @@ here will be used as keys.
 ## Usage
 
 ```
-read_tab [[options]] -i <table file(s)>
+read_tab [options] -i <table file(s)>
 ```
 
 ## Options

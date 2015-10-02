@@ -23,7 +23,7 @@ random access.
 ## Usage
 
 ```
-embl_index [[options]] -i <EMBL file(s)>
+embl_index [options] -i <EMBL file(s)>
 ```
 
 ## Options

@@ -19,11 +19,11 @@ http://soap.genomics.org.cn/
 ## Usage
 
 ```
-... | soap_seq [[options]] -i <FASTA file>
+... | soap_seq [options] -i <FASTA file>
 
 or
 
-... | soap_seq [[options]] -g <genome>
+... | soap_seq [options] -g <genome>
 ```
 
 ## Options

@@ -53,7 +53,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format1
 ## Usage
 
 ```
-read_bed [[options]] -i <BED file(s)>
+read_bed [options] -i <BED file(s)>
 ```
 
 ## Options

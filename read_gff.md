@@ -12,7 +12,7 @@ http://www.sequenceontology.org/gff3.shtml
 ## Usage
 
 ```
-read_gff [[options]] -i <GFF file(s)>
+read_gff [options] -i <GFF file(s)>
 ```
 
 ## Options

@@ -17,7 +17,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_to_use_complex_Biopiece_reco
 ## Usage
 
 ```
-... | bioscript [[options]] -e <string>
+... | bioscript [options] -e <string>
 ```
 
 ## Options

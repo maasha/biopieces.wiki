@@ -31,7 +31,7 @@ SCORE: 0.65
 ## Usage
 
 ```
-... | classify_taxonomy [[options]]
+... | classify_taxonomy [options]
 ```
 
 ## Options

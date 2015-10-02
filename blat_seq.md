@@ -45,7 +45,7 @@ http://genome.ucsc.edu/FAQ/FAQblat.html#blat3
 ## Usage
 
 ```
-... | blat_seq [[options]] -d <database> | -g <genome>
+... | blat_seq [options] -d <database> | -g <genome>
 ```
 
 ## Options

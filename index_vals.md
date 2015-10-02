@@ -8,7 +8,7 @@ with the `-k switch`. The values needn't be sorted.
 ## Usage
 
 ```
-... | index_vals [[options]]
+... | index_vals [options]
 ```
 
 ## Options

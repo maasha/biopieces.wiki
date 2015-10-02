@@ -22,7 +22,7 @@ http://www.ebi.ac.uk/~zerbino/velvet/
 ## Usage
 
 ```
-... | assemble_seq_velvet [[options]] <dir>
+... | assemble_seq_velvet [options] <dir>
 ```
 
 ## Options

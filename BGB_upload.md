@@ -7,7 +7,7 @@ Use [[BGB_upload]] to upload sequence or track to the Biopieces Genome Browser (
 ## Usage
 
 ```
-... | BGB_upload [[options]] <-u <user>> <-c <clade>> <-g <genome>> <-a assembly>
+... | BGB_upload [options] <-u <user>> <-c <clade>> <-g <genome>> <-a assembly>
 ```
 
 ## Options

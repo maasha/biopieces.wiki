@@ -36,7 +36,7 @@ http://www.drive5.com/usearch/
 ## Usage
 
 ```
-... | uclust_seq [[options]]
+... | uclust_seq [options]
 ```
 
 ## Options

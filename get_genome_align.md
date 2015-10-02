@@ -13,11 +13,11 @@ http://hgdownload.cse.ucsc.edu/downloads.html
 ## Usage
 
 ```
-get_genome_align [[options]] -g <genome>
+get_genome_align [options] -g <genome>
 
 or
 
-... | get_genome_align [[options]] -g <genome>
+... | get_genome_align [options] -g <genome>
 ```
 
 ## Options

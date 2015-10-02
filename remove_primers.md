@@ -26,7 +26,7 @@ For removing partial primers .
 ## Usage
 
 ```
-... | remove_primers <-f primer> <-r primer> [[options]]
+... | remove_primers <-f primer> <-r primer> [options]
 ```
 
 ## Options

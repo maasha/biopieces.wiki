@@ -20,7 +20,7 @@ MEAN: 50.0
 ## Usage
 
 ```
-... | analyze_vals [[options]]
+... | analyze_vals [options]
 ```
 
 ## Options

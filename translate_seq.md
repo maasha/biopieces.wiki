@@ -8,7 +8,7 @@ Stop codons are indicated by `*`.
 ## Usage
 
 ```
-... | translate_seq [[options]]
+... | translate_seq [options]
 ```
 
 ## Options

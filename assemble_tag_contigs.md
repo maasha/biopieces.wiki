@@ -29,7 +29,7 @@ A forthrunning number prefixed with TC is added as Q_ID for the resulting tag co
 ## Usage
 
 ```
-... | assemble_tag_contigs [[options]]
+... | assemble_tag_contigs [options]
 ```
 
 ## Options

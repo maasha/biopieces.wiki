@@ -9,7 +9,7 @@ quality scores if a SCORES key is found.
 ## Usage
 
 ```
-... | reverse_seq [[options]]
+... | reverse_seq [options]
 ```
 
 ## Options

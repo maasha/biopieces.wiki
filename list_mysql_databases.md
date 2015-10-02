@@ -11,7 +11,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username
 ## Usage
 
 ```
-list_genomes [[options]]
+list_genomes [options]
 ```
 
 ## Options

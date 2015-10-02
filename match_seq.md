@@ -13,7 +13,7 @@ http://mummer.sourceforge.net/
 ## Usage
 
 ```
-... | match_seq [[options]]
+... | match_seq [options]
 ```
 
 ## Options

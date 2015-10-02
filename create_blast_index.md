@@ -14,7 +14,7 @@ Read more here:
 ## Usage
 
 ```
-... | create_blast_index [[options]] -d <my_dir> -i <my_index>
+... | create_blast_index [options] -d <my_dir> -i <my_index>
 ```
 
 ## Options

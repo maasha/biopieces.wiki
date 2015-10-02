@@ -12,7 +12,7 @@ record keys accordingly.
 ## Usage
 
 ```
-... | rename_keys [[options]]
+... | rename_keys [options]
 ```
 
 ## Options

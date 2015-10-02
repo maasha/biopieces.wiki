@@ -42,7 +42,7 @@ ORDER: orphan 2
 ## Usage
 
 ```
-... | order_pairs [[options]]
+... | order_pairs [options]
 ```
 
 ## Options

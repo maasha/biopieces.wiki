@@ -30,7 +30,7 @@ http://hgdownload.cse.ucsc.edu/downloads.html
 ## Usage
 
 ```
-... | upload_to_ucsc [[options]] <-d <genome>> <-t <string>>
+... | upload_to_ucsc [options] <-d <genome>> <-t <string>>
 ```
 
 ## Options

@@ -16,7 +16,7 @@ http://www.chevreux.org/projects_mira.html
 ## Usage
 
 ```
-... | clip_seq [[options]]
+... | clip_seq [options]
 ```
 
 ## Options

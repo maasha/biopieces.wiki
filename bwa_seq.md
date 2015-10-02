@@ -33,11 +33,11 @@ http://maq.sourceforge.net/
 ## Usage
 
 ```
-... | bwa_seq [[options]] -g <genome>
+... | bwa_seq [options] -g <genome>
 
 or
 
-... | bwa_seq [[options]] -i <index>
+... | bwa_seq [options] -i <index>
 ```
 
 ## Options

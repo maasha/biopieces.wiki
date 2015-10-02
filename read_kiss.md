@@ -39,7 +39,7 @@ http://code.google.com/p/biopieces/wiki/KissFormat
 ## Usage
 
 ```
-read_kiss [[options]] -i <KISS file(s)>
+read_kiss [options] -i <KISS file(s)>
 ```
 
 ## Options

@@ -14,7 +14,7 @@ http://www.inkscape.org
 ## Usage
 
 ```
-... | plot_karyogram [[options]]
+... | plot_karyogram [options]
 ```
 
 ## Options

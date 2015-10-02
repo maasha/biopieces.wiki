@@ -16,7 +16,7 @@ Records missed: 23
 ## Usage
 
 ```
-... | grab [[options]]
+... | grab [options]
 ```
 
 ## Options

@@ -8,7 +8,7 @@ from sequences in the stream.
 ## Usage
 
 ```
-... | remove_indel_columns [[options]]
+... | remove_indel_columns [options]
 ```
 
 ## Options

@@ -813,7 +813,7 @@ Zsp2I	ATGCAT	6	2	0	5	1	0	0
 ## Usage
 
 ```
-... | rescan_seq [[options]]
+... | rescan_seq [options]
 ```
 
 ## Options

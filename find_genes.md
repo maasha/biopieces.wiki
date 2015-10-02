@@ -27,7 +27,7 @@ http://prodigal.ornl.gov/
 ## Usage
 
 ```
-... | find_genes [[options]]
+... | find_genes [options]
 ```
 
 ## Options

@@ -16,7 +16,7 @@ Press ctrl-c to quit.
 ## Usage
 
 ```
-biostat [[options]]
+biostat [options]
 ```
 
 ## Options

@@ -22,7 +22,7 @@ longLabel: GSE13483_human_ES_cells_Divergent_transcription_from_active_promoters
 ## Usage
 
 ```
-read_ucsc_config [[options]] -i <.rc file(s)>
+read_ucsc_config [options] -i <.rc file(s)>
 ```
 
 ## Options

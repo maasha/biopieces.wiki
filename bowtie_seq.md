@@ -36,11 +36,11 @@ http://bowtie-bio.sourceforge.net/index.shtml
 ## Usage
 
 ```
-... | bowtie_seq [[options]] -g <genome>
+... | bowtie_seq [options] -g <genome>
 
 or
 
-... | bowtie_seq [[options]] -i <index>
+... | bowtie_seq [options] -i <index>
 ```
 
 ## Options

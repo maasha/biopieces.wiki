@@ -7,7 +7,7 @@
 ## Usage
 
 ```
-... | uppercase_seq [[options]]
+... | uppercase_seq [options]
 ```
 
 ## Options

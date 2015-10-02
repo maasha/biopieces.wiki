@@ -27,7 +27,7 @@ from the Generic info section is crude.
 ## Usage
 
 ```
-read_embl [[options]] -i <EMBL file(s)>
+read_embl [options] -i <EMBL file(s)>
 ```
 
 ## Options

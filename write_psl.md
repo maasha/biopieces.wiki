@@ -37,7 +37,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format2
 ## Usage
 
 ```
-... | write_psl [[options]]
+... | write_psl [options]
 ```
 
 ## Options

@@ -10,7 +10,7 @@ at random positions.
 ## Usage
 
 ```
-... | mutate_seq [[options]]
+... | mutate_seq [options]
 ```
 
 ## Options

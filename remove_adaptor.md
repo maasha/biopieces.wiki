@@ -22,7 +22,7 @@ NB! Only the first occurrence of the adaptor in any one sequence is located.
 ## Usage
 
 ```
-... | remove_adaptor [[options]]
+... | remove_adaptor [options]
 ```
 
 ## Options

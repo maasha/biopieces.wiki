@@ -14,7 +14,7 @@ http://www.tbi.univie.ac.at/RNA/
 ## Usage
 
 ```
-... | fold_seq [[options]]
+... | fold_seq [options]
 ```
 
 ## Options

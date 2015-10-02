@@ -8,7 +8,7 @@ as value of the first key.
 ## Usage
 
 ```
-... | merge_vals [[options]]
+... | merge_vals [options]
 ```
 
 ## Options

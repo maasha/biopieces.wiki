@@ -28,7 +28,7 @@ http://www.ncbi.nlm.nih.gov/projects/geo/info/soft2.html
 ## Usage
 
 ```
-read_soft [[options]] -i <SOFT file(s)>
+read_soft [options] -i <SOFT file(s)>
 ```
 
 ## Options

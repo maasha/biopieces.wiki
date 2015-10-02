@@ -14,7 +14,7 @@ http://code.google.com/p/biopieces/wiki/HowTo#Howto_setup_default_MySQL_username
 ## Usage
 
 ```
-... | get_embl_entry [[options]]
+... | get_embl_entry [options]
 ```
 
 ## Options

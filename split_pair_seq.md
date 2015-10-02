@@ -9,7 +9,7 @@ two will be output as two records where the first will be named with `1` and the
 ## Usage
 
 ```
-... | split_pair_seq [[options]]
+... | split_pair_seq [options]
 ```
 
 ## Options

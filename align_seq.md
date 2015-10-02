@@ -14,7 +14,7 @@ http://www.drive5.com/muscle/
 ## Usage
 
 ```
-... | align_seq [[options]]
+... | align_seq [options]
 ```
 
 ## Options

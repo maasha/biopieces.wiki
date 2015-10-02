@@ -8,7 +8,7 @@ to de-collapse sequence type records.
 ## Usage
 
 ```
-... | duplicate_record [[options]]
+... | duplicate_record [options]
 ```
 
 ## Options

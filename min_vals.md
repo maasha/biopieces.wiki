@@ -8,7 +8,7 @@ record with keys of the type `<key>_MIN` with the minimum as values.
 ## Usage
 
 ```
-... | min_vals [[options]]
+... | min_vals [options]
 ```
 
 ## Options

@@ -38,7 +38,7 @@ http://hmmer.janelia.org/
 ## Usage
 
 ```
-... | hmmer_seq [[options]] -d <index>
+... | hmmer_seq [options] -d <index>
 ```
 
 ## Options

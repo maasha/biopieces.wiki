@@ -9,7 +9,7 @@ dots the number of processed records is output on a new line.
 ## Usage
 
 ```
-... | progress_meter [[options]]
+... | progress_meter [options]
 ```
 
 ## Options

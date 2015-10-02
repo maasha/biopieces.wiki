@@ -9,7 +9,7 @@ values of these into a new record with `REC_TYPE: JOIN`. The `SEQ_NAME` of this 
 ## Usage
 
 ```
-... | join_seq [[options]]
+... | join_seq [options]
 ```
 
 ## Options

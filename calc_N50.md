@@ -16,7 +16,7 @@ http://en.wikipedia.org/wiki/N50_statistic
 ## Usage
 
 ```
-... | calc_N50 [[options]]
+... | calc_N50 [options]
 ```
 
 ## Options

@@ -8,7 +8,7 @@ the BGB for a given user.
 ## Usage
 
 ```
-... | BGB_list <-u user> [[options]]
+... | BGB_list <-u user> [options]
 ```
 
 ## Options

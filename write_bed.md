@@ -39,7 +39,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format1
 ## Usage
 
 ```
-... | write_bed [[options]]
+... | write_bed [options]
 ```
 
 ## Options

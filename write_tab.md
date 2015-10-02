@@ -8,7 +8,7 @@ which will write generate one row per record with the values as columns.
 ## Usage
 
 ```
-... | write_tab [[options]]
+... | write_tab [options]
 ```
 
 ## Options

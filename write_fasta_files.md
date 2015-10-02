@@ -14,7 +14,7 @@ http://en.wikipedia.org/wiki/Fasta_format
 ## Usage
 
 ```
-... | write_fasta_files [[options]]
+... | write_fasta_files [options]
 ```
 
 ## Options

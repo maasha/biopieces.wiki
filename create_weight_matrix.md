@@ -8,7 +8,7 @@ sequences from the stream - either as exact residue counts or percentages.
 ## Usage
 
 ```
-... | create_weight_matrix [[options]]
+... | create_weight_matrix [options]
 ```
 
 ## Options

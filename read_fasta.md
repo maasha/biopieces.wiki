@@ -23,7 +23,7 @@ http://en.wikipedia.org/wiki/Fasta_format
 ## Usage
 
 ```
-read_fasta [[options]] -i <FASTA file(s)>
+read_fasta [options] -i <FASTA file(s)>
 ```
 
 ## Options

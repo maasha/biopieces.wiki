@@ -48,7 +48,7 @@ http://blog.theseed.org/servers/2010/07/scan-for-matches.html
 ## Usage
 
 ```
-... | patscan_seq [[options]]
+... | patscan_seq [options]
 ```
 
 ## Options

@@ -8,7 +8,7 @@ record with keys of the type `<key>_MAX` with the maximum as values.
 ## Usage
 
 ```
-... | max_vals [[options]]
+... | max_vals [options]
 ```
 
 ## Options

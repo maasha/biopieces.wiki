@@ -15,7 +15,7 @@ http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 ## Usage
 
 ```
-... | mask_seq [[options]]
+... | mask_seq [options]
 ```
 
 ## Options

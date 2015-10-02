@@ -22,7 +22,7 @@ http://genome.ucsc.edu/FAQ/FAQformat#format7
 ## Usage
 
 ```
-read_2bit [[options]] -i <2bit file(s)>
+read_2bit [options] -i <2bit file(s)>
 ```
 
 ## Options

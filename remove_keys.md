@@ -9,7 +9,7 @@ keys in a record are removed, the record is removed.
 ## Usage
 
 ```
-... | remove_keys [[options]]
+... | remove_keys [options]
 ```
 
 ## Options

@@ -46,7 +46,7 @@ sequences in ~10 minutes using a single CPU and ~700Mb memory on a laptop.
 ## Usage
 
 ```
-... | findsim_seq [[options]]
+... | findsim_seq [options]
 ```
 
 ## Options
