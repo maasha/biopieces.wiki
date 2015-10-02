@@ -51,7 +51,7 @@ In order to locate the error do the following:
   # Retry with the `--verbose` switch to get more information - mostly for wrappers like [[blast_seq]], etc.
   # Verify the input file format e.g. FASTA and FASTQ can be mistaken.
   # Verify the input file's line delimiter i.e. Windows generated text files may have bad line seperators.
-  # Isolate your problem by dividing the pipe in two and run each seperately. See [Howto write the data stream to file]
+  # Isolate your problem by dividing the pipe in two and run each seperately. See [Howto write the data stream to file](#howto-write-the-data-stream-to-file)
   # Repeat 7 for each half.
   # Inspect the data stream after each Biopiece in the pipe to verify it contains what you expect.
 
@@ -334,7 +334,7 @@ REC_TYPE: MEAN
 ---
 ```
 
-See also [Howto determine the GC content of a data set].
+See also [Howto determine the GC content of a data set](#howto-determine-the-GC-content-of-a-data-set).
 
 ## Howto plot the length distribution of a data set
 
@@ -496,7 +496,7 @@ write_fastq -Zo data_etrim.fq.gz -x
 ## Howto identify quality scores with local minima
 
 Some sequences may contain a region with suboptimal sequence after end trimming (see
-[Howto trim sequence ends](#Howto-trim-sequence-ends)). These can be identified by running a sliding window over the
+[Howto trim sequence ends](#howto-trim-sequence-ends)). These can be identified by running a sliding window over the
 sequence to locate local minima, and if any such is found, the sequence can be discarded. We use
 [[mean_scores]]:
 
@@ -508,7 +508,7 @@ write_fastq -Zo Ex1_filt_etrim_ltrim.fq.gz -x
 ```
 
 Do count how many sequences were filtered using [[count_records]]. Also you can plot the mean scores.
-See [Howto plot quality scores].
+See [Howto plot quality scores](#howto-plot-quality-scores).
 
 ## Howto remove adaptors and adaptor parts from reads
 
@@ -565,7 +565,7 @@ split_pair_seq |
 write_fastq -o cleaned.fq -x
 ```
 
-See also [Example processing pair-end FASTQ files].
+See also [Example processing pair-end FASTQ files](#example-processing-pair-end-FASTQ-files).
 
 # _De novo_ assembly
 
@@ -600,7 +600,7 @@ output to the stream and stored in the FASTA file. [[assemble_seq_idba]] is iter
 the best assembly.
 
 The result of the assemblies can be evaluated using [[analyze_assembly]] (see
-[Howto analyze assembled contigs]).
+[Howto analyze assembled contigs](#howto-analyze-assembled-contigs)).
 
 ## Howto do meta-genome assembly
 
@@ -706,7 +706,7 @@ data e.g. FASTA entries then the FASTA data and Biopiece data will be mixed and 
 ## Howto read the data stream from file
 
 If you want to read a data stream that you previously have saved to file in Biopieces format (see
-[Howto write the data stream to file]) do:
+[Howto write the data stream to file](#howto-write-the-data-stream-to-file)) do:
 
 ```
 <biopiece> -I <file>
@@ -1061,7 +1061,7 @@ parallel --pipe --block 100M -k -L 4 'cat {} | illumina_trim_filt.sh > {.}_trim_
 
 ### Example processing pair-end FASTQ files
 
-First we need to Interleaving the sequences see [Howto interleave pair-end sequences].
+First we need to Interleaving the sequences see [Howto interleave pair-end sequences](#howto-interleave-pair-end-sequences).
 
 Next we replace the `illumina_trim_filt.sh` script in [Example processing multiple FASTQ files] with the following:
 
@@ -1087,7 +1087,7 @@ Finally, we can feed the interleaved data to parallel making sure we split in bl
 cat interleaved.fq | parallel --pipe --keep-order --block 50M -L 8 ./illumina_trim_filt.sh > clean.fq
 ```
 
-See also [Howto clean pair-end sequences].
+See also [Howto clean pair-end sequences](#howto-clean-pair-end-sequences).
 
 # Creating new Biopieces
 
@@ -1158,7 +1158,7 @@ Note that flag type options are left blank in the wiki files.
 
 ## Howto create a Biopiece using Perl
 
-First copy and modify an existing wiki page, see [Howto write usage information].
+First copy and modify an existing wiki page, see [Howto write usage information](#howto-write-usage-information).
 
 ### Copying existing code
 
@@ -1389,11 +1389,11 @@ while ( $record = Maasha::Biopieces::get_record( $in ) )
 #### adding some tests
 
 Finally, add some tests to the Biopieces testing suite to check that everything is working. See
-[Howto write tests for the Biopieces test suite].
+[Howto write tests for the Biopieces test suite](#howto-write-tests-for-the-Biopieces-test-suite).
 
 ## Howto create a Biopiece using Ruby
 
-First copy and modify an existing wiki page, see [Howto write usage information].
+First copy and modify an existing wiki page, see [Howto write usage information](#howto-write-usage-information).
 
 ### Copying existing code
 
@@ -1537,7 +1537,7 @@ $stderr.puts "Verbose message" if options.has_key? "verbose"
 #### adding some tests
 
 Finally, add some tests to the Biopieces testing suite to check that everything is working. See
-[Howto write tests for the Biopieces test suite].
+[Howto write tests for the Biopieces test suite](#howto-write-tests-for-the-Biopieces-test-suite).
 
 ## Howto create a Biopiece using Python
 
