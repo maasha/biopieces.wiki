@@ -16,10 +16,10 @@ SEQ_NAME: GPL4738_GSM154618_1_1250
   * SAMPLE_TITLE is the title of the experiment.
   * SEQ_NAME is composed of the following four tokens joined by `_`:
 
-  1. Platform (GPL) which indicates what type of instrument was used.
-  1. Sample ID (GSM) indicating what experiment this sequence belong to.
-  1. The number (1-based) of the sequence in this experiment.
-  1. The clone count or read count of the sequence.
+  # Platform (GPL) which indicates what type of instrument was used.
+  # Sample ID (GSM) indicating what experiment this sequence belong to.
+  # The number (1-based) of the sequence in this experiment.
+  # The clone count or read count of the sequence.
 
 For more about the SOFT format:
 

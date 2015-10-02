@@ -4,9 +4,9 @@
 
 [[read_embl]] read in entries from EMBL files. A EMBL entry consists of three main parts:
 
-  1. Generic info (such as accession number, species, references, taxonimy, version, etc.)
-  1. Feature table (containing info on features within each EMBL entry)
-  1. Sequence
+  # Generic info (such as accession number, species, references, taxonimy, version, etc.)
+  # Feature table (containing info on features within each EMBL entry)
+  # Sequence
 
 [[read_embl]] per default read all these informations, but it is possible to specify which
 parts of the Generic info, Feature table, and Sequence that is read - which results in great

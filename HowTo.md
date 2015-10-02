@@ -53,15 +53,15 @@ If you have a Biopieces pipe that fails there can be a number of different reaso
 
 In order to locate the error do the following:
 
-  1. Read the error message carefully - perhaps you forgot a mandatory option or a file was not found.
-  1. Read the wiki pages for the used Biopieces carefully.
-  1. Retry with a few records to minimize the time it takes to reproduce the error. Use the `--num` switch with `[read_<format>]`.
-  1. Retry with the `--verbose` switch to get more information - mostly for wrappers like [[blast_seq]], etc.
-  1. Verify the input file format e.g. FASTA and FASTQ can be mistaken.
-  1. Verify the input file's line delimiter i.e. Windows generated text files may have bad line seperators.
-  1. Isolate your problem by dividing the pipe in two and run each seperately. See [Howto write the data stream to file]
-  1. Repeat 7 for each half.
-  1. Inspect the data stream after each Biopiece in the pipe to verify it contains what you expect.
+  # Read the error message carefully - perhaps you forgot a mandatory option or a file was not found.
+  # Read the wiki pages for the used Biopieces carefully.
+  # Retry with a few records to minimize the time it takes to reproduce the error. Use the `--num` switch with `[read_<format>]`.
+  # Retry with the `--verbose` switch to get more information - mostly for wrappers like [[blast_seq]], etc.
+  # Verify the input file format e.g. FASTA and FASTQ can be mistaken.
+  # Verify the input file's line delimiter i.e. Windows generated text files may have bad line seperators.
+  # Isolate your problem by dividing the pipe in two and run each seperately. See [Howto write the data stream to file]
+  # Repeat 7 for each half.
+  # Inspect the data stream after each Biopiece in the pipe to verify it contains what you expect.
 
 If the error is not reproducable with a small data set (i.e. using a few records), then there is
 most likely a problem with the data, like a truncated input file or a missing sequence - or with
@@ -551,8 +551,8 @@ it is much more efficient - time and memory wise - to make sure the original ord
 
 Cleaning pair-end sequences is a two step process:
 
-  1. Interleaving sequence ).
-  1. Actual trimming and filtering.
+  # Interleaving sequence ).
+  # Actual trimming and filtering.
 
 The trimming part involves end-trimming and adaptor removal, while the filtering part utilizes a trick where the
 paired sequences are merged into a single sequence while the length of the left and right sequence is recorded. Thus,
@@ -659,10 +659,10 @@ sequences around the positions of interest - and more statistics. Biopieces have
 method which focusses on rigorous trimming and cleaning of sequnces to minimize the impact of SNPs
 and DIPs caused by residues with substandard quality. So the steps are:
 
-  1. Trim sequences ).
-  1. Filter sequences with substandard qualities ).
-  1. Map sequences to reference ).
-  1. [[find_SNPs]]
+  # Trim sequences ).
+  # Filter sequences with substandard qualities ).
+  # Map sequences to reference ).
+  # [[find_SNPs]]
 
 SNPs and DIPs can be found in KISS or SAM type records using [[find_SNPs]]:
 
@@ -866,9 +866,9 @@ right side value to the left side key: `key: value`. Records are delimited by li
 simple type of records has a number of significant advantages over more complex hierarchical
 structures such as YAML or XML:
 
-  1. **speed** Biopiece records are much faster to parse and emit than more complex data types.
-  1. **simplicity** a simple type of data record is more understandable for users, and easier to manipulate for developers, remember that not everyone is an expert programmer.
-  1. **compatibility** simple records allow for easy compatability between Biopieces, but also with standard UNIX tools, sed, and awk.
+  # **speed** Biopiece records are much faster to parse and emit than more complex data types.
+  # **simplicity** a simple type of data record is more understandable for users, and easier to manipulate for developers, remember that not everyone is an expert programmer.
+  # **compatibility** simple records allow for easy compatability between Biopieces, but also with standard UNIX tools, sed, and awk.
 
 However, since there are very little restaints in the Biopiece format, it is possible to use
 complex records by serializing the data into strings.
