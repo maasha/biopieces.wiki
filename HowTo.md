@@ -45,10 +45,10 @@ If you have a Biopieces pipe that fails there can be a number of different reaso
 
 In order to locate the error do the following:
 
-  # Read the error message carefully - perhaps you forgot a mandatory option or a file was not found.
-  # Read the wiki pages for the used Biopieces carefully.
-  # Retry with a few records to minimize the time it takes to reproduce the error. Use the `--num` switch with `[read_<format>]`.
-  # Retry with the `--verbose` switch to get more information - mostly for wrappers like [[blast_seq]], etc.
+  1. Read the error message carefully - perhaps you forgot a mandatory option or a file was not found.
+  1. Read the wiki pages for the used Biopieces carefully.
+  1. Retry with a few records to minimize the time it takes to reproduce the error. Use the `--num` switch with `[read_<format>]`.
+  1. Retry with the `--verbose` switch to get more information - mostly for wrappers like [[blast_seq]], etc.
   # Verify the input file format e.g. FASTA and FASTQ can be mistaken.
   # Verify the input file's line delimiter i.e. Windows generated text files may have bad line seperators.
   # Isolate your problem by dividing the pipe in two and run each seperately. See [Howto write the data stream to file](#howto-write-the-data-stream-to-file)
