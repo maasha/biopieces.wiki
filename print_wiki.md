@@ -2,13 +2,13 @@
 
 ## Description
 
-Biopiece usage is kept in seperate wiki files, one for each biopiece.
+Biopiece usage is kept in separate wiki files, one for each biopiece.
 The usage files are written in Google's wiki format, and are thus
 independent of programming language. So if a developer in e.g. Python
 creates a Biopiece - he just have to copy an existing wiki file and
 modify it - and then use [[print_wiki]] to render the usage information.
 
-The usage files are kept in `~/biopieces/bp_usage/`.
+The usage files are kept in `~/biopieces/src/wiki/`.
 
 For more about Google's wiki format:
 
@@ -45,13 +45,13 @@ print_usage -?
 To display the short version of another wiki page:
 
 ```
-print_usage -i ~/biopieces/bp_usage/add_ident.wiki
+print_usage -i ~/biopieces/src/wiki/add_ident.md
 ```
 
 And finally to display the full version of another wiki page:
 
 ```
-print_usage -i ~/biopieces/bp_usage/add_ident.wiki -?
+print_usage -i ~/biopieces/src/wiki/add_ident.md -?
 ```
 
 ## See also
