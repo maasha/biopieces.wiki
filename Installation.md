@@ -1,15 +1,3 @@
-# New installer
-
-A new experimental Biopieces installer have been released and can be found on the [[Downloads]](http://code.google.com/p/biopieces/downloads/list) page.
-
-Try it:
-
-```
-$ bash biopieces_installer.sh
-```
-
-... or continue the old fashioned way by carefully following the steps below:
-
 # Installing Biopieces
 
 Before you install Biopieces you need a number of prerequisites in order for the Biopieces to work. Biopieces will only work on systems with a UNIX flavor. So far Biopieces have been tested successfully on MacOSX, Redhat/Linux, Ubuntu/Linux - so no Microsoft Windows - unless using Cygwin.
@@ -26,9 +14,7 @@ Before you install Biopieces you need a number of prerequisites in order for the
   # Create required directories
   # Run tests.
 
-
 ## Prerequisites
-
 
 The basic idea behind Biopieces is that they should work no matter the programming language. For now Biopieces are written in Perl, Ruby and Python.
 
@@ -49,7 +35,6 @@ etc ...
 
 cpan> q
 ```
-
 
   * `Module::Build`
   * `Bit::Vector`
@@ -89,13 +74,11 @@ Ruby gems are installed simply by typing on the command line (if you use the sys
 gem install <gem name>
 ```
 
-
 ### Python
 
 For now, only a few Biopieces are written in Python, but there will be more. Python 2.6 or later is required.
 
 http://www.python.org/
-
 
 ### External Tools
 
@@ -117,70 +100,33 @@ A number of Biopieces depends on external tools in order to work, and these tool
 
 After installation the location of the binaries should be added to the PATH environment variable.
 
+## Installing Biopieces from Github
 
-## Installing Biopieces from Subversion
+Go to the download page and get the latest version of Biopieces:
 
+https://github.com/maasha/biopieces/releases
 
-Biopieces are installed by checking out the code from Subversion (you will need a Subversion client) [[here]](http://code.google.com/p/biopieces/source/checkout).
-
-Basically you can checkout a read-only version like this:
-
-```
-cd ~/ # or wherever you want the Biopiece source code tree rooted
-
-svn checkout http://biopieces.googlecode.com/svn/trunk/ biopieces
-```
-
-
-After you have installed the source code tree, you need to install the wiki tree as well:
-
-```
-cd ~/biopieces
-
-svn checkout http://biopieces.googlecode.com/svn/wiki bp_usage
-```
-
-
-If you are a recognized developer you simply add your username to the checkout command,
-```
-cd ~/  # or wherever you want the Biopiece source code tree rooted
-
-svn checkout https://biopieces.googlecode.com/svn/trunk/ biopieces --username <username>
-```
-
-and when prompted you enter the password from
-
-http://code.google.com/hosting/settings
-
-And for the wiki pages:
-
-```
-cd ~/biopieces
-
-svn checkout https://biopieces.googlecode.com/svn/wiki bp_usage --username <username>
-```
+Unzip to a suitable installation folder such as `$HOME/biopieces` and move on to
+the configuration section below.
 
 ## Configuring Biopieces
 
-Add the following section to your `~/.bashrc` file and run `source ~/.bashrc` in order to enable biopieces in a bash environment. Other shells are currently not supported.
+Add the following section to your `~/.bashrc` file and run `source ~/.bashrc` in
+order to enable biopieces in a bash environment. Other shells are currently not
+supported.
 
 ```
 # >>>>>>>>>>>>>>>>>>>>>>> Enabling Biopieces if installed <<<<<<<<<<<<<<<<<<<<<<<
 
-# Installation instructions:
-# http://code.google.com/p/biopieces/wiki/Installation
-
 # Modify the below paths according to your settings.
-# If you have followed the installation instructions step-by-step
-# the below should work just fine.
 
 export BP_DIR="$HOME/biopieces"  # Directory where biopieces are installed
 export BP_DATA="$HOME/BP_DATA"   # Contains genomic data etc.
 export BP_TMP="$HOME/tmp"        # Required temporary directory.
 export BP_LOG="$HOME/BP_LOG"     # Required log directory.
 
-if [ -f "$BP_DIR/bp_conf/bashrc" ]; then
-    source "$BP_DIR/bp_conf/bashrc"
+if [ -f "$BP_DIR/config/bashrc" ]; then
+    source "$BP_DIR/config/bashrc"
 fi  
 
 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>><<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
@@ -195,7 +141,6 @@ exist already:
 mkdir $BP_DATA $BP_TMP $BP_LOG
 ```
 
-
 ## Testing Biopieces
 
 Run the Biopieces testing suite using the following command:
@@ -207,7 +152,6 @@ bp_test
 If the testing suite breaks and will not run you are probably missing some of the Perl modules mentioned in the [[prerequisites]]. If the tests do
 run and any of them are failing, you probably are missing some of the [external tools] such as
 BLAST - running `bp_test` should indicate these as warnings. Otherwise do report problems.
-
 
 ## All done!
 
