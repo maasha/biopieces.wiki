@@ -102,12 +102,9 @@ After installation the location of the binaries should be added to the PATH envi
 
 ## Installing Biopieces from Github
 
-Go to the download page and get the latest version of Biopieces:
+Go to the directory where you want to install Biopieces and do:
 
-https://github.com/maasha/biopieces/releases
-
-Unzip to a suitable installation folder such as `$HOME/biopieces` and move on to
-the configuration section below.
+`git clone --recrusive https://github.com/maasha/biopieces.git`
 
 ## Configuring Biopieces
 
