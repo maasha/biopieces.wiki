@@ -75,8 +75,8 @@ Biopieces tested: 72  Tests run: 219  OK: 207  FAIL: 10  WARNING: 2  Time: 46 se
 ```
 
 This is most likely caused by missing auxiliary programs. Biopieces uses third-party programs required for specific Biopieces to work. When these programs are not
-found WARNINGS are issued and when testing the affectected Biopieces ERRORS will be raised. However, the remaining Biopieces should work just fine. There is a list
-of required auxiliary programs [[here]](http://code.google.com/p/biopieces/wiki/Installation#External_Tools).
+found WARNINGS are issued and when testing the affected Biopieces ERRORS will be raised. However, the remaining Biopieces should work just fine. There is a list
+of required auxiliary programs [here](Installation).
 
 Now, to get rid of the warnings (and some of the errors) you need to find out what third-party
 software is missing. Locate the Biopieces that when tested results in ERROR and run that Biopiece with the `-?` switch. The **Description** section should tell what
