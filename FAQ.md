@@ -81,4 +81,4 @@ of required auxiliary programs [[here]](http://code.google.com/p/biopieces/wiki/
 Now, to get rid of the warnings (and some of the errors) you need to find out what third-party
 software is missing. Locate the Biopieces that when tested results in ERROR and run that Biopiece with the `-?` switch. The **Description** section should tell what
 third-party programs are needed. So, to get e.g. [[create_blast_index]]
-requires scan_for_matches which is found [[here]](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).
+requires scan_for_matches which is found [here](http://blog.theseed.org/servers/2010/07/scan-for-matches.html).
