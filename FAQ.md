@@ -8,7 +8,7 @@ Remember to state a reason for signing up to the group, since Google Groups are 
 
 ## Bugs & Issues
 
-Please report bugs and issues in the issue tracker [[here]](http://code.google.com/p/biopieces/issues/list).
+Please report bugs and issues in the issue tracker [here](http://github.com/maasha/biopieces/issues).
 
 ## Problems with Ruby
 
