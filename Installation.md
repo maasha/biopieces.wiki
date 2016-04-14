@@ -50,6 +50,7 @@ cpan> q
   * `SOAP::Lite`
   * `URI`
   * `Inline`
+  * `Inline::C`
   * `Parse::RecDescent`
   * `version`
   * `DB_File`
