@@ -105,7 +105,7 @@ After installation the location of the binaries should be added to the PATH envi
 
 Go to the directory where you want to install Biopieces and do:
 
-`git clone --recrusive https://github.com/maasha/biopieces.git`
+`git clone --recursive https://github.com/maasha/biopieces.git`
 
 ## Configuring Biopieces
 
