@@ -1,4 +1,4 @@
-﻿{{{
+﻿```
 > scan_for_matches:
 
 > A Program to Scan Nucleotide or Protein Sequences for Matching Patterns
@@ -569,5 +569,4 @@ Feb 9, 1995:   the pattern units ^ and $ now work as in normal regular
 
 > matches a real palindrome (not the biologically common
 > meaning of "reverse complement")
-}}}
 ```
