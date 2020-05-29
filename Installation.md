@@ -36,6 +36,7 @@ etc ...
 cpan> q
 ```
 
+  * `JSON::XS`
   * `Module::Build`
   * `Bit::Vector`
   * `SVG`
